@@ -1,0 +1,142 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sahiljadhav24.github.io/SprachWeg-content/schema/unit.schema.json",
+  "title": "SprachWeg Unit File",
+  "description": "Schema for content/units/unit_NN.json. Contains the Unit, its 5 Lessons, and each Lesson's Exercises, fully nested (so the CDN can ship one unit as a single delta-downloadable file). Vocabulary and GrammarRule entities live in separate files (content/vocabulary/, content/grammar/) and are referenced here only by id.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["unit", "lessons", "unitQuiz"],
+  "properties": {
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "level", "order", "title", "description", "grammarFocus", "vocabFocus", "totalLessons"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit_\\d{2}$" },
+        "level": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+        "order": { "type": "integer", "minimum": 1 },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "grammarFocus": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "vocabFocus": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "totalLessons": { "type": "integer", "const": 5, "description": "Locked lesson architecture: every unit has exactly 5 lessons." }
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": { "$ref": "#/$defs/lesson" }
+    },
+    "unitQuiz": {
+      "type": "object",
+      "description": "The Lesson-5 unit gate quiz (separate from lesson 5's own phase exercises). 70% pass threshold is locked product policy, enforced by the app, not authored per-unit. On fail, the engine assembles a remediation mini-lesson by filtering quiz items whose objectiveTag matches the missed items — no separate remediation content is authored here.",
+      "additionalProperties": false,
+      "required": ["id", "unitId", "passThreshold", "items"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit\\d{2}_quiz$" },
+        "unitId": { "type": "string", "pattern": "^unit_\\d{2}$" },
+        "passThreshold": { "type": "number", "const": 0.7 },
+        "items": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 15,
+          "items": { "$ref": "#/$defs/quizItem" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "unitId", "order", "title", "type", "xpReward", "exercises"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit\\d{2}_lesson_\\d{2}$" },
+        "unitId": { "type": "string", "pattern": "^unit_\\d{2}$" },
+        "order": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "title": { "type": "string" },
+        "type": {
+          "type": "string",
+          "enum": ["Vocabulary", "Grammar A", "Grammar B", "Skills", "Production + Review"],
+          "description": "Locked 5-lesson-per-unit architecture; order 1-5 maps to these types respectively."
+        },
+        "learningObjective": { "type": "string" },
+        "xpReward": { "type": "integer", "minimum": 0 },
+        "unitQuizXp": { "type": "integer", "minimum": 0, "description": "Only present on the order:5 lesson — +50 unit-quiz XP per the locked XP table." },
+        "grammarRuleRefs": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^unit\\d{2}_grammar_\\d{3}$" }
+        },
+        "exercises": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/exercise" }
+        }
+      }
+    },
+    "exercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "lessonId", "order", "phase", "type", "payload", "tags"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit\\d{2}_lesson_\\d{2}_ex_\\d{2}$" },
+        "lessonId": { "type": "string", "pattern": "^unit\\d{2}_lesson_\\d{2}$" },
+        "order": { "type": "integer", "minimum": 1 },
+        "phase": {
+          "type": "string",
+          "enum": ["Activate", "Present", "Practice", "Produce"],
+          "description": "Locked 4-phase lesson architecture. Placement rules enforced by validate.js, not by this schema alone: match_pairs only in Present; fill_in_blank/listen_and_type never on first exposure; reading_comprehension at most once per unit; listen_and_type Produce-only."
+        },
+        "type": {
+          "type": "string",
+          "enum": ["multiple_choice", "tap_to_build", "fill_in_blank", "match_pairs", "listen_and_select", "listen_and_type", "reading_comprehension"]
+        },
+        "payload": {
+          "description": "Shape depends on `type` — see exercise-types.schema.json $defs of the same name."
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Free-form tags for filtering/interleaving, e.g. ['sein', 'pronouns']."
+        }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "multiple_choice" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/multiple_choice" } } } },
+        { "if": { "properties": { "type": { "const": "tap_to_build" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/tap_to_build" } } } },
+        { "if": { "properties": { "type": { "const": "fill_in_blank" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/fill_in_blank" } } } },
+        { "if": { "properties": { "type": { "const": "match_pairs" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/match_pairs" } } } },
+        { "if": { "properties": { "type": { "const": "listen_and_select" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/listen_and_select" } } } },
+        { "if": { "properties": { "type": { "const": "listen_and_type" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/listen_and_type" } } } },
+        { "if": { "properties": { "type": { "const": "reading_comprehension" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/reading_comprehension" } } } }
+      ]
+    },
+    "quizItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "order", "type", "payload", "objectiveTag"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit\\d{2}_quiz_ex_\\d{2}$" },
+        "order": { "type": "integer", "minimum": 1 },
+        "type": {
+          "type": "string",
+          "enum": ["multiple_choice", "tap_to_build", "fill_in_blank", "listen_and_select"],
+          "description": "Quiz items are restricted to these 4 types per spec — no Reading Comprehension or Listen-and-Type dictation in the gate quiz."
+        },
+        "payload": {
+          "description": "Shape depends on `type` — see exercise-types.schema.json $defs of the same name."
+        },
+        "objectiveTag": {
+          "type": "string",
+          "description": "Which unit learning objective this item tests, e.g. 'sein_conjugation', 'heissen_conjugation', 'numbers_0_20'. Used by the engine to target remediation on a soft-gate retry."
+        }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "multiple_choice" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/multiple_choice" } } } },
+        { "if": { "properties": { "type": { "const": "tap_to_build" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/tap_to_build" } } } },
+        { "if": { "properties": { "type": { "const": "fill_in_blank" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/fill_in_blank" } } } },
+        { "if": { "properties": { "type": { "const": "listen_and_select" } } }, "then": { "properties": { "payload": { "$ref": "exercise-types.schema.json#/$defs/listen_and_select" } } } }
+      ]
+    }
+  }
+}

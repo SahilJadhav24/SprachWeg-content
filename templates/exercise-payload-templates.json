@@ -1,0 +1,51 @@
+{
+  "_comment": "One filled example per exercise type — copy the relevant block into a lesson's exercises[] array and adapt. Full field rules in schema/exercise-types.schema.json.",
+  "multiple_choice": {
+    "id": "unitNN_lesson_NN_ex_NN", "lessonId": "unitNN_lesson_NN", "order": 1, "phase": "Activate", "type": "multiple_choice",
+    "payload": { "promptDe": null, "promptEn": "What does \"___\" mean?", "options": ["correct", "wrong1", "wrong2", "wrong3"], "correctIndex": 0, "vocabRefs": ["unitNN_vocab_NNN"] },
+    "tags": []
+  },
+  "tap_to_build": {
+    "id": "unitNN_lesson_NN_ex_NN", "lessonId": "unitNN_lesson_NN", "order": 1, "phase": "Practice", "type": "tap_to_build",
+    "payload": { "promptEn": "Build: <English sentence>", "tokens": ["word2", "word1", "word3"], "correctOrder": [1, 0, 2], "vocabRefs": [] },
+    "tags": []
+  },
+  "fill_in_blank": {
+    "id": "unitNN_lesson_NN_ex_NN", "lessonId": "unitNN_lesson_NN", "order": 1, "phase": "Produce", "type": "fill_in_blank",
+    "payload": { "sentenceDe": "Ich ___ müde.", "promptEn": "I am tired.", "correctAnswers": ["bin"], "vocabRefs": [] },
+    "tags": ["retrieval"]
+  },
+  "match_pairs": {
+    "id": "unitNN_lesson_NN_ex_NN", "lessonId": "unitNN_lesson_NN", "order": 1, "phase": "Present", "type": "match_pairs",
+    "payload": { "pairs": [
+      { "left": "german1", "right": "english1", "vocabRef": "unitNN_vocab_NNN" },
+      { "left": "german2", "right": "english2", "vocabRef": "unitNN_vocab_NNN" }
+    ] },
+    "tags": []
+  },
+  "listen_and_select": {
+    "id": "unitNN_lesson_NN_ex_NN", "lessonId": "unitNN_lesson_NN", "order": 1, "phase": "Practice", "type": "listen_and_select",
+    "payload": { "ttsText": "German phrase", "options": ["correct meaning", "wrong1", "wrong2", "wrong3"], "correctIndex": 0, "vocabRefs": [] },
+    "tags": ["listening"]
+  },
+  "listen_and_type": {
+    "id": "unitNN_lesson_NN_ex_NN", "lessonId": "unitNN_lesson_NN", "order": 1, "phase": "Produce", "type": "listen_and_type",
+    "payload": { "ttsText": "German sentence.", "correctAnswers": ["German sentence", "German sentence."], "allowSlowReplay": true },
+    "tags": ["dictation"]
+  },
+  "reading_comprehension": {
+    "id": "unitNN_lesson_04_ex_NN", "lessonId": "unitNN_lesson_04", "order": 1, "phase": "Practice", "type": "reading_comprehension",
+    "payload": {
+      "passageDe": "40-80 word A1 passage using only vocab/grammar already taught in this unit.",
+      "wordCount": 55,
+      "questions": [
+        { "promptEn": "Comprehension question?", "options": ["correct", "wrong1", "wrong2", "wrong3"], "correctIndex": 0 }
+      ]
+    },
+    "tags": ["reading", "unit-once"]
+  },
+  "quizItem": {
+    "id": "unitNN_quiz_ex_NN", "order": 1, "type": "multiple_choice", "objectiveTag": "objective_key",
+    "payload": { "promptDe": null, "promptEn": "Quiz question?", "options": ["correct", "wrong1", "wrong2", "wrong3"], "correctIndex": 0, "vocabRefs": [] }
+  }
+}

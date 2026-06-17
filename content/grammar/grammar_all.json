@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "unit01_grammar_001",
+      "unitId": "unit_01",
+      "title": "sein — the verb \"to be\"",
+      "explanation": "sein means \"to be\" and is the single most common verb in German — you'll use it constantly. Like English \"to be\" (I am, you are, he is), it's irregular, so the forms don't follow a tidy pattern and are worth memorizing as a block. Pair each personal pronoun with its form: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Note that sie (she), sie (they), and Sie (formal \"you\") look alike — the verb form and context tell them apart. In a plain statement the verb sits in second position: Ich bin müde (I am tired).",
+      "examples": [
+        { "de": "Ich bin Anna.", "en": "I am Anna." },
+        { "de": "Du bist nett.", "en": "You are nice." },
+        { "de": "Er ist müde.", "en": "He is tired." },
+        { "de": "Wir sind aus Indien.", "en": "We are from India." },
+        { "de": "Sind Sie Herr Müller?", "en": "Are you Mr. Müller? (yes/no question — verb moves to first position)" }
+      ]
+    },
+    {
+      "id": "unit01_grammar_002",
+      "unitId": "unit_01",
+      "title": "heißen — \"to be called / to be named\"",
+      "explanation": "Germans usually give their name with heißen (\"to be called\") rather than \"my name is\": Ich heiße Anna literally = \"I am called Anna.\" Unlike sein, heißen is regular, so it follows the standard verb-ending pattern you'll see on most German verbs: ich heiße, du heißt, er/sie/es heißt, wir heißen, ihr heißt, sie/Sie heißen. To ask someone's name, put the question word wie (\"how\") first and invert: Wie heißt du? (informal) or Wie heißen Sie? (formal). (The \"ß\" is a German letter pronounced like a sharp \"s\".)",
+      "examples": [
+        { "de": "Ich heiße Tom.", "en": "I'm called Tom. / My name is Tom." },
+        { "de": "Wie heißt du?", "en": "What's your name? (informal)" },
+        { "de": "Wie heißen Sie?", "en": "What's your name? (formal)" },
+        { "de": "Er heißt Max.", "en": "He's called Max." }
+      ]
+    },
+    {
+      "id": "unit01_grammar_003",
+      "unitId": "unit_01",
+      "title": "Personal pronouns & du vs Sie",
+      "explanation": "Personal pronouns are the words for the people doing the action: ich (I), du (you, informal), er (he), sie (she), es (it), wir (we), ihr (you, plural informal), sie (they), and Sie (you, formal — always capitalized). The big difference from English: German has three words for \"you\". Use du with one friend, family member, child, or peer; ihr for several such people; and Sie (capital S) with strangers, older people, officials, or in any polite/professional first meeting. When unsure on a first contact, Sie is the safe, respectful choice. The verb ending always matches the pronoun (e.g., du bist, ihr seid, Sie sind).",
+      "examples": [
+        { "de": "Ich komme aus Indien.", "en": "I come from India." },
+        { "de": "Wie heißt du?", "en": "What's your name? (to a friend)" },
+        { "de": "Woher kommen Sie?", "en": "Where are you from? (to a stranger, politely)" },
+        { "de": "Kommt ihr aus Berlin?", "en": "Do you (all) come from Berlin?" },
+        { "de": "Sie ist nett, und sie sind auch nett.", "en": "She is nice, and they are also nice." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sahiljadhav24.github.io/SprachWeg-content/schema/exercise-types.schema.json",
+  "title": "SprachWeg Exercise Payloads",
+  "description": "Per-type payload definitions for the 7 core exercise types. Referenced by unit.schema.json via $ref into $defs.",
+  "$defs": {
+    "multiple_choice": {
+      "type": "object",
+      "description": "Recognition exercise: pick the correct meaning/form from options. Used for first exposure (Activate/Present) and reinforcement (Practice).",
+      "additionalProperties": false,
+      "required": ["promptDe", "promptEn", "options", "correctIndex"],
+      "properties": {
+        "promptDe": { "type": ["string", "null"], "description": "German prompt text, if the question is asked in German. Null if prompt is English-only." },
+        "promptEn": { "type": "string", "description": "English instruction/question shown to the learner, e.g. 'What does \"Hallo\" mean?'" },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": { "type": "string" }
+        },
+        "correctIndex": { "type": "integer", "minimum": 0 },
+        "vocabRefs": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^unit\\d{2}_vocab_\\d{3}$" },
+          "description": "vocabulary ids this item drills, for SRS linkage."
+        }
+      }
+    },
+    "tap_to_build": {
+      "type": "object",
+      "description": "Word-order exercise: learner taps word tiles into the correct sequence. Most important type for drilling German syntax (SVO, inversion).",
+      "additionalProperties": false,
+      "required": ["promptEn", "tokens", "correctOrder"],
+      "properties": {
+        "promptEn": { "type": "string", "description": "English instruction, e.g. 'Build the German sentence for: I am tired.'" },
+        "tokens": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string" },
+          "description": "Word/phrase tiles shown to the learner in shuffled order."
+        },
+        "correctOrder": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0 },
+          "description": "Indices into `tokens` giving the correct sequence."
+        },
+        "distractorTokens": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Optional extra tiles not used in the correct sentence, to raise difficulty."
+        },
+        "vocabRefs": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^unit\\d{2}_vocab_\\d{3}$" }
+        }
+      }
+    },
+    "fill_in_blank": {
+      "type": "object",
+      "description": "Typed recall exercise. Never used on first exposure — the tested word/form must already have appeared earlier in the same lesson (Present or Practice).",
+      "additionalProperties": false,
+      "required": ["sentenceDe", "correctAnswers"],
+      "properties": {
+        "sentenceDe": {
+          "type": "string",
+          "description": "German sentence with a single blank marker '___' where the learner types the answer."
+        },
+        "promptEn": { "type": ["string", "null"], "description": "Optional English gloss/translation of the full sentence, shown as a hint." },
+        "correctAnswers": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Accepted answer string(s) — first is canonical, rest are alternates (e.g. capitalization variants)."
+        },
+        "vocabRefs": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^unit\\d{2}_vocab_\\d{3}$" }
+        }
+      }
+    },
+    "match_pairs": {
+      "type": "object",
+      "description": "Vocabulary introduction exercise. RULE: Present phase only. Max 5 pairs.",
+      "additionalProperties": false,
+      "required": ["pairs"],
+      "properties": {
+        "pairs": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["left", "right"],
+            "properties": {
+              "left": { "type": "string", "description": "German term (or numeral, etc.)." },
+              "right": { "type": "string", "description": "English meaning / matching value." },
+              "vocabRef": { "type": "string", "pattern": "^unit\\d{2}_vocab_\\d{3}$" }
+            }
+          }
+        }
+      }
+    },
+    "listen_and_select": {
+      "type": "object",
+      "description": "Listening discrimination exercise: audio plays via flutter_tts (de-DE), learner picks the matching meaning/word from options.",
+      "additionalProperties": false,
+      "required": ["ttsText", "options", "correctIndex"],
+      "properties": {
+        "ttsText": { "type": "string", "description": "German text fed to flutter_tts (de-DE)." },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": { "type": "string" }
+        },
+        "correctIndex": { "type": "integer", "minimum": 0 },
+        "vocabRefs": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^unit\\d{2}_vocab_\\d{3}$" }
+        }
+      }
+    },
+    "listen_and_type": {
+      "type": "object",
+      "description": "Dictation exercise — hardest type. RULE: Produce phase only. Exactly one slow TTS replay allowed.",
+      "additionalProperties": false,
+      "required": ["ttsText", "correctAnswers", "allowSlowReplay"],
+      "properties": {
+        "ttsText": { "type": "string", "description": "German text fed to flutter_tts (de-DE) at normal speed." },
+        "correctAnswers": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Accepted transcription(s), canonical first."
+        },
+        "allowSlowReplay": {
+          "type": "boolean",
+          "const": true,
+          "description": "Must be true — engine rule: exactly one slow replay permitted for this type."
+        }
+      }
+    },
+    "reading_comprehension": {
+      "type": "object",
+      "description": "RULE: appears at most once per unit, placed in Lesson 4 (Skills). Passage is 40-80 words at A1 level, built only from vocab/grammar already taught in the unit (i+1 compliant).",
+      "additionalProperties": false,
+      "required": ["passageDe", "wordCount", "questions"],
+      "properties": {
+        "passageDe": { "type": "string" },
+        "wordCount": { "type": "integer", "minimum": 40, "maximum": 80 },
+        "questions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["promptEn", "options", "correctIndex"],
+            "properties": {
+              "promptEn": { "type": "string" },
+              "options": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 5,
+                "items": { "type": "string" }
+              },
+              "correctIndex": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

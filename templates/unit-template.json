@@ -1,0 +1,84 @@
+{
+  "_comment": "Copy to content/units/unit_NN.json and fill in. Validate with `npm run validate` before committing. See schema/unit.schema.json for full field rules.",
+  "unit": {
+    "id": "unit_NN",
+    "level": "A1",
+    "order": 0,
+    "title": "",
+    "description": "",
+    "grammarFocus": [],
+    "vocabFocus": [],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unitNN_lesson_01",
+      "unitId": "unit_NN",
+      "order": 1,
+      "title": "",
+      "type": "Vocabulary",
+      "learningObjective": "",
+      "xpReward": 20,
+      "grammarRuleRefs": [],
+      "exercises": [
+        "_comment: Activate phase x2 (multiple_choice recommended), Present phase x2 (match_pairs, max 5 pairs each), Practice phase x2-3, Produce phase x2 (fill_in_blank — never first exposure). See templates/exercise-payload-templates.json for per-type payload shapes."
+      ]
+    },
+    {
+      "id": "unitNN_lesson_02",
+      "unitId": "unit_NN",
+      "order": 2,
+      "title": "",
+      "type": "Grammar A",
+      "learningObjective": "",
+      "xpReward": 20,
+      "grammarRuleRefs": [],
+      "exercises": []
+    },
+    {
+      "id": "unitNN_lesson_03",
+      "unitId": "unit_NN",
+      "order": 3,
+      "title": "",
+      "type": "Grammar B",
+      "learningObjective": "",
+      "xpReward": 20,
+      "grammarRuleRefs": [],
+      "exercises": []
+    },
+    {
+      "id": "unitNN_lesson_04",
+      "unitId": "unit_NN",
+      "order": 4,
+      "title": "",
+      "type": "Skills",
+      "learningObjective": "",
+      "xpReward": 20,
+      "exercises": [
+        "_comment: exactly one reading_comprehension exercise belongs here (40-80 word A1 passage), nowhere else in the unit."
+      ]
+    },
+    {
+      "id": "unitNN_lesson_05",
+      "unitId": "unit_NN",
+      "order": 5,
+      "title": "",
+      "type": "Production + Review",
+      "learningObjective": "",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [],
+      "exercises": [
+        "_comment: listen_and_type (dictation) belongs only here, Produce phase, allowSlowReplay: true."
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unitNN_quiz",
+    "unitId": "unit_NN",
+    "passThreshold": 0.7,
+    "items": [
+      "_comment: 12-15 items, types restricted to multiple_choice | tap_to_build | fill_in_blank | listen_and_select. Each item needs an objectiveTag the remediation engine can filter on."
+    ]
+  }
+}

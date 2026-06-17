@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sahiljadhav24.github.io/SprachWeg-content/schema/vocabulary.schema.json",
+  "title": "SprachWeg Vocabulary File",
+  "description": "Schema for content/vocabulary/vocab_units_N_M.json — grouped by unit range per CDN convention (small per-unit counts, ~55 words, grouped 3 units per file to reduce file count). Each entry is one SRS-trackable VocabularyItem.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["unitRange", "items"],
+  "properties": {
+    "unitRange": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^unit_\\d{2}$" },
+      "minItems": 1,
+      "description": "Units covered by this file, e.g. ['unit_01','unit_02','unit_03']."
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/vocabularyItem" }
+    }
+  },
+  "$defs": {
+    "vocabularyItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "german", "article", "plural", "english", "exampleDe", "exampleEn", "unitId", "ttsText"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit\\d{2}_vocab_\\d{3}$" },
+        "german": { "type": "string" },
+        "article": {
+          "type": ["string", "null"],
+          "enum": ["der", "die", "das", null],
+          "description": "Null for non-nouns (verbs, pronouns, particles, greetings, etc.)."
+        },
+        "plural": {
+          "type": ["string", "null"],
+          "description": "Plural form with article (e.g. 'die Namen'). Null for non-nouns or nouns not yet given a plural."
+        },
+        "english": { "type": "string" },
+        "exampleDe": { "type": "string" },
+        "exampleEn": { "type": "string" },
+        "unitId": { "type": "string", "pattern": "^unit_\\d{2}$" },
+        "ttsText": { "type": "string", "description": "de-DE string fed to flutter_tts. Usually identical to `german`." },
+        "notes": { "type": "string", "description": "Optional disambiguation note, e.g. for homograph pronouns (sie/sie/Sie)." }
+      }
+    }
+  }
+}
