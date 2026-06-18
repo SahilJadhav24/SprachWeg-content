@@ -113,7 +113,10 @@ function checkPayload(ctx, type, payload) {
         fail(`${ctx}: reading_comprehension wordCount (${payload.wordCount}) outside the 40-80 A1 range`);
       }
       if (typeof payload.passageDe === 'string') {
-        const actualWords = payload.passageDe.trim().split(/\s+/).length;
+        // Filter out tokens that are pure punctuation (e.g. the em-dashes used for
+        // dialogue turns) so the count reflects actual words, not dialogue markup.
+        const actualWords = payload.passageDe.trim().split(/\s+/)
+          .filter(t => /[a-zA-ZäöüßÄÖÜ]/.test(t)).length;
         if (Math.abs(actualWords - payload.wordCount) > 5) {
           warn(`${ctx}: declared wordCount (${payload.wordCount}) differs from actual word count (${actualWords}) by more than 5`);
         }

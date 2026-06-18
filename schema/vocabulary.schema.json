@@ -41,7 +41,11 @@
         "exampleEn": { "type": "string" },
         "unitId": { "type": "string", "pattern": "^unit_\\d{2}$" },
         "ttsText": { "type": "string", "description": "de-DE string fed to flutter_tts. Usually identical to `german`." },
-        "notes": { "type": "string", "description": "Optional disambiguation note, e.g. for homograph pronouns (sie/sie/Sie)." }
+        "notes": { "type": "string", "description": "Optional disambiguation note, e.g. for homograph pronouns (sie/sie/Sie)." },
+        "fixedPhrase": {
+          "type": "boolean",
+          "description": "True when this item is taught/used only as part of an unanalyzed fixed phrase ahead of its full grammar point (e.g. 'in' used with place names in Unit 2 before Unit 8 teaches the Dative/Akkusativ case system; 'aus' similarly in Unit 1 before Unit 8). Engine/authoring contract: items flagged true must never be drilled as productive case grammar (e.g. never ask the learner to choose der/den/dem for it) until the unit that owns the full grammar point. Defaults to false/absent for ordinary items."
+        }
       }
     }
   }

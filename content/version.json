@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-06-18",
-  "changed": ["unit_01"]
+  "changed": ["unit_01", "unit_02"]
 }

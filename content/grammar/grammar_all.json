@@ -37,6 +37,32 @@
         { "de": "Kommt ihr aus Berlin?", "en": "Do you (all) come from Berlin?" },
         { "de": "Sie ist nett, und sie sind auch nett.", "en": "She is nice, and they are also nice." }
       ]
+    },
+    {
+      "id": "unit02_grammar_001",
+      "unitId": "unit_02",
+      "title": "Regular verbs — the -e, -st, -t, -en, -t, -en pattern",
+      "explanation": "Unlike sein (Unit 1), which is irregular, most German verbs are regular (\"weak\") verbs and follow one predictable ending pattern for every person: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Take the verb stem (the infinitive minus -en) and add the ending: wohn-en → ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen. The same pattern works for lernen, arbeiten, spielen, machen, brauchen, and dozens more — once you know this one pattern, you can conjugate almost any new German verb correctly. Heißen (Unit 1) actually already followed this exact pattern — you just didn't have a name for it yet.",
+      "examples": [
+        { "de": "Ich wohne in Berlin.", "en": "I live in Berlin." },
+        { "de": "Du lernst Deutsch.", "en": "You are learning German." },
+        { "de": "Er arbeitet viel.", "en": "He works a lot." },
+        { "de": "Wir spielen Fußball.", "en": "We play football." },
+        { "de": "Was machst du?", "en": "What do you do?" }
+      ]
+    },
+    {
+      "id": "unit02_grammar_002",
+      "unitId": "unit_02",
+      "title": "Asking real questions with w-words",
+      "explanation": "In Unit 1 you learned wie (\"how/what\") and woher (\"where from\") to ask someone's name and origin. Those are part of a bigger family of w-questions (called W-Fragen in German, because nearly all of them start with \"w\"): was (what), wo (where), wann (when), warum (why), plus wer (who) and wie (how) from Unit 1. The word order is always the same: question word → verb → subject (verb-second). This is the same inversion you already used for yes/no questions — the question word just takes the very first slot instead of the verb. Wo and woher are easy to confuse: wo asks \"where (location)\", woher asks \"where from (origin)\" — both trigger the same inversion.",
+      "examples": [
+        { "de": "Was machst du?", "en": "What do you do?" },
+        { "de": "Wo wohnst du?", "en": "Where do you live?" },
+        { "de": "Wann arbeitest du?", "en": "When do you work?" },
+        { "de": "Warum lernst du Deutsch?", "en": "Why are you learning German?" },
+        { "de": "Wie alt bist du?", "en": "How old are you?" }
+      ]
     }
   ]
 }
