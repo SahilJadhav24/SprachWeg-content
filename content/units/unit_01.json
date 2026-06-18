@@ -87,7 +87,7 @@
         },
         {
           "id": "unit01_lesson_01_ex_09", "lessonId": "unit01_lesson_01", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "___ schön!", "promptEn": "Thank you very much!", "correctAnswers": ["Danke"], "vocabRefs": ["unit01_vocab_010"] },
+          "payload": { "sentenceDe": "___ schön!", "promptEn": "Thank you very much!", "correctAnswers": ["Danke"], "vocabRefs": ["unit01_vocab_010", "unit01_vocab_057"] },
           "tags": ["politeness", "retrieval"]
         }
       ]
@@ -255,7 +255,17 @@
           "tags": ["numbers"]
         },
         {
-          "id": "unit01_lesson_04_ex_05", "lessonId": "unit01_lesson_04", "order": 5, "phase": "Practice", "type": "reading_comprehension",
+          "id": "unit01_lesson_04_ex_05", "lessonId": "unit01_lesson_04", "order": 5, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "10", "right": "zehn", "vocabRef": "unit01_vocab_053" },
+            { "left": "11", "right": "elf", "vocabRef": "unit01_vocab_054" },
+            { "left": "12", "right": "zwölf", "vocabRef": "unit01_vocab_055" },
+            { "left": "20", "right": "zwanzig", "vocabRef": "unit01_vocab_056" }
+          ] },
+          "tags": ["numbers"]
+        },
+        {
+          "id": "unit01_lesson_04_ex_06", "lessonId": "unit01_lesson_04", "order": 6, "phase": "Practice", "type": "reading_comprehension",
           "payload": {
             "passageDe": "Hallo! Ich heiße Anna. Ich komme aus Indien. Und du? Wie heißt du? — Guten Tag, Anna. Ich heiße Tom. Ich komme aus Deutschland. Ich bin aus Berlin. — Schön! Bist du müde, Tom? — Nein, ich bin gut. Und wer ist das? — Das ist Frau Klein. Sie kommt aus Österreich. — Tschüss, Anna! — Auf Wiedersehen!",
             "wordCount": 55,
@@ -268,22 +278,22 @@
           "tags": ["reading", "unit-once"]
         },
         {
-          "id": "unit01_lesson_04_ex_06", "lessonId": "unit01_lesson_04", "order": 6, "phase": "Practice", "type": "listen_and_select",
+          "id": "unit01_lesson_04_ex_07", "lessonId": "unit01_lesson_04", "order": 7, "phase": "Practice", "type": "listen_and_select",
           "payload": { "ttsText": "zehn", "options": ["ten", "two", "seven", "twelve"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_053"] },
           "tags": ["numbers", "listening"]
         },
         {
-          "id": "unit01_lesson_04_ex_07", "lessonId": "unit01_lesson_04", "order": 7, "phase": "Practice", "type": "multiple_choice",
+          "id": "unit01_lesson_04_ex_08", "lessonId": "unit01_lesson_04", "order": 8, "phase": "Practice", "type": "multiple_choice",
           "payload": { "promptDe": null, "promptEn": "What does Frau Klein say about her origin?", "options": ["She comes from Austria", "She comes from Germany", "She comes from India", "She doesn't say"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_041"] },
           "tags": ["reading", "comprehension"]
         },
         {
-          "id": "unit01_lesson_04_ex_08", "lessonId": "unit01_lesson_04", "order": 8, "phase": "Produce", "type": "fill_in_blank",
+          "id": "unit01_lesson_04_ex_09", "lessonId": "unit01_lesson_04", "order": 9, "phase": "Produce", "type": "fill_in_blank",
           "payload": { "sentenceDe": "Eins, ___, drei.", "promptEn": "One, two, three.", "correctAnswers": ["zwei"], "vocabRefs": ["unit01_vocab_045"] },
           "tags": ["numbers", "retrieval"]
         },
         {
-          "id": "unit01_lesson_04_ex_09", "lessonId": "unit01_lesson_04", "order": 9, "phase": "Produce", "type": "fill_in_blank",
+          "id": "unit01_lesson_04_ex_10", "lessonId": "unit01_lesson_04", "order": 10, "phase": "Produce", "type": "fill_in_blank",
           "payload": { "sentenceDe": "Sie ___ aus Österreich.", "promptEn": "She comes from Austria. (recall the dialogue line)", "correctAnswers": ["kommt"], "vocabRefs": ["unit01_vocab_027"] },
           "tags": ["reading", "retrieval"]
         }

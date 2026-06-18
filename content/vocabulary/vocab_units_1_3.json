@@ -57,6 +57,7 @@
     { "id": "unit01_vocab_054", "german": "elf", "article": null, "plural": null, "english": "eleven", "exampleDe": "Elf Spieler.", "exampleEn": "Eleven players.", "unitId": "unit_01", "ttsText": "elf" },
     { "id": "unit01_vocab_055", "german": "zwölf", "article": null, "plural": null, "english": "twelve", "exampleDe": "Zwölf Monate.", "exampleEn": "Twelve months.", "unitId": "unit_01", "ttsText": "zwölf" },
     { "id": "unit01_vocab_056", "german": "zwanzig", "article": null, "plural": null, "english": "twenty", "exampleDe": "Zwanzig Jahre.", "exampleEn": "Twenty years.", "unitId": "unit_01", "ttsText": "zwanzig" },
+    { "id": "unit01_vocab_057", "german": "schön", "article": null, "plural": null, "english": "beautiful / nice / great", "exampleDe": "Das ist schön!", "exampleEn": "That's nice!", "unitId": "unit_01", "ttsText": "schön" },
 
     { "id": "unit02_vocab_001", "german": "das Hobby", "article": "das", "plural": "die Hobbys", "english": "hobby", "exampleDe": "Mein Hobby ist Musik.", "exampleEn": "My hobby is music.", "unitId": "unit_02", "ttsText": "das Hobby" },
     { "id": "unit02_vocab_002", "german": "die Musik", "article": "die", "plural": null, "english": "music", "exampleDe": "Ich höre Musik.", "exampleEn": "I listen to music.", "unitId": "unit_02", "ttsText": "die Musik" },
