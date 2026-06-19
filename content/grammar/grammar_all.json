@@ -63,6 +63,58 @@
         { "de": "Warum lernst du Deutsch?", "en": "Why are you learning German?" },
         { "de": "Wie alt bist du?", "en": "How old are you?" }
       ]
+    },
+    {
+      "id": "unit03_grammar_001",
+      "unitId": "unit_03",
+      "title": "Every noun has a gender — der, die, das",
+      "explanation": "Every German noun is grammatically masculine (der), feminine (die), or neuter (das) — and this is mostly not predictable from meaning: die Sonne (the sun) is feminine, der Mond (the moon) is masculine, for no logical reason. The single most important habit to build now: always learn a noun together with its article — say and write \"der Tisch,\" never just \"Tisch.\" A couple of weak hints exist (many nouns ending in -e are feminine, like die Lampe, die Tasche), but treat them as hints, not rules. At this stage we only use these articles in the nominative case — when the noun is the subject of the sentence, as in Der Tisch ist groß. The articles themselves change in other cases (accusative, etc.), but that begins in Unit 5 — for now, der/die/das simply mark gender.",
+      "examples": [
+        { "de": "Der Tisch ist groß.", "en": "The table is big." },
+        { "de": "Die Tasche ist neu.", "en": "The bag is new." },
+        { "de": "Das Fenster ist klein.", "en": "The window is small." },
+        { "de": "Der Hund und die Katze sind hier.", "en": "The dog and the cat are here." },
+        { "de": "Das ist die Uhr.", "en": "That's the clock." }
+      ]
+    },
+    {
+      "id": "unit03_grammar_002",
+      "unitId": "unit_03",
+      "title": "ein/eine — introducing something for the first time",
+      "explanation": "Indefinite articles (ein, eine — like English \"a/an\") introduce something new or speak about it generally, while definite articles (der, die, das — \"the\") refer to something specific or already mentioned. The indefinite article still tracks the noun's gender, but in the nominative it only has two forms: ein for masculine and neuter nouns, eine for feminine nouns (der Tisch → ein Tisch; das Fenster → ein Fenster; die Tasche → eine Tasche). The question Was ist das? (\"What is that?\") is the natural place to practice this: answer with the indefinite article the first time you name something — Was ist das? — Das ist ein Hund. Once everyone knows which dog you mean, you'd switch to der Hund.",
+      "examples": [
+        { "de": "Was ist das? — Das ist ein Computer.", "en": "What's that? — That's a computer." },
+        { "de": "Ist das eine Katze? — Ja, das ist eine Katze.", "en": "Is that a cat? — Yes, that's a cat." },
+        { "de": "Ist das ein Hund oder eine Katze?", "en": "Is that a dog or a cat?" },
+        { "de": "Das ist ein Fahrrad.", "en": "That's a bicycle." },
+        { "de": "Das ist eine Blume.", "en": "That's a flower." }
+      ]
+    },
+    {
+      "id": "unit04_grammar_001",
+      "unitId": "unit_04",
+      "title": "haben — \"to have\"",
+      "explanation": "haben is German's second essential present-tense verb (after sein, Unit 1) and, like sein, it's irregular enough to memorize as a block: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. You'll use it constantly to talk about what you have — family, objects, time. One important wrinkle: when the thing you have is a masculine noun, the indefinite article ein changes to einen (Ich habe einen Bruder, not ein Bruder). For now, just memorize einen as the form haben uses with masculine nouns — the full grammatical reason (the accusative case) is explained properly in Unit 5. Feminine (eine) and neuter (ein) objects don't change at all: Ich habe eine Schwester / Ich habe ein Kind look exactly like their nominative forms.",
+      "examples": [
+        { "de": "Ich habe einen Bruder.", "en": "I have a brother." },
+        { "de": "Du hast eine Schwester.", "en": "You have a sister." },
+        { "de": "Er hat ein Kind.", "en": "He has a child." },
+        { "de": "Wir haben Geschwister.", "en": "We have siblings." },
+        { "de": "Habt ihr eine Oma?", "en": "Do you (all) have a grandma? (yes/no question — verb moves to first position)" }
+      ]
+    },
+    {
+      "id": "unit04_grammar_002",
+      "unitId": "unit_04",
+      "title": "mein/dein — \"my\" and \"your,\" and the gender-agreement pattern",
+      "explanation": "Possessive pronouns work like Unit 3's der/die/das: they agree with the noun's gender, not with the person who owns it. Before a masculine or neuter noun, use the bare form: mein Vater, mein Kind. Before a feminine or plural noun, add -e: meine Mutter, meine Geschwister. dein (your, informal singular) follows exactly the same pattern: dein Bruder, deine Schwester. Two more possessives exist — sein (his) and ihr (her) — and you'll start seeing them in context now, but they're not drilled to production yet in this unit: both are homographs of words you already know (sein is also Unit 1's verb \"to be\"; ihr is also Unit 1's pronoun \"you, plural informal\"). Context and word order tell them apart — full practice with sein/ihr as possessives waits until later units.",
+      "examples": [
+        { "de": "Das ist meine Mutter.", "en": "That's my mother." },
+        { "de": "Ist das dein Bruder?", "en": "Is that your brother?" },
+        { "de": "Mein Vater ist stark.", "en": "My father is strong." },
+        { "de": "Deine Schwester ist klug.", "en": "Your sister is smart." },
+        { "de": "Das ist seine Schwester. Sie ist nett.", "en": "That's his sister. She is nice. (recognition only — not drilled to production this unit)" }
+      ]
     }
   ]
 }

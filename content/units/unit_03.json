@@ -1,0 +1,446 @@
+{
+  "unit": {
+    "id": "unit_03",
+    "level": "A1",
+    "order": 3,
+    "title": "My World",
+    "description": "Name and describe the everyday objects, animals, and nature around you. Learn German's three grammatical genders and the articles that mark them — definite (der/die/das) and indefinite (ein/eine) — so you can finally say \"the\" and \"a\" correctly in German. By the end you can point at something and say what it is and what it's like.",
+    "grammarFocus": [
+      "Noun gender (masculine/feminine/neuter) as an inherent, memorized property of every noun",
+      "Definite articles der/die/das (nominative case only)",
+      "Indefinite articles ein/eine (nominative only)",
+      "Contrast between definite (specific/known) and indefinite (general/first-mention) reference",
+      "Was ist das? and predicate-adjective description (Der Tisch ist groß — no adjective declension yet)"
+    ],
+    "vocabFocus": [
+      "everyday objects (desk/bag items)",
+      "household objects for gender-sorting practice",
+      "animals",
+      "vehicles",
+      "nature & sky words",
+      "colors",
+      "basic size/age/quality adjectives"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit03_lesson_01",
+      "unitId": "unit_03",
+      "order": 1,
+      "title": "Vocabulary: Things Around You",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall everyday desk/bag objects, as raw vocabulary, ahead of the gender/article grammar that lands in Lesson 2.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit03_lesson_01_ex_01", "lessonId": "unit03_lesson_01", "order": 1, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What does \"das Hobby\" mean?", "options": ["hobby", "school", "friend", "language"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_001"] },
+          "tags": ["unit02-recall", "hobbies"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_02", "lessonId": "unit03_lesson_01", "order": 2, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What does \"der Sport\" mean?", "options": ["sport", "music", "book", "film"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_003"] },
+          "tags": ["unit02-recall", "hobbies"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_03", "lessonId": "unit03_lesson_01", "order": 3, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "der Tisch", "right": "table", "vocabRef": "unit03_vocab_001" },
+            { "left": "der Stuhl", "right": "chair", "vocabRef": "unit03_vocab_002" },
+            { "left": "das Fenster", "right": "window", "vocabRef": "unit03_vocab_003" },
+            { "left": "die Tür", "right": "door", "vocabRef": "unit03_vocab_004" },
+            { "left": "die Lampe", "right": "lamp", "vocabRef": "unit03_vocab_005" }
+          ] },
+          "tags": ["objects"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_04", "lessonId": "unit03_lesson_01", "order": 4, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "das Telefon", "right": "telephone", "vocabRef": "unit03_vocab_006" },
+            { "left": "das Handy", "right": "mobile phone", "vocabRef": "unit03_vocab_007" },
+            { "left": "der Computer", "right": "computer", "vocabRef": "unit03_vocab_008" },
+            { "left": "die Tasche", "right": "bag", "vocabRef": "unit03_vocab_009" },
+            { "left": "der Stift", "right": "pen", "vocabRef": "unit03_vocab_010" }
+          ] },
+          "tags": ["objects"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_05", "lessonId": "unit03_lesson_01", "order": 5, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "der Bleistift", "right": "pencil", "vocabRef": "unit03_vocab_011" },
+            { "left": "das Heft", "right": "notebook", "vocabRef": "unit03_vocab_012" },
+            { "left": "das Papier", "right": "paper", "vocabRef": "unit03_vocab_013" },
+            { "left": "der Schlüssel", "right": "key", "vocabRef": "unit03_vocab_014" }
+          ] },
+          "tags": ["objects"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_06", "lessonId": "unit03_lesson_01", "order": 6, "phase": "Practice", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which word means \"pencil\"?", "options": ["der Bleistift", "der Stift", "der Schlüssel", "das Heft"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_011"] },
+          "tags": ["objects", "discrimination"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_07", "lessonId": "unit03_lesson_01", "order": 7, "phase": "Practice", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which word means \"bag\"?", "options": ["die Tasche", "der Stuhl", "das Fenster", "die Tür"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_009"] },
+          "tags": ["objects"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_08", "lessonId": "unit03_lesson_01", "order": 8, "phase": "Practice", "type": "listen_and_select",
+          "payload": { "ttsText": "der Stift", "options": ["pen", "pencil", "key", "paper"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_010"] },
+          "tags": ["objects", "listening", "discrimination"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_09", "lessonId": "unit03_lesson_01", "order": 9, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Das ___ ist klein.", "promptEn": "The window is small.", "correctAnswers": ["Fenster"], "vocabRefs": ["unit03_vocab_003"] },
+          "tags": ["objects", "retrieval"]
+        },
+        {
+          "id": "unit03_lesson_01_ex_10", "lessonId": "unit03_lesson_01", "order": 10, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Die ___ ist neu.", "promptEn": "The lamp is new.", "correctAnswers": ["Lampe"], "vocabRefs": ["unit03_vocab_005"] },
+          "tags": ["objects", "retrieval"]
+        }
+      ]
+    },
+    {
+      "id": "unit03_lesson_02",
+      "unitId": "unit_03",
+      "order": 2,
+      "title": "Grammar A: Noun gender & definite articles (der/die/das)",
+      "type": "Grammar A",
+      "learningObjective": "Understand that every German noun has a memorized gender, and attach the correct definite article (nominative) to nouns from Lesson 1 and three new canonical examples (one per gender).",
+      "xpReward": 20,
+      "grammarRuleRefs": ["unit03_grammar_001"],
+      "exercises": [
+        {
+          "id": "unit03_lesson_02_ex_01", "lessonId": "unit03_lesson_02", "order": 1, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What does \"der Stuhl\" mean?", "options": ["chair", "table", "window", "door"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_002"] },
+          "tags": ["objects", "recall"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_02", "lessonId": "unit03_lesson_02", "order": 2, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What does \"das Heft\" mean?", "options": ["notebook", "pen", "paper", "key"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_012"] },
+          "tags": ["objects", "recall"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_03", "lessonId": "unit03_lesson_02", "order": 3, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "Rucksack", "right": "der", "vocabRef": "unit03_vocab_015" },
+            { "left": "Uhr", "right": "die", "vocabRef": "unit03_vocab_016" },
+            { "left": "Bild", "right": "das", "vocabRef": "unit03_vocab_017" }
+          ] },
+          "tags": ["gender", "articles"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_04", "lessonId": "unit03_lesson_02", "order": 4, "phase": "Present", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which article goes with \"Tisch\"?", "options": ["der", "die", "das", "ein"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_001"] },
+          "tags": ["gender", "articles"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_05", "lessonId": "unit03_lesson_02", "order": 5, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: The table is big.", "tokens": ["ist", "Der", "Tisch", "groß", "."], "correctOrder": [1, 2, 0, 3, 4], "vocabRefs": ["unit03_vocab_001", "unit03_vocab_047"] },
+          "tags": ["gender", "word-order"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_06", "lessonId": "unit03_lesson_02", "order": 6, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: The bag is new.", "tokens": ["ist", "Die", "Tasche", "neu", "."], "correctOrder": [1, 2, 0, 3, 4], "vocabRefs": ["unit03_vocab_009", "unit03_vocab_049"] },
+          "tags": ["gender", "word-order"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_07", "lessonId": "unit03_lesson_02", "order": 7, "phase": "Practice", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which article goes with \"Fenster\"?", "options": ["das", "der", "die", "ein"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_003"] },
+          "tags": ["gender", "articles"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_08", "lessonId": "unit03_lesson_02", "order": 8, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "___ Fenster ist klein.", "promptEn": "The window is small.", "correctAnswers": ["Das"], "vocabRefs": ["unit03_vocab_003"] },
+          "tags": ["gender", "retrieval"]
+        },
+        {
+          "id": "unit03_lesson_02_ex_09", "lessonId": "unit03_lesson_02", "order": 9, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "___ Lampe ist neu.", "promptEn": "The lamp is new.", "correctAnswers": ["Die"], "vocabRefs": ["unit03_vocab_005"] },
+          "tags": ["gender", "retrieval"]
+        }
+      ]
+    },
+    {
+      "id": "unit03_lesson_03",
+      "unitId": "unit_03",
+      "order": 3,
+      "title": "Grammar B: Indefinite articles (ein/eine) + Was ist das?",
+      "type": "Grammar B",
+      "learningObjective": "Use ein/eine to introduce something for the first time, contrast it with the definite article from Lesson 2, and ask/answer Was ist das?",
+      "xpReward": 20,
+      "grammarRuleRefs": ["unit03_grammar_002"],
+      "exercises": [
+        {
+          "id": "unit03_lesson_03_ex_01", "lessonId": "unit03_lesson_03", "order": 1, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which article goes with \"Tasche\"?", "options": ["die", "der", "das", "ein"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_009"] },
+          "tags": ["gender", "recall"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_02", "lessonId": "unit03_lesson_03", "order": 2, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which article goes with \"Bild\"?", "options": ["das", "der", "die", "ein"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_017"] },
+          "tags": ["gender", "recall"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_03", "lessonId": "unit03_lesson_03", "order": 3, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "der Hund", "right": "dog", "vocabRef": "unit03_vocab_018" },
+            { "left": "die Katze", "right": "cat", "vocabRef": "unit03_vocab_019" },
+            { "left": "der Vogel", "right": "bird", "vocabRef": "unit03_vocab_020" },
+            { "left": "das Tier", "right": "animal", "vocabRef": "unit03_vocab_021" },
+            { "left": "das Auto", "right": "car", "vocabRef": "unit03_vocab_022" }
+          ] },
+          "tags": ["animals", "vehicles"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_04", "lessonId": "unit03_lesson_03", "order": 4, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "das Fahrrad", "right": "bicycle", "vocabRef": "unit03_vocab_023" },
+            { "left": "oder", "right": "or", "vocabRef": "unit03_vocab_024" },
+            { "left": "da", "right": "there", "vocabRef": "unit03_vocab_025" },
+            { "left": "die Frage", "right": "question", "vocabRef": "unit03_vocab_026" }
+          ] },
+          "tags": ["vehicles", "connectors"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_05", "lessonId": "unit03_lesson_03", "order": 5, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: What's that?", "tokens": ["ist", "Was", "das", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit02_vocab_024"] },
+          "tags": ["indefinite-article", "word-order", "inversion"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_06", "lessonId": "unit03_lesson_03", "order": 6, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: That's a dog.", "tokens": ["ist", "Das", "ein", "Hund", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit03_vocab_018"] },
+          "tags": ["indefinite-article", "word-order"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_07", "lessonId": "unit03_lesson_03", "order": 7, "phase": "Practice", "type": "listen_and_select",
+          "payload": { "ttsText": "Ist das eine Katze?", "options": ["Is that a cat?", "Is that a dog?", "What's that?", "Is that a bird?"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_019"] },
+          "tags": ["indefinite-article", "listening"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_08", "lessonId": "unit03_lesson_03", "order": 8, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Das ist ___ Auto.", "promptEn": "That's a car.", "correctAnswers": ["ein"], "vocabRefs": ["unit03_vocab_022"] },
+          "tags": ["indefinite-article", "retrieval"]
+        },
+        {
+          "id": "unit03_lesson_03_ex_09", "lessonId": "unit03_lesson_03", "order": 9, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Das ist ___ Katze.", "promptEn": "That's a cat.", "correctAnswers": ["eine"], "vocabRefs": ["unit03_vocab_019"] },
+          "tags": ["indefinite-article", "retrieval"]
+        }
+      ]
+    },
+    {
+      "id": "unit03_lesson_04",
+      "unitId": "unit_03",
+      "order": 4,
+      "title": "Skills: Colors, Nature & a Description (Reading)",
+      "type": "Skills",
+      "learningObjective": "Describe objects, animals, and surroundings using colors and basic adjectives, and comprehend a short written/spoken description of a scene.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit03_lesson_04_ex_01", "lessonId": "unit03_lesson_04", "order": 1, "phase": "Activate", "type": "listen_and_select",
+          "payload": { "ttsText": "der Hund", "options": ["dog", "cat", "bird", "animal"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_018"] },
+          "tags": ["animals", "listening"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_02", "lessonId": "unit03_lesson_04", "order": 2, "phase": "Activate", "type": "listen_and_select",
+          "payload": { "ttsText": "die Katze", "options": ["cat", "dog", "bird", "car"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_019"] },
+          "tags": ["animals", "listening"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_03", "lessonId": "unit03_lesson_04", "order": 3, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "rot", "right": "red", "vocabRef": "unit03_vocab_027" },
+            { "left": "blau", "right": "blue", "vocabRef": "unit03_vocab_028" },
+            { "left": "grün", "right": "green", "vocabRef": "unit03_vocab_029" },
+            { "left": "gelb", "right": "yellow", "vocabRef": "unit03_vocab_030" },
+            { "left": "schwarz", "right": "black", "vocabRef": "unit03_vocab_031" }
+          ] },
+          "tags": ["colors"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_04", "lessonId": "unit03_lesson_04", "order": 4, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "weiß", "right": "white", "vocabRef": "unit03_vocab_032" },
+            { "left": "braun", "right": "brown", "vocabRef": "unit03_vocab_033" },
+            { "left": "orange", "right": "orange", "vocabRef": "unit03_vocab_034" },
+            { "left": "rosa", "right": "pink", "vocabRef": "unit03_vocab_035" },
+            { "left": "grau", "right": "gray", "vocabRef": "unit03_vocab_036" }
+          ] },
+          "tags": ["colors"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_05", "lessonId": "unit03_lesson_04", "order": 5, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "die Blume", "right": "flower", "vocabRef": "unit03_vocab_037" },
+            { "left": "der Baum", "right": "tree", "vocabRef": "unit03_vocab_038" },
+            { "left": "die Sonne", "right": "sun", "vocabRef": "unit03_vocab_039" },
+            { "left": "der Mond", "right": "moon", "vocabRef": "unit03_vocab_040" },
+            { "left": "der Stern", "right": "star", "vocabRef": "unit03_vocab_041" }
+          ] },
+          "tags": ["nature"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_06", "lessonId": "unit03_lesson_04", "order": 6, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "der Garten", "right": "garden", "vocabRef": "unit03_vocab_042" },
+            { "left": "der Park", "right": "park", "vocabRef": "unit03_vocab_043" },
+            { "left": "der Himmel", "right": "sky", "vocabRef": "unit03_vocab_044" },
+            { "left": "die Pflanze", "right": "plant", "vocabRef": "unit03_vocab_045" },
+            { "left": "die Wolke", "right": "cloud", "vocabRef": "unit03_vocab_046" }
+          ] },
+          "tags": ["nature"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_07", "lessonId": "unit03_lesson_04", "order": 7, "phase": "Present", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What does \"groß\" mean?", "options": ["big", "small", "new", "beautiful"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_047", "unit03_vocab_048", "unit03_vocab_049", "unit03_vocab_050"] },
+          "tags": ["adjectives"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_08", "lessonId": "unit03_lesson_04", "order": 8, "phase": "Practice", "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Lena. Ich wohne in Hamburg. Hier ist ein Park. Der Park ist schön. Ein Baum ist groß und grün. Eine Blume ist gelb. Ein Hund spielt hier. Der Hund ist klein und braun. Eine Katze ist auch da. Die Katze ist schwarz und weiß. Der Himmel ist blau, und die Sonne ist gelb. Der Park ist toll!",
+            "wordCount": 60,
+            "questions": [
+              { "promptEn": "What color is the tree?", "options": ["Green", "Blue", "Yellow", "Brown"], "correctIndex": 0 },
+              { "promptEn": "Is the dog big or small?", "options": ["Small", "Big", "Medium", "He doesn't say"], "correctIndex": 0 },
+              { "promptEn": "What color is the cat?", "options": ["Black and white", "Brown", "Gray", "Yellow"], "correctIndex": 0 },
+              { "promptEn": "Where does Lena live?", "options": ["Hamburg", "Berlin", "Munich", "Vienna"], "correctIndex": 0 }
+            ]
+          },
+          "tags": ["reading", "unit-once", "fixed-phrase"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_09", "lessonId": "unit03_lesson_04", "order": 9, "phase": "Practice", "type": "listen_and_select",
+          "payload": { "ttsText": "Der Baum ist grün.", "options": ["The tree is green.", "The tree is big.", "The flower is yellow.", "The sky is blue."], "correctIndex": 0, "vocabRefs": ["unit03_vocab_038", "unit03_vocab_029"] },
+          "tags": ["colors", "listening"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_10", "lessonId": "unit03_lesson_04", "order": 10, "phase": "Practice", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What color is the sky in the passage?", "options": ["Blue", "Green", "Gray", "White"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_044", "unit03_vocab_028"] },
+          "tags": ["reading", "comprehension"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_11", "lessonId": "unit03_lesson_04", "order": 11, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Der Baum ist ___.", "promptEn": "The tree is green.", "correctAnswers": ["grün"], "vocabRefs": ["unit03_vocab_038", "unit03_vocab_029"] },
+          "tags": ["colors", "retrieval"]
+        },
+        {
+          "id": "unit03_lesson_04_ex_12", "lessonId": "unit03_lesson_04", "order": 12, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Die Katze ist ___.", "promptEn": "The cat is black.", "correctAnswers": ["schwarz"], "vocabRefs": ["unit03_vocab_019", "unit03_vocab_031"] },
+          "tags": ["colors", "retrieval"]
+        }
+      ]
+    },
+    {
+      "id": "unit03_lesson_05",
+      "unitId": "unit_03",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences naming and describing objects/animals/surroundings, and demonstrate mastery of all Unit 3 vocab and grammar to pass the unit gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": ["unit03_grammar_001", "unit03_grammar_002"],
+      "exercises": [
+        {
+          "id": "unit03_lesson_05_ex_01", "lessonId": "unit03_lesson_05", "order": 1, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "Which word means \"tree\"?", "options": ["der Baum", "die Blume", "der Park", "der Garten"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_038"] },
+          "tags": ["mixed-review", "nature"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_02", "lessonId": "unit03_lesson_05", "order": 2, "phase": "Activate", "type": "multiple_choice",
+          "payload": { "promptDe": null, "promptEn": "What color is \"gelb\"?", "options": ["Yellow", "Red", "Blue", "Green"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_030"] },
+          "tags": ["mixed-review", "colors"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_03", "lessonId": "unit03_lesson_05", "order": 3, "phase": "Present", "type": "match_pairs",
+          "payload": { "pairs": [
+            { "left": "der Tisch", "right": "table", "vocabRef": "unit03_vocab_001" },
+            { "left": "der Hund", "right": "dog", "vocabRef": "unit03_vocab_018" },
+            { "left": "die Katze", "right": "cat", "vocabRef": "unit03_vocab_019" },
+            { "left": "rot", "right": "red", "vocabRef": "unit03_vocab_027" },
+            { "left": "der Baum", "right": "tree", "vocabRef": "unit03_vocab_038" }
+          ] },
+          "tags": ["mixed-review", "consolidation"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_04", "lessonId": "unit03_lesson_05", "order": 4, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: That's a dog.", "tokens": ["ist", "Das", "ein", "Hund", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit03_vocab_018"] },
+          "tags": ["production", "indefinite-article"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_05", "lessonId": "unit03_lesson_05", "order": 5, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: The dog is small and brown.", "tokens": ["ist", "Der", "Hund", "klein", "und", "braun", "."], "correctOrder": [1, 2, 0, 3, 4, 5, 6], "vocabRefs": ["unit03_vocab_018", "unit03_vocab_048", "unit03_vocab_033"] },
+          "tags": ["production", "description"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_06", "lessonId": "unit03_lesson_05", "order": 6, "phase": "Practice", "type": "tap_to_build",
+          "payload": { "promptEn": "Build: The flower is yellow.", "tokens": ["ist", "Die", "Blume", "gelb", "."], "correctOrder": [1, 2, 0, 3, 4], "vocabRefs": ["unit03_vocab_037", "unit03_vocab_030"] },
+          "tags": ["production", "description"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_07", "lessonId": "unit03_lesson_05", "order": 7, "phase": "Practice", "type": "listen_and_select",
+          "payload": { "ttsText": "Der Garten ist schön.", "options": ["The garden is beautiful.", "The park is big.", "The sky is blue.", "The cat is black."], "correctIndex": 0, "vocabRefs": ["unit03_vocab_042", "unit03_vocab_050"] },
+          "tags": ["mixed-review", "listening"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_08", "lessonId": "unit03_lesson_05", "order": 8, "phase": "Produce", "type": "listen_and_type",
+          "payload": { "ttsText": "Das ist ein Tisch.", "correctAnswers": ["Das ist ein Tisch", "Das ist ein Tisch."], "allowSlowReplay": true },
+          "tags": ["dictation", "production"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_09", "lessonId": "unit03_lesson_05", "order": 9, "phase": "Produce", "type": "listen_and_type",
+          "payload": { "ttsText": "Die Katze ist schwarz.", "correctAnswers": ["Die Katze ist schwarz", "Die Katze ist schwarz."], "allowSlowReplay": true },
+          "tags": ["dictation", "production"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_10", "lessonId": "unit03_lesson_05", "order": 10, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "Der Park ist ___.", "promptEn": "The park is big.", "correctAnswers": ["groß"], "vocabRefs": ["unit03_vocab_043", "unit03_vocab_047"] },
+          "tags": ["production", "retrieval"]
+        },
+        {
+          "id": "unit03_lesson_05_ex_11", "lessonId": "unit03_lesson_05", "order": 11, "phase": "Produce", "type": "fill_in_blank",
+          "payload": { "sentenceDe": "___ Blume ist gelb.", "promptEn": "The flower is yellow.", "correctAnswers": ["Die"], "vocabRefs": ["unit03_vocab_037"] },
+          "tags": ["production", "retrieval"]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit03_quiz",
+    "unitId": "unit_03",
+    "passThreshold": 0.7,
+    "items": [
+      { "id": "unit03_quiz_ex_01", "order": 1, "type": "multiple_choice", "objectiveTag": "object_animal_vocab",
+        "payload": { "promptDe": null, "promptEn": "What does \"der Vogel\" mean?", "options": ["bird", "dog", "cat", "animal"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_020"] } },
+      { "id": "unit03_quiz_ex_02", "order": 2, "type": "multiple_choice", "objectiveTag": "object_animal_vocab",
+        "payload": { "promptDe": null, "promptEn": "What does \"das Auto\" mean?", "options": ["car", "bicycle", "bag", "key"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_022"] } },
+      { "id": "unit03_quiz_ex_03", "order": 3, "type": "fill_in_blank", "objectiveTag": "gender_article",
+        "payload": { "sentenceDe": "___ Tisch ist groß.", "promptEn": "The table is big.", "correctAnswers": ["Der"], "vocabRefs": ["unit03_vocab_001"] } },
+      { "id": "unit03_quiz_ex_04", "order": 4, "type": "multiple_choice", "objectiveTag": "gender_article",
+        "payload": { "promptDe": null, "promptEn": "Which article goes with \"Lampe\"?", "options": ["die", "der", "das", "ein"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_005"] } },
+      { "id": "unit03_quiz_ex_05", "order": 5, "type": "fill_in_blank", "objectiveTag": "indefinite_vs_definite",
+        "payload": { "sentenceDe": "Was ist das? Das ist ___ Hund.", "promptEn": "What's that? That's a dog.", "correctAnswers": ["ein"], "vocabRefs": ["unit03_vocab_018"] } },
+      { "id": "unit03_quiz_ex_06", "order": 6, "type": "tap_to_build", "objectiveTag": "indefinite_vs_definite",
+        "payload": { "promptEn": "Build: Is that a cat?", "tokens": ["das", "Ist", "eine", "Katze", "?"], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit03_vocab_019"] } },
+      { "id": "unit03_quiz_ex_07", "order": 7, "type": "tap_to_build", "objectiveTag": "was_ist_das",
+        "payload": { "promptEn": "Build: What's that?", "tokens": ["ist", "Was", "das", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit02_vocab_024"] } },
+      { "id": "unit03_quiz_ex_08", "order": 8, "type": "listen_and_select", "objectiveTag": "was_ist_das",
+        "payload": { "ttsText": "Was ist das?", "options": ["What's that?", "Where is that?", "Who is that?", "How is that?"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_024"] } },
+      { "id": "unit03_quiz_ex_09", "order": 9, "type": "multiple_choice", "objectiveTag": "colors_adjectives",
+        "payload": { "promptDe": null, "promptEn": "What does \"schwarz\" mean?", "options": ["black", "white", "brown", "gray"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_031"] } },
+      { "id": "unit03_quiz_ex_10", "order": 10, "type": "fill_in_blank", "objectiveTag": "colors_adjectives",
+        "payload": { "sentenceDe": "Der Himmel ist ___.", "promptEn": "The sky is blue.", "correctAnswers": ["blau"], "vocabRefs": ["unit03_vocab_044", "unit03_vocab_028"] } },
+      { "id": "unit03_quiz_ex_11", "order": 11, "type": "listen_and_select", "objectiveTag": "unit1_2_interleave",
+        "payload": { "ttsText": "Ich heiße Tom.", "options": ["My name is Tom.", "I come from Germany.", "I am tired.", "Goodbye."], "correctIndex": 0, "vocabRefs": ["unit01_vocab_026"] } },
+      { "id": "unit03_quiz_ex_12", "order": 12, "type": "multiple_choice", "objectiveTag": "unit1_2_interleave",
+        "payload": { "promptDe": null, "promptEn": "Which form of \"spielen\" goes with \"er\"?", "options": ["spielt", "spiele", "spielst", "spielen"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_015"] } },
+      { "id": "unit03_quiz_ex_13", "order": 13, "type": "multiple_choice", "objectiveTag": "object_animal_vocab",
+        "payload": { "promptDe": null, "promptEn": "Which word means \"key\"?", "options": ["der Schlüssel", "der Stift", "das Heft", "die Tasche"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_014"] } }
+    ]
+  }
+}
