@@ -65,16 +65,16 @@
           "type": "multiple_choice",
           "payload": {
             "promptDe": null,
-            "promptEn": "What does \"Guten Tag\" mean?",
+            "promptEn": "What does \"der Name\" mean?",
             "options": [
-              "good day / hello (formal)",
-              "good night",
-              "see you soon",
-              "sorry"
+              "name",
+              "address",
+              "number",
+              "age"
             ],
             "correctIndex": 0,
             "vocabRefs": [
-              "unit01_vocab_003"
+              "unit01_vocab_013"
             ]
           },
           "tags": [
@@ -353,20 +353,20 @@
           "type": "multiple_choice",
           "payload": {
             "promptDe": null,
-            "promptEn": "Which word means \"I\"?",
+            "promptEn": "What does \"bitte\" mean?",
             "options": [
-              "ich",
-              "du",
-              "er",
-              "wir"
+              "please / you're welcome",
+              "thank you",
+              "yes",
+              "no"
             ],
             "correctIndex": 0,
             "vocabRefs": [
-              "unit01_vocab_016"
+              "unit01_vocab_011"
             ]
           },
           "tags": [
-            "pronouns"
+            "mixed-review"
           ]
         },
         {
