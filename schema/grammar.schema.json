@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sahiljadhav24.github.io/SprachWeg-content/schema/grammar.schema.json",
+  "title": "SprachWeg Grammar File",
+  "description": "Schema for content/grammar/grammar_all.json — all GrammarRule entities across every unit live in one file (grammar rule count is small and rules are referenced by lessons via grammarRuleRefs).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["items"],
+  "properties": {
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/grammarRule" }
+    }
+  },
+  "$defs": {
+    "grammarRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "unitId", "title", "explanation", "examples"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^unit\\d{2}_grammar_\\d{3}$" },
+        "unitId": { "type": "string", "pattern": "^unit_\\d{2}$" },
+        "title": { "type": "string" },
+        "explanation": { "type": "string" },
+        "examples": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["de", "en"],
+            "properties": {
+              "de": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

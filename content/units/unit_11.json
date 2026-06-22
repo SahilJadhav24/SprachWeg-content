@@ -1,0 +1,1845 @@
+{
+  "unit": {
+    "id": "unit_11",
+    "level": "A1",
+    "order": 11,
+    "title": "Leisure & Hobbies",
+    "description": "Talk about what you do in your free time, what you'll do this weekend, and what you like or don't like doing. Learn werden (\"will\") — the simple future — which slots into the same \"conjugated verb in position 2, infinitive pushed to the end\" frame you've now seen three times (modal verbs in Unit 10, now werden). Learn gern/nicht gern to say you like or dislike an activity, contrasted directly with Unit 7's mögen (which states liking a thing). This is the last unit to introduce new A1 grammar — Unit 12 is consolidation and exam-prep review only.",
+    "grammarFocus": [
+      "werden (will, simple future) — full present-tense conjugation",
+      "Modal-style infinitive-at-the-end frame, third installment (Unit 6 separable prefixes, Unit 10 modals, now werden)",
+      "gern / nicht gern (liking an activity), contrasted with mögen (liking a thing)"
+    ],
+    "vocabFocus": [
+      "leisure activities not yet covered (Unit 2 already taught the core hobby nouns, reused here rather than re-taught)",
+      "future-time adverbs",
+      "weather and outing vocabulary"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit11_lesson_01",
+      "unitId": "unit_11",
+      "order": 1,
+      "title": "Vocabulary: Leisure Activities",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall new leisure-activity verbs and nouns, as raw vocabulary, ahead of the werden/gern grammar that lands in Lessons 2-3.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit11_lesson_01_ex_01",
+          "lessonId": "unit11_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Kollege\" mean?",
+            "options": [
+              "colleague (male)",
+              "boss (male)",
+              "teacher (male)",
+              "lawyer (male)"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_020"
+            ]
+          },
+          "tags": [
+            "unit10-recall",
+            "work"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_02",
+          "lessonId": "unit11_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Besprechung\" mean?",
+            "options": [
+              "meeting",
+              "break",
+              "appointment",
+              "task"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_023"
+            ]
+          },
+          "tags": [
+            "unit10-recall",
+            "work"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_03",
+          "lessonId": "unit11_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Freizeit",
+                "right": "free time / leisure",
+                "vocabRef": "unit11_vocab_001"
+              },
+              {
+                "left": "das Kino",
+                "right": "cinema",
+                "vocabRef": "unit11_vocab_002"
+              },
+              {
+                "left": "das Theater",
+                "right": "theater",
+                "vocabRef": "unit11_vocab_003"
+              },
+              {
+                "left": "das Konzert",
+                "right": "concert",
+                "vocabRef": "unit11_vocab_004"
+              },
+              {
+                "left": "der Strand",
+                "right": "beach",
+                "vocabRef": "unit11_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_04",
+          "lessonId": "unit11_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Meer",
+                "right": "sea",
+                "vocabRef": "unit11_vocab_006"
+              },
+              {
+                "left": "die Natur",
+                "right": "nature",
+                "vocabRef": "unit11_vocab_007"
+              },
+              {
+                "left": "der Berg",
+                "right": "mountain",
+                "vocabRef": "unit11_vocab_008"
+              },
+              {
+                "left": "das Museum",
+                "right": "museum",
+                "vocabRef": "unit11_vocab_009"
+              },
+              {
+                "left": "die Kamera",
+                "right": "camera",
+                "vocabRef": "unit11_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_05",
+          "lessonId": "unit11_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Gitarre",
+                "right": "guitar",
+                "vocabRef": "unit11_vocab_011"
+              },
+              {
+                "left": "schwimmen",
+                "right": "to swim",
+                "vocabRef": "unit11_vocab_012"
+              },
+              {
+                "left": "lesen",
+                "right": "to read",
+                "vocabRef": "unit11_vocab_013"
+              },
+              {
+                "left": "wandern",
+                "right": "to hike",
+                "vocabRef": "unit11_vocab_014"
+              },
+              {
+                "left": "malen",
+                "right": "to paint",
+                "vocabRef": "unit11_vocab_015"
+              }
+            ]
+          },
+          "tags": [
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_06",
+          "lessonId": "unit11_lesson_01",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "fotografieren",
+                "right": "to photograph",
+                "vocabRef": "unit11_vocab_016"
+              },
+              {
+                "left": "reisen",
+                "right": "to travel",
+                "vocabRef": "unit11_vocab_017"
+              },
+              {
+                "left": "spazieren gehen",
+                "right": "to go for a walk",
+                "vocabRef": "unit11_vocab_018"
+              },
+              {
+                "left": "sehr",
+                "right": "very",
+                "vocabRef": "unit11_vocab_019"
+              }
+            ]
+          },
+          "tags": [
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_07",
+          "lessonId": "unit11_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"cinema\"?",
+            "options": [
+              "das Kino",
+              "das Theater",
+              "das Konzert",
+              "das Museum"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_002"
+            ]
+          },
+          "tags": [
+            "leisure",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_08",
+          "lessonId": "unit11_lesson_01",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"beach\"?",
+            "options": [
+              "der Strand",
+              "der Berg",
+              "das Meer",
+              "die Natur"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_005"
+            ]
+          },
+          "tags": [
+            "leisure",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_09",
+          "lessonId": "unit11_lesson_01",
+          "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "das Theater",
+            "options": [
+              "theater",
+              "cinema",
+              "concert",
+              "museum"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_003"
+            ]
+          },
+          "tags": [
+            "leisure",
+            "listening",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit11_lesson_01_ex_10",
+          "lessonId": "unit11_lesson_01",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich schwimme ___.",
+            "promptEn": "I swim often.",
+            "correctAnswers": [
+              "oft"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_012",
+              "unit06_vocab_029"
+            ]
+          },
+          "tags": [
+            "leisure",
+            "retrieval"
+          ],
+          "notes": "Deliberately uses 'oft' (Unit 6), not 'gern' — gern isn't formally introduced until Lesson 3."
+        },
+        {
+          "id": "unit11_lesson_01_ex_11",
+          "lessonId": "unit11_lesson_01",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ ein Buch.",
+            "promptEn": "I read a book.",
+            "correctAnswers": [
+              "lese"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_013",
+              "unit02_vocab_005"
+            ]
+          },
+          "tags": [
+            "leisure",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit11_lesson_02",
+      "unitId": "unit_11",
+      "order": 2,
+      "title": "Grammar A: werden (simple future) + the infinitive-at-the-end frame, again",
+      "type": "Grammar A",
+      "learningObjective": "Conjugate werden across all persons and use it with a main verb pushed to the infinitive at the end of the clause — the third time this sentence frame has appeared, now with a new (and differently-shaped) conjugated verb.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit11_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit11_lesson_02_ex_01",
+          "lessonId": "unit11_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"müssen\" goes with \"du\"?",
+            "options": [
+              "musst",
+              "muss",
+              "müssen",
+              "müsst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
+          },
+          "tags": [
+            "unit10-recall",
+            "infinitive-frame"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_02",
+          "lessonId": "unit11_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"können\" goes with \"ihr\"?",
+            "options": [
+              "könnt",
+              "kann",
+              "kannst",
+              "können"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_028"
+            ]
+          },
+          "tags": [
+            "unit10-recall",
+            "infinitive-frame"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_03",
+          "lessonId": "unit11_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich",
+                "right": "werde",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "du",
+                "right": "wirst",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "er/sie/es",
+                "right": "wird",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "wir",
+                "right": "werden",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "ihr",
+                "right": "werdet",
+                "vocabRef": "unit11_vocab_020"
+              }
+            ]
+          },
+          "tags": [
+            "werden",
+            "conjugation"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_04",
+          "lessonId": "unit11_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "morgen",
+                "right": "tomorrow",
+                "vocabRef": "unit06_vocab_033"
+              },
+              {
+                "left": "bald",
+                "right": "soon",
+                "vocabRef": "unit11_vocab_021"
+              },
+              {
+                "left": "vielleicht",
+                "right": "maybe / perhaps",
+                "vocabRef": "unit11_vocab_022"
+              },
+              {
+                "left": "die Zukunft",
+                "right": "the future",
+                "vocabRef": "unit11_vocab_023"
+              }
+            ]
+          },
+          "tags": [
+            "future-time",
+            "vocab"
+          ],
+          "notes": "'morgen' (tomorrow) is reused from Unit 6 (unit06_vocab_033), not re-taught — the spec draft listed it as new vocab, which would have duplicated already-taught content."
+        },
+        {
+          "id": "unit11_lesson_02_ex_05",
+          "lessonId": "unit11_lesson_02",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I will swim.",
+            "tokens": [
+              "werde",
+              "Ich",
+              "schwimmen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit11_vocab_012"
+            ]
+          },
+          "tags": [
+            "werden",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_06",
+          "lessonId": "unit11_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Tomorrow I will hike.",
+            "tokens": [
+              "werde",
+              "Morgen",
+              "ich",
+              "wandern",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit06_vocab_033",
+              "unit11_vocab_014"
+            ]
+          },
+          "tags": [
+            "werden",
+            "word-order",
+            "inversion"
+          ],
+          "notes": "Drills adverb-first subject-verb inversion (since Unit 1) combined with the new infinitive-at-the-end placement."
+        },
+        {
+          "id": "unit11_lesson_02_ex_07",
+          "lessonId": "unit11_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"werden\" goes with \"du\"?",
+            "options": [
+              "wirst",
+              "wird",
+              "werde",
+              "werdet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_020"
+            ]
+          },
+          "tags": [
+            "werden",
+            "conjugation"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_08",
+          "lessonId": "unit11_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Zukunft",
+            "options": [
+              "the future",
+              "tomorrow",
+              "soon",
+              "maybe / perhaps"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_023"
+            ]
+          },
+          "tags": [
+            "werden"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_09",
+          "lessonId": "unit11_lesson_02",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ schwimmen.",
+            "promptEn": "I will swim.",
+            "correctAnswers": [
+              "werde"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit11_vocab_012"
+            ]
+          },
+          "tags": [
+            "werden",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_10",
+          "lessonId": "unit11_lesson_02",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Du ___ lesen.",
+            "promptEn": "You will read.",
+            "correctAnswers": [
+              "wirst"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit11_vocab_013"
+            ]
+          },
+          "tags": [
+            "werden",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit11_lesson_03",
+      "unitId": "unit_11",
+      "order": 3,
+      "title": "Grammar B: gern/nicht gern (liking an activity, contrasted with mögen)",
+      "type": "Grammar B",
+      "learningObjective": "Place gern/nicht gern correctly (immediately after the conjugated verb) to say an activity is liked or disliked, and distinguish this from Unit 7's mögen (liking a thing).",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit11_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit11_lesson_03_ex_01",
+          "lessonId": "unit11_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"mögen\" goes with \"ich\"?",
+            "options": [
+              "mag",
+              "magst",
+              "mögen",
+              "mögt"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_027"
+            ]
+          },
+          "tags": [
+            "unit07-recall",
+            "moegen"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_02",
+          "lessonId": "unit11_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"mögen\" goes with \"du\"?",
+            "options": [
+              "magst",
+              "mag",
+              "mögen",
+              "mögt"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_027"
+            ]
+          },
+          "tags": [
+            "unit07-recall",
+            "moegen"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_03",
+          "lessonId": "unit11_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "joggen",
+                "right": "to jog",
+                "vocabRef": "unit11_vocab_025"
+              },
+              {
+                "left": "das Spiel",
+                "right": "game",
+                "vocabRef": "unit11_vocab_026"
+              },
+              {
+                "left": "der Ball",
+                "right": "ball",
+                "vocabRef": "unit11_vocab_027"
+              },
+              {
+                "left": "die Mannschaft",
+                "right": "team",
+                "vocabRef": "unit11_vocab_028"
+              },
+              {
+                "left": "zusammen",
+                "right": "together",
+                "vocabRef": "unit04_vocab_030"
+              }
+            ]
+          },
+          "tags": [
+            "sport",
+            "vocab"
+          ],
+          "notes": "'zusammen' is reused from Unit 4 (unit04_vocab_030), not re-taught — the spec draft listed it as new vocab, which would have duplicated already-taught content."
+        },
+        {
+          "id": "unit11_lesson_03_ex_04",
+          "lessonId": "unit11_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"gern\" mean?",
+            "options": [
+              "gladly / to like (doing something)",
+              "never",
+              "always",
+              "sometimes"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_024"
+            ]
+          },
+          "tags": [
+            "gern",
+            "vocab"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_05",
+          "lessonId": "unit11_lesson_03",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I like playing football.",
+            "tokens": [
+              "spiele",
+              "Ich",
+              "gern",
+              "Fußball",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit11_vocab_024",
+              "unit02_vocab_004",
+              "unit02_vocab_015"
+            ]
+          },
+          "tags": [
+            "gern",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_06",
+          "lessonId": "unit11_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I don't like reading.",
+            "tokens": [
+              "lese",
+              "Ich",
+              "nicht",
+              "gern",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit11_vocab_024",
+              "unit11_vocab_013",
+              "unit02_vocab_019"
+            ]
+          },
+          "tags": [
+            "gern",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_07",
+          "lessonId": "unit11_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "You love playing football. Complete: Ich spiele ___ Fußball.",
+            "options": [
+              "gern",
+              "nicht gern",
+              "nie",
+              "manchmal"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_024"
+            ]
+          },
+          "tags": [
+            "gern",
+            "usage"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_08",
+          "lessonId": "unit11_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Mannschaft",
+            "options": [
+              "team",
+              "game",
+              "ball",
+              "together"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_028"
+            ]
+          },
+          "tags": [
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_09",
+          "lessonId": "unit11_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich spiele ___ Fußball.",
+            "promptEn": "I like playing football.",
+            "correctAnswers": [
+              "gern"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_024",
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "gern",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_10",
+          "lessonId": "unit11_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir spielen ___ zusammen.",
+            "promptEn": "We like playing together.",
+            "correctAnswers": [
+              "gern"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_024",
+              "unit04_vocab_030"
+            ]
+          },
+          "tags": [
+            "gern",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit11_lesson_04",
+      "unitId": "unit_11",
+      "order": 4,
+      "title": "Skills: A Weekend Plan (Reading) + Weather & Outing Vocabulary",
+      "type": "Skills",
+      "learningObjective": "Recognize weather/outing vocabulary and comprehend a short written/spoken description of someone's weekend leisure plans.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit11_lesson_04_ex_01",
+          "lessonId": "unit11_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Gitarre",
+            "options": [
+              "guitar",
+              "camera",
+              "museum",
+              "concert"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_011"
+            ]
+          },
+          "tags": [
+            "leisure",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_02",
+          "lessonId": "unit11_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Mannschaft",
+            "options": [
+              "team",
+              "game",
+              "ball",
+              "match"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_028"
+            ]
+          },
+          "tags": [
+            "sport",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_03",
+          "lessonId": "unit11_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Ausflug",
+                "right": "excursion / outing",
+                "vocabRef": "unit11_vocab_029"
+              },
+              {
+                "left": "draußen",
+                "right": "outside",
+                "vocabRef": "unit11_vocab_030"
+              },
+              {
+                "left": "das Picknick",
+                "right": "picnic",
+                "vocabRef": "unit11_vocab_031"
+              },
+              {
+                "left": "die Idee",
+                "right": "idea",
+                "vocabRef": "unit11_vocab_032"
+              },
+              {
+                "left": "das Wetter",
+                "right": "weather",
+                "vocabRef": "unit11_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "weather",
+            "outing"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_04",
+          "lessonId": "unit11_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Regen",
+                "right": "rain",
+                "vocabRef": "unit11_vocab_035"
+              },
+              {
+                "left": "regnen",
+                "right": "to rain",
+                "vocabRef": "unit11_vocab_036"
+              },
+              {
+                "left": "der Wind",
+                "right": "wind",
+                "vocabRef": "unit11_vocab_037"
+              },
+              {
+                "left": "das Feuer",
+                "right": "fire",
+                "vocabRef": "unit11_vocab_038"
+              }
+            ]
+          },
+          "tags": [
+            "weather"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_05",
+          "lessonId": "unit11_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sonnig\" mean?",
+            "options": [
+              "sunny",
+              "rainy",
+              "cold",
+              "warm"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_034"
+            ]
+          },
+          "tags": [
+            "weather",
+            "vocab"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_06",
+          "lessonId": "unit11_lesson_04",
+          "order": 6,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Tom. Am Wochenende werde ich schwimmen. Ich schwimme gern im Meer. Das Wetter ist sonnig. Morgen werde ich wandern. Ich wandere gern am Berg. Vielleicht machen wir ein Picknick draußen. Meine Familie und ich machen einen Ausflug. Ich bin sehr glücklich!",
+            "wordCount": 44,
+            "questions": [
+              {
+                "promptEn": "What will Tom do this weekend?",
+                "options": [
+                  "Swim",
+                  "Read",
+                  "Hike",
+                  "Paint"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "How is the weather?",
+                "options": [
+                  "Sunny",
+                  "Rainy",
+                  "Cold",
+                  "Snowy"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What will Tom do tomorrow?",
+                "options": [
+                  "Hike",
+                  "Swim",
+                  "Travel",
+                  "Photograph"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What are Tom and his family doing together?",
+                "options": [
+                  "Going on an outing",
+                  "Going to the cinema",
+                  "Playing football",
+                  "Visiting a museum"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_07",
+          "lessonId": "unit11_lesson_04",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Das Wetter ist sonnig.",
+            "options": [
+              "The weather is sunny.",
+              "The weather is rainy.",
+              "The weather is cold.",
+              "The weather is warm."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_033",
+              "unit11_vocab_034"
+            ]
+          },
+          "tags": [
+            "weather",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_08",
+          "lessonId": "unit11_lesson_04",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, where does Tom like to swim?",
+            "options": [
+              "In the sea",
+              "At the beach",
+              "In a pool",
+              "In a lake"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_006"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_09",
+          "lessonId": "unit11_lesson_04",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Wetter ist ___.",
+            "promptEn": "The weather is sunny.",
+            "correctAnswers": [
+              "sonnig"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_033",
+              "unit11_vocab_034"
+            ]
+          },
+          "tags": [
+            "weather",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit11_lesson_04_ex_10",
+          "lessonId": "unit11_lesson_04",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir machen ein ___.",
+            "promptEn": "We're having a picnic.",
+            "correctAnswers": [
+              "Picknick"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_031"
+            ]
+          },
+          "tags": [
+            "outing",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit11_lesson_05",
+      "unitId": "unit_11",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences describing weekend leisure plans and preferences, and demonstrate mastery of all Unit 11 vocab and grammar to pass the unit gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit11_grammar_001",
+        "unit11_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit11_lesson_05_ex_01",
+          "lessonId": "unit11_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"mountain\"?",
+            "options": [
+              "der Berg",
+              "der Strand",
+              "das Meer",
+              "die Natur"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_008"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_02",
+          "lessonId": "unit11_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"werden\" goes with \"er\"?",
+            "options": [
+              "wird",
+              "wirst",
+              "werde",
+              "werden"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_020"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "werden"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_03",
+          "lessonId": "unit11_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Freizeit",
+                "right": "free time",
+                "vocabRef": "unit11_vocab_001"
+              },
+              {
+                "left": "werden",
+                "right": "will",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "gern",
+                "right": "gladly / to like",
+                "vocabRef": "unit11_vocab_024"
+              },
+              {
+                "left": "der Ausflug",
+                "right": "outing",
+                "vocabRef": "unit11_vocab_029"
+              },
+              {
+                "left": "das Wetter",
+                "right": "weather",
+                "vocabRef": "unit11_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_04",
+          "lessonId": "unit11_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I will swim at the beach.",
+            "tokens": [
+              "werde",
+              "Ich",
+              "am",
+              "Strand",
+              "schwimmen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit11_vocab_005",
+              "unit11_vocab_012"
+            ]
+          },
+          "tags": [
+            "production",
+            "werden"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_05",
+          "lessonId": "unit11_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I like playing football.",
+            "tokens": [
+              "spiele",
+              "Ich",
+              "gern",
+              "Fußball",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit11_vocab_024",
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "production",
+            "gern"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_06",
+          "lessonId": "unit11_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Maybe we will go on an outing.",
+            "tokens": [
+              "werden",
+              "Vielleicht",
+              "wir",
+              "einen",
+              "Ausflug",
+              "machen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "vocabRefs": [
+              "unit11_vocab_022",
+              "unit11_vocab_020",
+              "unit11_vocab_029",
+              "unit02_vocab_016"
+            ]
+          },
+          "tags": [
+            "production",
+            "werden"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_07",
+          "lessonId": "unit11_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich werde am Strand schwimmen.",
+            "options": [
+              "I will swim at the beach.",
+              "I will hike at the mountain.",
+              "I will read at home.",
+              "I will travel to the sea."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit11_vocab_005",
+              "unit11_vocab_012"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_08",
+          "lessonId": "unit11_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich werde schwimmen.",
+            "correctAnswers": [
+              "Ich werde schwimmen",
+              "Ich werde schwimmen."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_09",
+          "lessonId": "unit11_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich spiele gern Fußball.",
+            "correctAnswers": [
+              "Ich spiele gern Fußball",
+              "Ich spiele gern Fußball."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_10",
+          "lessonId": "unit11_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ werde ich wandern.",
+            "promptEn": "Tomorrow I will hike.",
+            "correctAnswers": [
+              "Morgen"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_033",
+              "unit11_vocab_020",
+              "unit11_vocab_014"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit11_lesson_05_ex_11",
+          "lessonId": "unit11_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die Idee ist ___.",
+            "promptEn": "The idea is good.",
+            "correctAnswers": [
+              "gut"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_032"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit11_quiz",
+    "unitId": "unit_11",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit11_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "leisure_vocab",
+        "remediationSourceLessonId": "unit11_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"der Strand\" mean?",
+          "options": [
+            "beach",
+            "mountain",
+            "sea",
+            "museum"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "leisure_vocab",
+        "remediationSourceLessonId": "unit11_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"die Mannschaft\" mean?",
+          "options": [
+            "team",
+            "game",
+            "ball",
+            "match"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_028"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "werden_conjugation",
+        "remediationSourceLessonId": "unit11_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich ___ schwimmen.",
+          "promptEn": "I will swim.",
+          "correctAnswers": [
+            "werde"
+          ],
+          "vocabRefs": [
+            "unit11_vocab_020"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "werden_conjugation",
+        "remediationSourceLessonId": "unit11_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"werden\" goes with \"ihr\"?",
+          "options": [
+            "werdet",
+            "werden",
+            "wird",
+            "wirst"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_020"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_05",
+        "order": 5,
+        "type": "tap_to_build",
+        "objectiveTag": "infinitive_placement_inversion",
+        "remediationSourceLessonId": "unit11_lesson_02",
+        "payload": {
+          "promptEn": "Build: Tomorrow I will hike.",
+          "tokens": [
+            "werde",
+            "Morgen",
+            "ich",
+            "wandern",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit11_vocab_020",
+            "unit06_vocab_033",
+            "unit11_vocab_014"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "gern_placement",
+        "remediationSourceLessonId": "unit11_lesson_03",
+        "payload": {
+          "sentenceDe": "Ich spiele ___ Fußball.",
+          "promptEn": "I like playing football.",
+          "correctAnswers": [
+            "gern"
+          ],
+          "vocabRefs": [
+            "unit11_vocab_024"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "gern_placement",
+        "remediationSourceLessonId": "unit11_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which sentence means \"I don't like reading\"?",
+          "options": [
+            "Ich lese nicht gern.",
+            "Ich mag nicht lesen.",
+            "Ich lese nicht.",
+            "Ich habe kein Buch."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_024",
+            "unit11_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_08",
+        "order": 8,
+        "type": "multiple_choice",
+        "objectiveTag": "gern_vs_moegen",
+        "remediationSourceLessonId": "unit11_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which sentence expresses liking the thing football itself (not the activity of playing it)?",
+          "options": [
+            "Ich mag Fußball.",
+            "Ich spiele gern Fußball.",
+            "Ich spiele Fußball.",
+            "Ich habe Fußball."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_027",
+            "unit02_vocab_004"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_09",
+        "order": 9,
+        "type": "multiple_choice",
+        "objectiveTag": "leisure_vocab",
+        "remediationSourceLessonId": "unit11_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"das Picknick\" mean?",
+          "options": [
+            "picnic",
+            "outing",
+            "idea",
+            "weather"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_031"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_10",
+        "order": 10,
+        "type": "listen_and_select",
+        "objectiveTag": "leisure_vocab",
+        "remediationSourceLessonId": "unit11_lesson_04",
+        "payload": {
+          "ttsText": "Das Wetter ist sonnig.",
+          "options": [
+            "The weather is sunny.",
+            "The weather is rainy.",
+            "The weather is cold.",
+            "The weather is warm."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_033",
+            "unit11_vocab_034"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_11",
+        "order": 11,
+        "type": "fill_in_blank",
+        "objectiveTag": "lesen_ich_form",
+        "remediationSourceLessonId": "unit11_lesson_01",
+        "payload": {
+          "sentenceDe": "Ich ___ ein Buch.",
+          "promptEn": "I read a book.",
+          "correctAnswers": [
+            "lese"
+          ],
+          "vocabRefs": [
+            "unit11_vocab_013",
+            "unit02_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_10_interleave",
+        "remediationSourceLessonId": "unit10_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"müssen\" goes with \"wir\"?",
+          "options": [
+            "müssen",
+            "muss",
+            "musst",
+            "müsst"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit10_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit11_quiz_ex_13",
+        "order": 13,
+        "type": "listen_and_select",
+        "objectiveTag": "unit1_10_interleave",
+        "remediationSourceLessonId": "unit10_lesson_03",
+        "payload": {
+          "ttsText": "Ich kann gut Deutsch sprechen.",
+          "options": [
+            "I can speak German well.",
+            "I must speak German well.",
+            "I will speak German well.",
+            "I like to speak German."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit10_vocab_028",
+            "unit02_vocab_037"
+          ]
+        }
+      }
+    ]
+  }
+}

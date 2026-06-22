@@ -1,0 +1,1815 @@
+{
+  "unit": {
+    "id": "unit_05",
+    "level": "A1",
+    "order": 5,
+    "title": "My Home",
+    "description": "Describe where you live — the rooms in your home and what's in them. Learn the accusative case, German's first full case paradigm, by generalizing the einen pattern you already met with haben in Unit 4. Learn es gibt (\"there is/are\") to state what exists somewhere. By the end you can describe your home room by room.",
+    "grammarFocus": [
+      "Accusative case — definite articles (der→den, die→die, das→das, plural die→die — only the masculine form changes)",
+      "Accusative case — indefinite articles (ein→einen, eine→eine, ein→ein — same masculine-only change as haben)",
+      "es gibt + accusative, the standard construction for \"there is/are\"",
+      "Continued reuse of der/die/das gender agreement (Unit 3) now applied across a second case"
+    ],
+    "vocabFocus": [
+      "rooms of a home",
+      "furniture & fixtures",
+      "descriptive adjectives for living spaces (bright/dark/cozy/quiet/loud)",
+      "neighbors",
+      "rent"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit05_lesson_01",
+      "unitId": "unit_05",
+      "order": 1,
+      "title": "Vocabulary: Rooms of a Home",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall the names of the rooms in a home, as raw vocabulary, ahead of the accusative/es gibt grammar that lands in Lessons 2–3.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit05_lesson_01_ex_01",
+          "lessonId": "unit05_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Bruder\" mean?",
+            "options": [
+              "brother",
+              "sister",
+              "son",
+              "daughter"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "unit04-recall",
+            "family"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_02",
+          "lessonId": "unit05_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Mutter\" mean?",
+            "options": [
+              "mother",
+              "father",
+              "sister",
+              "daughter"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_002"
+            ]
+          },
+          "tags": [
+            "unit04-recall",
+            "family"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_03",
+          "lessonId": "unit05_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Haus",
+                "right": "house",
+                "vocabRef": "unit05_vocab_001"
+              },
+              {
+                "left": "die Wohnung",
+                "right": "apartment",
+                "vocabRef": "unit05_vocab_002"
+              },
+              {
+                "left": "das Zimmer",
+                "right": "room",
+                "vocabRef": "unit05_vocab_003"
+              },
+              {
+                "left": "das Schlafzimmer",
+                "right": "bedroom",
+                "vocabRef": "unit05_vocab_004"
+              },
+              {
+                "left": "das Wohnzimmer",
+                "right": "living room",
+                "vocabRef": "unit05_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_04",
+          "lessonId": "unit05_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Küche",
+                "right": "kitchen",
+                "vocabRef": "unit05_vocab_006"
+              },
+              {
+                "left": "das Bad",
+                "right": "bathroom",
+                "vocabRef": "unit05_vocab_007"
+              },
+              {
+                "left": "der Flur",
+                "right": "hallway",
+                "vocabRef": "unit05_vocab_008"
+              },
+              {
+                "left": "der Balkon",
+                "right": "balcony",
+                "vocabRef": "unit05_vocab_009"
+              },
+              {
+                "left": "das Esszimmer",
+                "right": "dining room",
+                "vocabRef": "unit05_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_05",
+          "lessonId": "unit05_lesson_01",
+          "order": 5,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"kitchen\"?",
+            "options": [
+              "die Küche",
+              "das Bad",
+              "der Flur",
+              "das Esszimmer"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_006"
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_06",
+          "lessonId": "unit05_lesson_01",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"apartment\"?",
+            "options": [
+              "die Wohnung",
+              "das Haus",
+              "das Zimmer",
+              "der Balkon"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_002"
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_07",
+          "lessonId": "unit05_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "das Schlafzimmer",
+            "options": [
+              "bedroom",
+              "living room",
+              "house",
+              "apartment"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_004"
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms",
+            "listening",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_08",
+          "lessonId": "unit05_lesson_01",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die ___ ist klein.",
+            "promptEn": "The kitchen is small.",
+            "correctAnswers": [
+              "Küche"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_006"
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit05_lesson_01_ex_09",
+          "lessonId": "unit05_lesson_01",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das ___ ist groß.",
+            "promptEn": "The living room is big.",
+            "correctAnswers": [
+              "Wohnzimmer"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_005"
+            ]
+          },
+          "tags": [
+            "home",
+            "rooms",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit05_lesson_02",
+      "unitId": "unit_05",
+      "order": 2,
+      "title": "Grammar A: The accusative case",
+      "type": "Grammar A",
+      "learningObjective": "Generalize the einen pattern from Unit 4's haben into the full accusative-case paradigm for definite and indefinite articles, and apply it with a second transitive verb (brauchen, Unit 2).",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit05_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit05_lesson_02_ex_01",
+          "lessonId": "unit05_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Ich habe ___ Bruder. (Which form did \"haben\" use with \"Bruder\"?)",
+            "options": [
+              "einen",
+              "ein",
+              "eine",
+              "der"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "unit04-recall",
+            "accusative-primer"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_02",
+          "lessonId": "unit05_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Tisch\" mean?",
+            "options": [
+              "table",
+              "chair",
+              "window",
+              "picture"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_001"
+            ]
+          },
+          "tags": [
+            "unit03-recall",
+            "objects"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_03",
+          "lessonId": "unit05_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Tisch",
+                "right": "den Tisch",
+                "vocabRef": "unit03_vocab_001"
+              },
+              {
+                "left": "die Lampe",
+                "right": "die Lampe (unchanged)",
+                "vocabRef": "unit03_vocab_005"
+              },
+              {
+                "left": "das Bild",
+                "right": "das Bild (unchanged)",
+                "vocabRef": "unit03_vocab_017"
+              },
+              {
+                "left": "die Brüder",
+                "right": "die Brüder (plural, unchanged)",
+                "vocabRef": "unit04_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "accusative",
+            "case-contrast"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_04",
+          "lessonId": "unit05_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Ich brauche ___ Stuhl. (Pick the correct accusative form of \"ein\" for \"der Stuhl\", masculine.)",
+            "options": [
+              "einen",
+              "ein",
+              "eine",
+              "der"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_002"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "indefinite-article"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_05",
+          "lessonId": "unit05_lesson_02",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I need a table.",
+            "tokens": [
+              "brauche",
+              "Ich",
+              "einen",
+              "Tisch",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit02_vocab_017",
+              "unit03_vocab_001"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_06",
+          "lessonId": "unit05_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You have a chair.",
+            "tokens": [
+              "hast",
+              "Du",
+              "einen",
+              "Stuhl",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit03_vocab_002"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_07",
+          "lessonId": "unit05_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Wir brauchen ___ Lampe. (Pick the correctly declined article — feminine, accusative.)",
+            "options": [
+              "die",
+              "den",
+              "das",
+              "einen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_005"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "case-agreement"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_08",
+          "lessonId": "unit05_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Lampe",
+            "options": [
+              "lamp",
+              "table",
+              "chair",
+              "picture"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_005"
+            ]
+          },
+          "tags": [
+            "accusative"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_09",
+          "lessonId": "unit05_lesson_02",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich brauche ___ Stuhl.",
+            "promptEn": "I need a chair.",
+            "correctAnswers": [
+              "einen"
+            ],
+            "vocabRefs": [
+              "unit03_vocab_002"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_10",
+          "lessonId": "unit05_lesson_02",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Sie hat ___ Lampe.",
+            "promptEn": "She has the lamp.",
+            "correctAnswers": [
+              "die"
+            ],
+            "vocabRefs": [
+              "unit03_vocab_005"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit05_lesson_03",
+      "unitId": "unit_05",
+      "order": 3,
+      "title": "Grammar B: es gibt + furniture",
+      "type": "Grammar B",
+      "learningObjective": "Use es gibt (\"there is/are\") with accusative objects to state what furniture exists in a room.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit05_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit05_lesson_03_ex_01",
+          "lessonId": "unit05_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"das Wohnzimmer\" mean?",
+            "options": [
+              "living room",
+              "bedroom",
+              "kitchen",
+              "bathroom"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_005"
+            ]
+          },
+          "tags": [
+            "home-recall",
+            "rooms"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_02",
+          "lessonId": "unit05_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Küche\" mean?",
+            "options": [
+              "kitchen",
+              "bathroom",
+              "hallway",
+              "balcony"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_006"
+            ]
+          },
+          "tags": [
+            "home-recall",
+            "rooms"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_03",
+          "lessonId": "unit05_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "es gibt",
+                "right": "there is / there are",
+                "vocabRef": "unit05_vocab_011"
+              },
+              {
+                "left": "das Bett",
+                "right": "bed",
+                "vocabRef": "unit05_vocab_012"
+              },
+              {
+                "left": "das Sofa",
+                "right": "sofa / couch",
+                "vocabRef": "unit05_vocab_013"
+              },
+              {
+                "left": "der Schrank",
+                "right": "wardrobe / cupboard",
+                "vocabRef": "unit05_vocab_014"
+              },
+              {
+                "left": "das Regal",
+                "right": "shelf",
+                "vocabRef": "unit05_vocab_015"
+              }
+            ]
+          },
+          "tags": [
+            "es-gibt",
+            "furniture"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_04",
+          "lessonId": "unit05_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Spiegel",
+                "right": "mirror",
+                "vocabRef": "unit05_vocab_016"
+              },
+              {
+                "left": "die Dusche",
+                "right": "shower",
+                "vocabRef": "unit05_vocab_017"
+              },
+              {
+                "left": "die Badewanne",
+                "right": "bathtub",
+                "vocabRef": "unit05_vocab_018"
+              },
+              {
+                "left": "der Herd",
+                "right": "stove",
+                "vocabRef": "unit05_vocab_019"
+              },
+              {
+                "left": "der Kühlschrank",
+                "right": "refrigerator",
+                "vocabRef": "unit05_vocab_020"
+              }
+            ]
+          },
+          "tags": [
+            "furniture",
+            "bathroom-kitchen"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_05",
+          "lessonId": "unit05_lesson_03",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Teppich",
+                "right": "rug / carpet",
+                "vocabRef": "unit05_vocab_021"
+              },
+              {
+                "left": "die Vorhänge",
+                "right": "curtains",
+                "vocabRef": "unit05_vocab_022"
+              },
+              {
+                "left": "die Treppe",
+                "right": "stairs / staircase",
+                "vocabRef": "unit05_vocab_023"
+              },
+              {
+                "left": "oben",
+                "right": "upstairs / above",
+                "vocabRef": "unit05_vocab_024"
+              },
+              {
+                "left": "unten",
+                "right": "downstairs / below",
+                "vocabRef": "unit05_vocab_025"
+              }
+            ]
+          },
+          "tags": [
+            "furniture",
+            "house-layout"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_06",
+          "lessonId": "unit05_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: There is a wardrobe.",
+            "tokens": [
+              "gibt",
+              "Es",
+              "einen",
+              "Schrank",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit05_vocab_011",
+              "unit05_vocab_014"
+            ]
+          },
+          "tags": [
+            "es-gibt",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_07",
+          "lessonId": "unit05_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: In the living room there's a sofa.",
+            "tokens": [
+              "gibt",
+              "Im Wohnzimmer",
+              "es",
+              "ein",
+              "Sofa",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit05_vocab_005",
+              "unit05_vocab_011",
+              "unit05_vocab_013"
+            ]
+          },
+          "tags": [
+            "es-gibt",
+            "word-order",
+            "fixed-phrase-locative"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_08",
+          "lessonId": "unit05_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Kühlschrank",
+            "options": [
+              "refrigerator",
+              "stove",
+              "mirror",
+              "shower"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_020"
+            ]
+          },
+          "tags": [
+            "furniture",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_09",
+          "lessonId": "unit05_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es gibt ___ Tisch im Esszimmer.",
+            "promptEn": "There is a table in the dining room.",
+            "correctAnswers": [
+              "einen"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_011",
+              "unit03_vocab_001",
+              "unit05_vocab_010"
+            ]
+          },
+          "tags": [
+            "es-gibt",
+            "accusative",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit05_lesson_03_ex_10",
+          "lessonId": "unit05_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es gibt ___ Bett im Schlafzimmer.",
+            "promptEn": "There is a bed in the bedroom.",
+            "correctAnswers": [
+              "ein"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_011",
+              "unit05_vocab_012",
+              "unit05_vocab_004"
+            ]
+          },
+          "tags": [
+            "es-gibt",
+            "accusative",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit05_lesson_04",
+      "unitId": "unit_05",
+      "order": 4,
+      "title": "Skills: Describing Your Home (Reading)",
+      "type": "Skills",
+      "learningObjective": "Describe what a home or room is like (bright, cozy, quiet…) and comprehend a short written/spoken home description.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit05_lesson_04_ex_01",
+          "lessonId": "unit05_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "das Sofa",
+            "options": [
+              "sofa",
+              "bed",
+              "wardrobe",
+              "shelf"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_013"
+            ]
+          },
+          "tags": [
+            "home-recall",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_02",
+          "lessonId": "unit05_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Küche",
+            "options": [
+              "kitchen",
+              "bathroom",
+              "hallway",
+              "balcony"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_006"
+            ]
+          },
+          "tags": [
+            "home-recall",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_03",
+          "lessonId": "unit05_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "hell",
+                "right": "bright",
+                "vocabRef": "unit05_vocab_026"
+              },
+              {
+                "left": "dunkel",
+                "right": "dark",
+                "vocabRef": "unit05_vocab_027"
+              },
+              {
+                "left": "gemütlich",
+                "right": "cozy",
+                "vocabRef": "unit05_vocab_028"
+              },
+              {
+                "left": "modern",
+                "right": "modern",
+                "vocabRef": "unit05_vocab_029"
+              },
+              {
+                "left": "ruhig",
+                "right": "quiet",
+                "vocabRef": "unit05_vocab_030"
+              }
+            ]
+          },
+          "tags": [
+            "adjectives",
+            "home-description"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_04",
+          "lessonId": "unit05_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "laut",
+                "right": "loud",
+                "vocabRef": "unit05_vocab_031"
+              },
+              {
+                "left": "der Keller",
+                "right": "basement / cellar",
+                "vocabRef": "unit05_vocab_032"
+              },
+              {
+                "left": "die Garage",
+                "right": "garage",
+                "vocabRef": "unit05_vocab_033"
+              },
+              {
+                "left": "der Nachbar",
+                "right": "neighbor (male)",
+                "vocabRef": "unit05_vocab_034"
+              }
+            ]
+          },
+          "tags": [
+            "adjectives",
+            "neighbors"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_05",
+          "lessonId": "unit05_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Nachbarin",
+                "right": "neighbor (female)",
+                "vocabRef": "unit05_vocab_035"
+              },
+              {
+                "left": "die Miete",
+                "right": "rent",
+                "vocabRef": "unit05_vocab_036"
+              }
+            ]
+          },
+          "tags": [
+            "home-finances",
+            "neighbors"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_06",
+          "lessonId": "unit05_lesson_04",
+          "order": 6,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Tom. Ich wohne in einer Wohnung. Die Wohnung ist klein, aber gemütlich. Es gibt ein Wohnzimmer und eine Küche. Im Wohnzimmer gibt es ein Sofa und einen Tisch. In der Küche gibt es einen Kühlschrank. Mein Schlafzimmer ist oben. Es ist hell und ruhig. Es gibt ein Bett und einen Schrank. Das Bad ist unten. Meine Wohnung ist nicht groß, aber ich liebe sie!",
+            "wordCount": 67,
+            "questions": [
+              {
+                "promptEn": "Is Tom's apartment big or small?",
+                "options": [
+                  "Small",
+                  "Big",
+                  "Medium",
+                  "Not stated"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What's in the living room?",
+                "options": [
+                  "A sofa and a table",
+                  "A bed and a wardrobe",
+                  "A shower and a mirror",
+                  "A rug and curtains"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Where is Tom's bedroom?",
+                "options": [
+                  "Upstairs",
+                  "Downstairs",
+                  "In the basement",
+                  "Not stated"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does Tom have in his bedroom?",
+                "options": [
+                  "A bed and a wardrobe",
+                  "A sofa and a table",
+                  "A refrigerator",
+                  "A bathtub"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_07",
+          "lessonId": "unit05_lesson_04",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Das Schlafzimmer ist ruhig.",
+            "options": [
+              "The bedroom is quiet.",
+              "The bedroom is loud.",
+              "The kitchen is modern.",
+              "The hallway is dark."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_004",
+              "unit05_vocab_030"
+            ]
+          },
+          "tags": [
+            "adjectives",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_08",
+          "lessonId": "unit05_lesson_04",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, is Tom's bedroom bright or dark?",
+            "options": [
+              "Bright",
+              "Dark",
+              "Not stated",
+              "Both"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_026"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_09",
+          "lessonId": "unit05_lesson_04",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Schlafzimmer ist ___.",
+            "promptEn": "The bedroom is bright.",
+            "correctAnswers": [
+              "hell"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_004",
+              "unit05_vocab_026"
+            ]
+          },
+          "tags": [
+            "adjectives",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit05_lesson_04_ex_10",
+          "lessonId": "unit05_lesson_04",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Wohnzimmer ist ___.",
+            "promptEn": "The living room is cozy.",
+            "correctAnswers": [
+              "gemütlich"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_005",
+              "unit05_vocab_028"
+            ]
+          },
+          "tags": [
+            "adjectives",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit05_lesson_05",
+      "unitId": "unit_05",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences describing a home room by room, and demonstrate mastery of all Unit 5 vocab and grammar to pass the unit gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit05_grammar_001",
+        "unit05_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit05_lesson_05_ex_01",
+          "lessonId": "unit05_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"apartment\"?",
+            "options": [
+              "die Wohnung",
+              "das Haus",
+              "das Zimmer",
+              "der Flur"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_002"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "rooms"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_02",
+          "lessonId": "unit05_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"cozy\"?",
+            "options": [
+              "gemütlich",
+              "laut",
+              "dunkel",
+              "modern"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_028"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_03",
+          "lessonId": "unit05_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Wohnung",
+                "right": "apartment",
+                "vocabRef": "unit05_vocab_002"
+              },
+              {
+                "left": "das Sofa",
+                "right": "sofa / couch",
+                "vocabRef": "unit05_vocab_013"
+              },
+              {
+                "left": "der Schrank",
+                "right": "wardrobe / cupboard",
+                "vocabRef": "unit05_vocab_014"
+              },
+              {
+                "left": "gemütlich",
+                "right": "cozy",
+                "vocabRef": "unit05_vocab_028"
+              },
+              {
+                "left": "die Miete",
+                "right": "rent",
+                "vocabRef": "unit05_vocab_036"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_04",
+          "lessonId": "unit05_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I live in an apartment.",
+            "tokens": [
+              "wohne",
+              "Ich",
+              "in einer Wohnung",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit02_vocab_012",
+              "unit05_vocab_002"
+            ]
+          },
+          "tags": [
+            "production",
+            "fixed-phrase-locative"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_05",
+          "lessonId": "unit05_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: There is a living room.",
+            "tokens": [
+              "gibt",
+              "Es",
+              "ein",
+              "Wohnzimmer",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit05_vocab_011",
+              "unit05_vocab_005"
+            ]
+          },
+          "tags": [
+            "production",
+            "es-gibt"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_06",
+          "lessonId": "unit05_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: In the living room there's a sofa.",
+            "tokens": [
+              "gibt",
+              "Im Wohnzimmer",
+              "es",
+              "ein",
+              "Sofa",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit05_vocab_005",
+              "unit05_vocab_011",
+              "unit05_vocab_013"
+            ]
+          },
+          "tags": [
+            "production",
+            "es-gibt",
+            "fixed-phrase-locative"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_07",
+          "lessonId": "unit05_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Die Küche ist klein.",
+            "options": [
+              "The kitchen is small.",
+              "The bathroom is big.",
+              "The hallway is dark.",
+              "The living room is loud."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_006"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_08",
+          "lessonId": "unit05_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Es gibt einen Tisch.",
+            "correctAnswers": [
+              "Es gibt einen Tisch",
+              "Es gibt einen Tisch."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_09",
+          "lessonId": "unit05_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Die Küche ist klein.",
+            "correctAnswers": [
+              "Die Küche ist klein",
+              "Die Küche ist klein."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_10",
+          "lessonId": "unit05_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Bad ist ___.",
+            "promptEn": "The bathroom is small.",
+            "correctAnswers": [
+              "klein"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_007"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit05_lesson_05_ex_11",
+          "lessonId": "unit05_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es gibt ___ Schrank im Schlafzimmer.",
+            "promptEn": "There is a wardrobe in the bedroom.",
+            "correctAnswers": [
+              "einen"
+            ],
+            "vocabRefs": [
+              "unit05_vocab_011",
+              "unit05_vocab_014",
+              "unit05_vocab_004"
+            ]
+          },
+          "tags": [
+            "production",
+            "accusative",
+            "retrieval"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit05_quiz",
+    "unitId": "unit_05",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit05_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "room_vocab",
+        "remediationSourceLessonId": "unit05_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"die Küche\" mean?",
+          "options": [
+            "kitchen",
+            "bathroom",
+            "hallway",
+            "balcony"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_006"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "room_vocab",
+        "remediationSourceLessonId": "unit05_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"das Schlafzimmer\" mean?",
+          "options": [
+            "bedroom",
+            "living room",
+            "dining room",
+            "balcony"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_004"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "accusative_definite_article",
+        "remediationSourceLessonId": "unit05_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich sehe ___ Tisch.",
+          "promptEn": "I see the table.",
+          "correctAnswers": [
+            "den"
+          ],
+          "vocabRefs": [
+            "unit03_vocab_001"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "accusative_indefinite_article",
+        "remediationSourceLessonId": "unit05_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Ich brauche ___ Stuhl. (Pick the correct accusative indefinite article.)",
+          "options": [
+            "einen",
+            "ein",
+            "eine",
+            "der"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit03_vocab_002"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_05",
+        "order": 5,
+        "type": "tap_to_build",
+        "objectiveTag": "accusative_indefinite_article",
+        "remediationSourceLessonId": "unit05_lesson_02",
+        "payload": {
+          "promptEn": "Build: I need a table.",
+          "tokens": [
+            "brauche",
+            "Ich",
+            "einen",
+            "Tisch",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit02_vocab_017",
+            "unit03_vocab_001"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "accusative_definite_article",
+        "remediationSourceLessonId": "unit05_lesson_02",
+        "payload": {
+          "sentenceDe": "Wir haben ___ Lampe.",
+          "promptEn": "We have the lamp.",
+          "correctAnswers": [
+            "die"
+          ],
+          "vocabRefs": [
+            "unit03_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "es_gibt_accusative",
+        "remediationSourceLessonId": "unit05_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Es gibt ___ Bett im Schlafzimmer. (Pick the correct accusative form — neuter.)",
+          "options": [
+            "ein",
+            "einen",
+            "eine",
+            "das"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_012"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_08",
+        "order": 8,
+        "type": "tap_to_build",
+        "objectiveTag": "es_gibt_accusative",
+        "remediationSourceLessonId": "unit05_lesson_03",
+        "payload": {
+          "promptEn": "Build: There is a wardrobe.",
+          "tokens": [
+            "gibt",
+            "Es",
+            "einen",
+            "Schrank",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit05_vocab_011",
+            "unit05_vocab_014"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_09",
+        "order": 9,
+        "type": "listen_and_select",
+        "objectiveTag": "furniture_vocab",
+        "remediationSourceLessonId": "unit05_lesson_03",
+        "payload": {
+          "ttsText": "der Kühlschrank",
+          "options": [
+            "refrigerator",
+            "stove",
+            "mirror",
+            "shower"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_020"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_10",
+        "order": 10,
+        "type": "fill_in_blank",
+        "objectiveTag": "furniture_vocab",
+        "remediationSourceLessonId": "unit05_lesson_03",
+        "payload": {
+          "sentenceDe": "Es gibt ___ Sofa im Wohnzimmer.",
+          "promptEn": "There is a sofa in the living room.",
+          "correctAnswers": [
+            "ein"
+          ],
+          "vocabRefs": [
+            "unit05_vocab_011",
+            "unit05_vocab_013",
+            "unit05_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_11",
+        "order": 11,
+        "type": "multiple_choice",
+        "objectiveTag": "home_adjectives",
+        "remediationSourceLessonId": "unit05_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"gemütlich\" mean?",
+          "options": [
+            "cozy",
+            "loud",
+            "dark",
+            "modern"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_028"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_12",
+        "order": 12,
+        "type": "listen_and_select",
+        "objectiveTag": "home_adjectives",
+        "remediationSourceLessonId": "unit05_lesson_04",
+        "payload": {
+          "ttsText": "Das Zimmer ist dunkel.",
+          "options": [
+            "The room is dark.",
+            "The room is bright.",
+            "The room is loud.",
+            "The room is modern."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_003",
+            "unit05_vocab_027"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_13",
+        "order": 13,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_4_interleave",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"haben\" goes with \"wir\"?",
+          "options": [
+            "haben",
+            "habe",
+            "hast",
+            "hat"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit05_quiz_ex_14",
+        "order": 14,
+        "type": "listen_and_select",
+        "objectiveTag": "unit1_4_interleave",
+        "remediationSourceLessonId": "unit04_lesson_04",
+        "payload": {
+          "ttsText": "Mein Vater ist stark.",
+          "options": [
+            "My father is strong.",
+            "My mother is nice.",
+            "My brother is funny.",
+            "My sister is smart."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_003",
+            "unit04_vocab_038"
+          ]
+        }
+      }
+    ]
+  }
+}

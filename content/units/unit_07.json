@@ -1,0 +1,1986 @@
+{
+  "unit": {
+    "id": "unit_07",
+    "level": "A1",
+    "order": 7,
+    "title": "Food & Drink",
+    "description": "Talk about food and drink, order at a café or restaurant, and say what you like. Learn möchten (\"would like\") for polite requests — the first real productive use of the full accusative case taught in Unit 5 — and mögen (\"to like\") for general preferences, plus a first look at how German plural nouns are formed. By the end you can order a meal and say what foods you like and don't like.",
+    "grammarFocus": [
+      "möchten (present tense, all persons) for polite requests, applied with Unit 5's full accusative case (der → den / ein → einen, masculine-only) on real food/drink nouns",
+      "mögen (present tense, irregular singular: mag/magst/mag, regular plural: mögen/mögt/mögen) for general liking, contrasted directly with möchten's specific-request meaning",
+      "Descriptive survey of common plural-noun formation patterns (-e, -en, -er + umlaut, -s, umlaut-only, no-change), drawn from nouns already taught since Unit 1 — explicitly not a prescriptive rule system"
+    ],
+    "vocabFocus": [
+      "food items",
+      "drinks",
+      "quantity/container words",
+      "restaurant and café vocabulary",
+      "ordering phrases",
+      "hungrig/durstig"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit07_lesson_01",
+      "unitId": "unit_07",
+      "order": 1,
+      "title": "Vocabulary: Food & Drink",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall core food and drink nouns, as raw vocabulary, ahead of the möchten/mögen grammar that lands in Lessons 2–3.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit07_lesson_01_ex_01",
+          "lessonId": "unit07_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"aufstehen\" mean?",
+            "options": [
+              "to get up",
+              "to sleep",
+              "to eat",
+              "to work"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "unit06-recall",
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_02",
+          "lessonId": "unit07_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Tag\" mean?",
+            "options": [
+              "day",
+              "week",
+              "month",
+              "hour"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_025"
+            ]
+          },
+          "tags": [
+            "unit06-recall",
+            "time"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_03",
+          "lessonId": "unit07_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Brot",
+                "right": "bread",
+                "vocabRef": "unit07_vocab_001"
+              },
+              {
+                "left": "der Käse",
+                "right": "cheese",
+                "vocabRef": "unit07_vocab_002"
+              },
+              {
+                "left": "der Apfel",
+                "right": "apple",
+                "vocabRef": "unit07_vocab_003"
+              },
+              {
+                "left": "die Banane",
+                "right": "banana",
+                "vocabRef": "unit07_vocab_004"
+              },
+              {
+                "left": "das Wasser",
+                "right": "water",
+                "vocabRef": "unit07_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_04",
+          "lessonId": "unit07_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Kaffee",
+                "right": "coffee",
+                "vocabRef": "unit07_vocab_006"
+              },
+              {
+                "left": "der Tee",
+                "right": "tea",
+                "vocabRef": "unit07_vocab_007"
+              },
+              {
+                "left": "die Milch",
+                "right": "milk",
+                "vocabRef": "unit07_vocab_008"
+              },
+              {
+                "left": "der Saft",
+                "right": "juice",
+                "vocabRef": "unit07_vocab_009"
+              },
+              {
+                "left": "der Reis",
+                "right": "rice",
+                "vocabRef": "unit07_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "drinks",
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_05",
+          "lessonId": "unit07_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Suppe",
+                "right": "soup",
+                "vocabRef": "unit07_vocab_011"
+              },
+              {
+                "left": "das Ei",
+                "right": "egg",
+                "vocabRef": "unit07_vocab_012"
+              },
+              {
+                "left": "der Kuchen",
+                "right": "cake",
+                "vocabRef": "unit07_vocab_013"
+              },
+              {
+                "left": "der Zucker",
+                "right": "sugar",
+                "vocabRef": "unit07_vocab_014"
+              }
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_06",
+          "lessonId": "unit07_lesson_01",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "essen",
+                "right": "to eat",
+                "vocabRef": "unit07_vocab_041"
+              },
+              {
+                "left": "trinken",
+                "right": "to drink",
+                "vocabRef": "unit07_vocab_042"
+              }
+            ]
+          },
+          "tags": [
+            "food",
+            "drink",
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_07",
+          "lessonId": "unit07_lesson_01",
+          "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Salz",
+                "right": "salt",
+                "vocabRef": "unit07_vocab_043"
+              },
+              {
+                "left": "das Öl",
+                "right": "oil",
+                "vocabRef": "unit07_vocab_044"
+              },
+              {
+                "left": "die Butter",
+                "right": "butter",
+                "vocabRef": "unit07_vocab_045"
+              },
+              {
+                "left": "der Schinken",
+                "right": "ham",
+                "vocabRef": "unit07_vocab_046"
+              },
+              {
+                "left": "die Birne",
+                "right": "pear",
+                "vocabRef": "unit07_vocab_047"
+              }
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_08",
+          "lessonId": "unit07_lesson_01",
+          "order": 8,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Hähnchen",
+                "right": "chicken",
+                "vocabRef": "unit07_vocab_048"
+              },
+              {
+                "left": "der Wein",
+                "right": "wine",
+                "vocabRef": "unit07_vocab_049"
+              }
+            ]
+          },
+          "tags": [
+            "food",
+            "drink"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_09",
+          "lessonId": "unit07_lesson_01",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"apple\"?",
+            "options": [
+              "der Apfel",
+              "die Banane",
+              "das Brot",
+              "der Käse"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "food",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_10",
+          "lessonId": "unit07_lesson_01",
+          "order": 10,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"soup\"?",
+            "options": [
+              "die Suppe",
+              "das Ei",
+              "der Kuchen",
+              "der Zucker"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_011"
+            ]
+          },
+          "tags": [
+            "food",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_11",
+          "lessonId": "unit07_lesson_01",
+          "order": 11,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Tee",
+            "options": [
+              "tea",
+              "coffee",
+              "juice",
+              "soup"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_007"
+            ]
+          },
+          "tags": [
+            "drinks",
+            "listening",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_12",
+          "lessonId": "unit07_lesson_01",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das ___ ist gut.",
+            "promptEn": "The bread is good.",
+            "correctAnswers": [
+              "Brot"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_001"
+            ]
+          },
+          "tags": [
+            "food",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit07_lesson_01_ex_13",
+          "lessonId": "unit07_lesson_01",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Der ___ ist rot.",
+            "promptEn": "The apple is red.",
+            "correctAnswers": [
+              "Apfel"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_003",
+              "unit03_vocab_027"
+            ]
+          },
+          "tags": [
+            "food",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit07_lesson_02",
+      "unitId": "unit_07",
+      "order": 2,
+      "title": "Grammar A: möchten (would like) + accusative ordering",
+      "type": "Grammar A",
+      "learningObjective": "Conjugate möchten across all persons and use it with the correct accusative article to politely order food and drink.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit07_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit07_lesson_02_ex_01",
+          "lessonId": "unit07_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "\"Der Tisch\" is masculine. Which form goes with it as a direct object — \"ein\" or \"einen\"?",
+            "options": [
+              "einen",
+              "ein",
+              "eine",
+              "der"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_001"
+            ]
+          },
+          "tags": [
+            "unit05-recall",
+            "accusative"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_02",
+          "lessonId": "unit07_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Ich habe ___ Bruder. Which word fits?",
+            "options": [
+              "einen",
+              "eine",
+              "ein",
+              "der"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "unit05-recall",
+            "accusative"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_03",
+          "lessonId": "unit07_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich möchte",
+                "right": "I would like",
+                "vocabRef": "unit07_vocab_015"
+              },
+              {
+                "left": "du möchtest",
+                "right": "you would like",
+                "vocabRef": "unit07_vocab_015"
+              },
+              {
+                "left": "er möchte",
+                "right": "he would like",
+                "vocabRef": "unit07_vocab_015"
+              },
+              {
+                "left": "wir möchten",
+                "right": "we would like",
+                "vocabRef": "unit07_vocab_015"
+              },
+              {
+                "left": "ihr möchtet",
+                "right": "you (pl.) would like",
+                "vocabRef": "unit07_vocab_015"
+              }
+            ]
+          },
+          "tags": [
+            "moechten",
+            "conjugation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_04",
+          "lessonId": "unit07_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Tasse",
+                "right": "cup",
+                "vocabRef": "unit07_vocab_016"
+              },
+              {
+                "left": "das Glas",
+                "right": "glass",
+                "vocabRef": "unit07_vocab_017"
+              },
+              {
+                "left": "das Stück",
+                "right": "piece",
+                "vocabRef": "unit07_vocab_018"
+              },
+              {
+                "left": "das Brötchen",
+                "right": "bread roll",
+                "vocabRef": "unit07_vocab_019"
+              },
+              {
+                "left": "die Pizza",
+                "right": "pizza",
+                "vocabRef": "unit07_vocab_020"
+              }
+            ]
+          },
+          "tags": [
+            "food",
+            "quantity"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_05",
+          "lessonId": "unit07_lesson_02",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Salat",
+                "right": "salad",
+                "vocabRef": "unit07_vocab_021"
+              },
+              {
+                "left": "der Fisch",
+                "right": "fish",
+                "vocabRef": "unit07_vocab_022"
+              },
+              {
+                "left": "das Fleisch",
+                "right": "meat",
+                "vocabRef": "unit07_vocab_023"
+              },
+              {
+                "left": "das Gemüse",
+                "right": "vegetables",
+                "vocabRef": "unit07_vocab_024"
+              },
+              {
+                "left": "das Obst",
+                "right": "fruit",
+                "vocabRef": "unit07_vocab_025"
+              }
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_06",
+          "lessonId": "unit07_lesson_02",
+          "order": 6,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"das Restaurant\" mean?",
+            "options": [
+              "restaurant",
+              "café",
+              "hotel",
+              "shop"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_026"
+            ]
+          },
+          "tags": [
+            "food",
+            "places"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_07",
+          "lessonId": "unit07_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I would like a coffee, please.",
+            "tokens": [
+              "möchte",
+              "Ich",
+              "einen",
+              "Kaffee,",
+              "bitte",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_006"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_08",
+          "lessonId": "unit07_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I would like a soup.",
+            "tokens": [
+              "möchte",
+              "Ich",
+              "eine",
+              "Suppe",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_011"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_09",
+          "lessonId": "unit07_lesson_02",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"möchten\" goes with \"du\"?",
+            "options": [
+              "möchtest",
+              "möchte",
+              "möchten",
+              "möchtet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_015"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "conjugation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_10",
+          "lessonId": "unit07_lesson_02",
+          "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "das Brötchen",
+            "options": [
+              "bread roll",
+              "cup",
+              "glass",
+              "piece"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_019"
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_11",
+          "lessonId": "unit07_lesson_02",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ einen Tee.",
+            "promptEn": "I would like a tea.",
+            "correctAnswers": [
+              "möchte"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_007"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_12",
+          "lessonId": "unit07_lesson_02",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich möchte ___ Suppe.",
+            "promptEn": "I would like a soup.",
+            "correctAnswers": [
+              "eine"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_011"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit07_lesson_03",
+      "unitId": "unit_07",
+      "order": 3,
+      "title": "Grammar B: mögen (to like) + plural noun patterns",
+      "type": "Grammar B",
+      "learningObjective": "Conjugate mögen and use it to express general food preferences (contrasted with möchten's specific request), and recognize the common plural-noun patterns seen since Unit 1.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit07_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit07_lesson_03_ex_01",
+          "lessonId": "unit07_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"möchten\" goes with \"wir\"?",
+            "options": [
+              "möchten",
+              "möchte",
+              "möchtest",
+              "möchtet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_015"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "recall"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_02",
+          "lessonId": "unit07_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Ich möchte einen Apfel\" mean?",
+            "options": [
+              "I would like an apple",
+              "I like apples",
+              "I have an apple",
+              "I need an apple"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "recall"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_03",
+          "lessonId": "unit07_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich mag",
+                "right": "I like",
+                "vocabRef": "unit07_vocab_027"
+              },
+              {
+                "left": "du magst",
+                "right": "you like",
+                "vocabRef": "unit07_vocab_027"
+              },
+              {
+                "left": "er mag",
+                "right": "he likes",
+                "vocabRef": "unit07_vocab_027"
+              },
+              {
+                "left": "wir mögen",
+                "right": "we like",
+                "vocabRef": "unit07_vocab_027"
+              },
+              {
+                "left": "ihr mögt",
+                "right": "you (pl.) like",
+                "vocabRef": "unit07_vocab_027"
+              }
+            ]
+          },
+          "tags": [
+            "mogen",
+            "conjugation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_04",
+          "lessonId": "unit07_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Keks",
+                "right": "cookie",
+                "vocabRef": "unit07_vocab_028"
+              },
+              {
+                "left": "die Kartoffel",
+                "right": "potato",
+                "vocabRef": "unit07_vocab_029"
+              },
+              {
+                "left": "die Tomate",
+                "right": "tomato",
+                "vocabRef": "unit07_vocab_030"
+              },
+              {
+                "left": "die Nudel",
+                "right": "noodle / pasta",
+                "vocabRef": "unit07_vocab_031"
+              },
+              {
+                "left": "lecker",
+                "right": "delicious",
+                "vocabRef": "unit07_vocab_032"
+              }
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_05",
+          "lessonId": "unit07_lesson_03",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I like apples.",
+            "tokens": [
+              "mag",
+              "Ich",
+              "Äpfel",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit07_vocab_027",
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "mogen",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_06",
+          "lessonId": "unit07_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I would like an apple.",
+            "tokens": [
+              "möchte",
+              "Ich",
+              "einen",
+              "Apfel",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "moechten",
+            "contrast",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_07",
+          "lessonId": "unit07_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"mögen\" goes with \"ihr\"?",
+            "options": [
+              "mögt",
+              "mögen",
+              "magst",
+              "mag"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_027"
+            ]
+          },
+          "tags": [
+            "mogen",
+            "conjugation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_08",
+          "lessonId": "unit07_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Die Suppe schmeckt lecker! Was ist der Plural von \"der Tag\"?",
+            "options": [
+              "die Tage",
+              "die Tagen",
+              "die Täge",
+              "der Tage"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_025",
+              "unit07_vocab_033",
+              "unit07_vocab_032"
+            ]
+          },
+          "tags": [
+            "plural-pattern",
+            "schmecken"
+          ],
+          "notes": "schmecken (unit07_vocab_033) is introduced inline via this prompt's example sentence, per spec — the question itself tests plural-pattern recognition, not schmecken directly."
+        },
+        {
+          "id": "unit07_lesson_03_ex_09",
+          "lessonId": "unit07_lesson_03",
+          "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Kartoffel",
+            "options": [
+              "potato",
+              "cookie",
+              "tomato",
+              "noodle / pasta"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_029"
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_10",
+          "lessonId": "unit07_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Bananen.",
+            "promptEn": "I like bananas.",
+            "correctAnswers": [
+              "mag"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_027",
+              "unit07_vocab_004"
+            ]
+          },
+          "tags": [
+            "mogen",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_11",
+          "lessonId": "unit07_lesson_03",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "der Apfel → die ___.",
+            "promptEn": "the apple → the apples",
+            "correctAnswers": [
+              "Äpfel"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "plural-pattern",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit07_lesson_04",
+      "unitId": "unit_07",
+      "order": 4,
+      "title": "Skills: At the Café (Reading) + Ordering Vocabulary",
+      "type": "Skills",
+      "learningObjective": "Recognize café/restaurant vocabulary and comprehend a short written/spoken description of someone ordering food.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit07_lesson_04_ex_01",
+          "lessonId": "unit07_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Kaffee",
+            "options": [
+              "coffee",
+              "tea",
+              "milk",
+              "juice"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_006"
+            ]
+          },
+          "tags": [
+            "drinks",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_02",
+          "lessonId": "unit07_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich mag Äpfel.",
+            "options": [
+              "I like apples.",
+              "I would like an apple.",
+              "I have an apple.",
+              "I need an apple."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_027",
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "mogen",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_03",
+          "lessonId": "unit07_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Speisekarte",
+                "right": "menu",
+                "vocabRef": "unit07_vocab_034"
+              },
+              {
+                "left": "der Kellner",
+                "right": "waiter",
+                "vocabRef": "unit07_vocab_035"
+              },
+              {
+                "left": "die Kellnerin",
+                "right": "waitress",
+                "vocabRef": "unit07_vocab_036"
+              },
+              {
+                "left": "bestellen",
+                "right": "to order",
+                "vocabRef": "unit07_vocab_037"
+              },
+              {
+                "left": "die Rechnung",
+                "right": "bill / check",
+                "vocabRef": "unit07_vocab_038"
+              }
+            ]
+          },
+          "tags": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_04",
+          "lessonId": "unit07_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"hungrig\" mean?",
+            "options": [
+              "hungry",
+              "thirsty",
+              "tired",
+              "happy"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_039"
+            ]
+          },
+          "tags": [
+            "feelings"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_05",
+          "lessonId": "unit07_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"durstig\" mean?",
+            "options": [
+              "thirsty",
+              "hungry",
+              "tired",
+              "sad"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_040"
+            ]
+          },
+          "tags": [
+            "feelings"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_06",
+          "lessonId": "unit07_lesson_04",
+          "order": 6,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Tom. Ich bin hungrig und durstig. Ich bin im Restaurant. Die Kellnerin kommt. Ich möchte eine Suppe und ein Brot. Ich möchte auch einen Saft. Die Suppe ist lecker! Ich mag Suppe sehr. Ich bestelle auch einen Kaffee. Die Rechnung, bitte! Das Restaurant ist gut.",
+            "wordCount": 48,
+            "questions": [
+              {
+                "promptEn": "How does Tom feel at the start?",
+                "options": [
+                  "Hungry and thirsty",
+                  "Happy and tired",
+                  "Sad and nervous",
+                  "Strong and full"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Where is Tom?",
+                "options": [
+                  "In the restaurant",
+                  "In the shop",
+                  "At home",
+                  "At school"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does Tom order to drink?",
+                "options": [
+                  "Juice and coffee",
+                  "Tea and milk",
+                  "Water and wine",
+                  "Beer"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Does Tom like the soup?",
+                "options": [
+                  "Yes, very much",
+                  "No, not at all",
+                  "He doesn't say",
+                  "Only a little"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_07",
+          "lessonId": "unit07_lesson_04",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich bestelle eine Suppe.",
+            "options": [
+              "I order a soup.",
+              "I eat a soup.",
+              "I cook a soup.",
+              "I need a soup."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_037",
+              "unit07_vocab_011"
+            ]
+          },
+          "tags": [
+            "restaurant",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_08",
+          "lessonId": "unit07_lesson_04",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, what does the waitress do?",
+            "options": [
+              "She comes",
+              "She leaves",
+              "She cooks",
+              "She sings"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_036"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_09",
+          "lessonId": "unit07_lesson_04",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___.",
+            "promptEn": "I am hungry.",
+            "correctAnswers": [
+              "hungrig"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_039"
+            ]
+          },
+          "tags": [
+            "feelings",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit07_lesson_04_ex_10",
+          "lessonId": "unit07_lesson_04",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___.",
+            "promptEn": "I am thirsty.",
+            "correctAnswers": [
+              "durstig"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_040"
+            ]
+          },
+          "tags": [
+            "feelings",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit07_lesson_05",
+      "unitId": "unit_07",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences ordering food and stating preferences, and demonstrate mastery of all Unit 7 vocab and grammar to pass the unit gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit07_grammar_001",
+        "unit07_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit07_lesson_05_ex_01",
+          "lessonId": "unit07_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"restaurant\"?",
+            "options": [
+              "das Restaurant",
+              "die Suppe",
+              "der Kaffee",
+              "das Brot"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_026"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_02",
+          "lessonId": "unit07_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"möchten\" goes with \"ich\"?",
+            "options": [
+              "möchte",
+              "möchtest",
+              "möchten",
+              "möchtet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_015"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "moechten"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_03",
+          "lessonId": "unit07_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Brot",
+                "right": "bread",
+                "vocabRef": "unit07_vocab_001"
+              },
+              {
+                "left": "möchten",
+                "right": "would like",
+                "vocabRef": "unit07_vocab_015"
+              },
+              {
+                "left": "mögen",
+                "right": "to like",
+                "vocabRef": "unit07_vocab_027"
+              },
+              {
+                "left": "die Suppe",
+                "right": "soup",
+                "vocabRef": "unit07_vocab_011"
+              },
+              {
+                "left": "lecker",
+                "right": "delicious",
+                "vocabRef": "unit07_vocab_032"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_04",
+          "lessonId": "unit07_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I would like a coffee, please.",
+            "tokens": [
+              "möchte",
+              "Ich",
+              "einen",
+              "Kaffee,",
+              "bitte",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_006"
+            ]
+          },
+          "tags": [
+            "production",
+            "moechten"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_05",
+          "lessonId": "unit07_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I like apples.",
+            "tokens": [
+              "mag",
+              "Ich",
+              "Äpfel",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit07_vocab_027",
+              "unit07_vocab_003"
+            ]
+          },
+          "tags": [
+            "production",
+            "mogen"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_06",
+          "lessonId": "unit07_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: The soup is delicious.",
+            "tokens": [
+              "ist",
+              "Die",
+              "Suppe",
+              "lecker",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit07_vocab_011",
+              "unit07_vocab_032"
+            ]
+          },
+          "tags": [
+            "production",
+            "description"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_07",
+          "lessonId": "unit07_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich möchte einen Tee.",
+            "options": [
+              "I would like a tea.",
+              "I like tea.",
+              "I have a tea.",
+              "I need a tea."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_015",
+              "unit07_vocab_007"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_08",
+          "lessonId": "unit07_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich möchte eine Suppe.",
+            "correctAnswers": [
+              "Ich möchte eine Suppe",
+              "Ich möchte eine Suppe."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_09",
+          "lessonId": "unit07_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich mag Käse.",
+            "correctAnswers": [
+              "Ich mag Käse",
+              "Ich mag Käse."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_10",
+          "lessonId": "unit07_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich möchte ___ Kaffee.",
+            "promptEn": "I would like a coffee.",
+            "correctAnswers": [
+              "einen"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_006"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit07_lesson_05_ex_11",
+          "lessonId": "unit07_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ Suppe ist lecker.",
+            "promptEn": "The soup is delicious.",
+            "correctAnswers": [
+              "Die"
+            ],
+            "vocabRefs": [
+              "unit07_vocab_011",
+              "unit07_vocab_032"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit07_quiz",
+    "unitId": "unit_07",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit07_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "food_vocab",
+        "remediationSourceLessonId": "unit07_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"der Kuchen\" mean?",
+          "options": [
+            "cake",
+            "bread",
+            "cheese",
+            "soup"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "food_vocab",
+        "remediationSourceLessonId": "unit07_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"der Fisch\" mean?",
+          "options": [
+            "fish",
+            "meat",
+            "vegetables",
+            "fruit"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_022"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "moechten_accusative",
+        "remediationSourceLessonId": "unit07_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich ___ einen Kaffee, bitte.",
+          "promptEn": "I would like a coffee, please.",
+          "correctAnswers": [
+            "möchte"
+          ],
+          "vocabRefs": [
+            "unit07_vocab_015",
+            "unit07_vocab_006"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "moechten_accusative",
+        "remediationSourceLessonId": "unit07_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"möchten\" goes with \"wir\"?",
+          "options": [
+            "möchten",
+            "möchte",
+            "möchtest",
+            "möchtet"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_05",
+        "order": 5,
+        "type": "tap_to_build",
+        "objectiveTag": "moechten_accusative",
+        "remediationSourceLessonId": "unit07_lesson_02",
+        "payload": {
+          "promptEn": "Build: I would like a soup.",
+          "tokens": [
+            "möchte",
+            "Ich",
+            "eine",
+            "Suppe",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit07_vocab_015",
+            "unit07_vocab_011"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "moechten_accusative",
+        "remediationSourceLessonId": "unit07_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich möchte ___ Stück Kuchen.",
+          "promptEn": "I would like a piece of cake.",
+          "correctAnswers": [
+            "ein"
+          ],
+          "vocabRefs": [
+            "unit07_vocab_018",
+            "unit07_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "mogen_contrast",
+        "remediationSourceLessonId": "unit07_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"mögen\" goes with \"du\"?",
+          "options": [
+            "magst",
+            "mag",
+            "mögen",
+            "mögt"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_027"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_08",
+        "order": 8,
+        "type": "tap_to_build",
+        "objectiveTag": "mogen_contrast",
+        "remediationSourceLessonId": "unit07_lesson_03",
+        "payload": {
+          "promptEn": "Build: I like cookies.",
+          "tokens": [
+            "mag",
+            "Ich",
+            "Kekse",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit07_vocab_027",
+            "unit07_vocab_028"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_09",
+        "order": 9,
+        "type": "multiple_choice",
+        "objectiveTag": "mogen_contrast",
+        "remediationSourceLessonId": "unit07_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which sentence means \"I would like an apple\" (a specific request)?",
+          "options": [
+            "Ich möchte einen Apfel.",
+            "Ich mag Äpfel.",
+            "Ich habe einen Apfel.",
+            "Ich brauche Äpfel."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_015",
+            "unit07_vocab_027",
+            "unit07_vocab_003"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_10",
+        "order": 10,
+        "type": "multiple_choice",
+        "objectiveTag": "plural_pattern",
+        "remediationSourceLessonId": "unit07_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Was ist der Plural von \"das Auto\"?",
+          "options": [
+            "die Autos",
+            "die Auten",
+            "die Autoer",
+            "der Autos"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit03_vocab_022"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_11",
+        "order": 11,
+        "type": "listen_and_select",
+        "objectiveTag": "ordering_vocab",
+        "remediationSourceLessonId": "unit07_lesson_04",
+        "payload": {
+          "ttsText": "Die Rechnung, bitte!",
+          "options": [
+            "The bill, please!",
+            "The menu, please!",
+            "The coffee, please!",
+            "The soup, please!"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_038"
+          ]
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_6_interleave",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"sein\" goes with \"ihr\"?",
+          "options": [
+            "seid",
+            "sind",
+            "bist",
+            "ist"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit07_quiz_ex_13",
+        "order": 13,
+        "type": "listen_and_select",
+        "objectiveTag": "unit1_6_interleave",
+        "remediationSourceLessonId": "unit06_lesson_02",
+        "payload": {
+          "ttsText": "Ich stehe auf.",
+          "options": [
+            "I get up.",
+            "I sit down.",
+            "I go to bed.",
+            "I wake someone up."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_015"
+          ]
+        }
+      }
+    ]
+  }
+}

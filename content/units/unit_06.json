@@ -1,0 +1,1839 @@
+{
+  "unit": {
+    "id": "unit_06",
+    "level": "A1",
+    "order": 6,
+    "title": "Daily Life",
+    "description": "Talk about your daily routine — what you do, and when. Learn separable verbs, a uniquely German structure where a verb's prefix detaches and jumps to the end of the sentence, and the vocabulary to tell time, name the days of the week, and describe how often you do something. By the end you can describe a typical day from morning to night.",
+    "grammarFocus": [
+      "Separable verbs (present tense) — prefix detaches and moves to clause-final position while the stem conjugates normally with Unit 2's regular-verb endings (aufstehen → ich stehe auf)",
+      "Telling time with Es ist … Uhr and um … Uhr",
+      "halb for half-past (German counts toward the next hour: halb acht = 7:30, not 8:30 — recognition only)",
+      "Days of the week and times of day used in the fixed phrase am + [day/time] (4th instance of the unanalyzed-fixed-phrase convention, lesson-rules.md §5)"
+    ],
+    "vocabFocus": [
+      "days of the week",
+      "times of day",
+      "the weekend",
+      "separable daily-routine verbs",
+      "clock-time words",
+      "frequency adverbs (immer/oft/manchmal/nie)",
+      "heute/morgen/gestern"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit06_lesson_01",
+      "unitId": "unit_06",
+      "order": 1,
+      "title": "Vocabulary: Days & Times of Day",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall the days of the week and the parts of a day, as raw vocabulary, ahead of the separable-verb and clock-time grammar that lands in Lessons 2–3.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit06_lesson_01_ex_01",
+          "lessonId": "unit06_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"das Wohnzimmer\" mean?",
+            "options": [
+              "living room",
+              "bedroom",
+              "kitchen",
+              "bathroom"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_005"
+            ]
+          },
+          "tags": [
+            "unit05-recall",
+            "home"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_02",
+          "lessonId": "unit06_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Küche\" mean?",
+            "options": [
+              "kitchen",
+              "bathroom",
+              "hallway",
+              "balcony"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit05_vocab_006"
+            ]
+          },
+          "tags": [
+            "unit05-recall",
+            "home"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_03",
+          "lessonId": "unit06_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Montag",
+                "right": "Monday",
+                "vocabRef": "unit06_vocab_001"
+              },
+              {
+                "left": "Dienstag",
+                "right": "Tuesday",
+                "vocabRef": "unit06_vocab_002"
+              },
+              {
+                "left": "Mittwoch",
+                "right": "Wednesday",
+                "vocabRef": "unit06_vocab_003"
+              },
+              {
+                "left": "Donnerstag",
+                "right": "Thursday",
+                "vocabRef": "unit06_vocab_004"
+              },
+              {
+                "left": "Freitag",
+                "right": "Friday",
+                "vocabRef": "unit06_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "days-of-week"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_04",
+          "lessonId": "unit06_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Samstag",
+                "right": "Saturday",
+                "vocabRef": "unit06_vocab_006"
+              },
+              {
+                "left": "Sonntag",
+                "right": "Sunday",
+                "vocabRef": "unit06_vocab_007"
+              },
+              {
+                "left": "das Wochenende",
+                "right": "weekend",
+                "vocabRef": "unit06_vocab_008"
+              },
+              {
+                "left": "der Morgen",
+                "right": "morning",
+                "vocabRef": "unit06_vocab_009"
+              },
+              {
+                "left": "der Vormittag",
+                "right": "(late) morning",
+                "vocabRef": "unit06_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "days-of-week",
+            "times-of-day"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_05",
+          "lessonId": "unit06_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Mittag",
+                "right": "midday / noon",
+                "vocabRef": "unit06_vocab_011"
+              },
+              {
+                "left": "der Nachmittag",
+                "right": "afternoon",
+                "vocabRef": "unit06_vocab_012"
+              },
+              {
+                "left": "der Abend",
+                "right": "evening",
+                "vocabRef": "unit06_vocab_013"
+              },
+              {
+                "left": "die Nacht",
+                "right": "night",
+                "vocabRef": "unit06_vocab_014"
+              }
+            ]
+          },
+          "tags": [
+            "times-of-day"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_06",
+          "lessonId": "unit06_lesson_01",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"Tuesday\"?",
+            "options": [
+              "Dienstag",
+              "Donnerstag",
+              "Mittwoch",
+              "Freitag"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_002"
+            ]
+          },
+          "tags": [
+            "days-of-week",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_07",
+          "lessonId": "unit06_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"(late) morning\"?",
+            "options": [
+              "der Vormittag",
+              "der Nachmittag",
+              "der Mittag",
+              "der Abend"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_010"
+            ]
+          },
+          "tags": [
+            "times-of-day",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_08",
+          "lessonId": "unit06_lesson_01",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Donnerstag",
+            "options": [
+              "Thursday",
+              "Tuesday",
+              "Wednesday",
+              "Sunday"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_004"
+            ]
+          },
+          "tags": [
+            "days-of-week",
+            "listening",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_09",
+          "lessonId": "unit06_lesson_01",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ ist schön.",
+            "promptEn": "The morning is nice.",
+            "correctAnswers": [
+              "Der Morgen"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_009"
+            ]
+          },
+          "tags": [
+            "times-of-day",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit06_lesson_01_ex_10",
+          "lessonId": "unit06_lesson_01",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das ___ ist kurz.",
+            "promptEn": "The weekend is short.",
+            "correctAnswers": [
+              "Wochenende"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_008"
+            ]
+          },
+          "tags": [
+            "days-of-week",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit06_lesson_02",
+      "unitId": "unit_06",
+      "order": 2,
+      "title": "Grammar A: Separable verbs",
+      "type": "Grammar A",
+      "learningObjective": "Conjugate separable verbs correctly — stem in second position with Unit 2's regular endings, prefix detached to the very end of the clause.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit06_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit06_lesson_02_ex_01",
+          "lessonId": "unit06_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which ending goes with \"du\" for regular verbs? (du wohn___)",
+            "options": [
+              "st",
+              "e",
+              "en",
+              "t"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_012"
+            ]
+          },
+          "tags": [
+            "unit02-recall",
+            "conjugation-primer"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_02",
+          "lessonId": "unit06_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which ending goes with \"wir\" for regular verbs? (wir arbeit___)",
+            "options": [
+              "en",
+              "e",
+              "st",
+              "t"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_014"
+            ]
+          },
+          "tags": [
+            "unit02-recall",
+            "conjugation-primer"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_03",
+          "lessonId": "unit06_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich stehe auf",
+                "right": "I get up",
+                "vocabRef": "unit06_vocab_015"
+              },
+              {
+                "left": "du räumst auf",
+                "right": "you tidy up",
+                "vocabRef": "unit06_vocab_019"
+              },
+              {
+                "left": "er kauft ein",
+                "right": "he shops",
+                "vocabRef": "unit06_vocab_018"
+              },
+              {
+                "left": "wir hören auf",
+                "right": "we stop / end",
+                "vocabRef": "unit06_vocab_017"
+              },
+              {
+                "left": "sie fangen an",
+                "right": "they begin / start",
+                "vocabRef": "unit06_vocab_016"
+              }
+            ]
+          },
+          "tags": [
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_04",
+          "lessonId": "unit06_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "\"Er sieht fern.\" — what does this mean?",
+            "options": [
+              "He watches TV.",
+              "He gets up.",
+              "He tidies up.",
+              "He shops."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_020"
+            ]
+          },
+          "tags": [
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_05",
+          "lessonId": "unit06_lesson_02",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I get up.",
+            "tokens": [
+              "stehe",
+              "Ich",
+              "auf",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_06",
+          "lessonId": "unit06_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: School starts.",
+            "tokens": [
+              "fängt",
+              "Die Schule",
+              "an",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit02_vocab_009",
+              "unit06_vocab_016"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_07",
+          "lessonId": "unit06_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: We go shopping.",
+            "tokens": [
+              "kaufen",
+              "Wir",
+              "ein",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit06_vocab_018"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_08",
+          "lessonId": "unit06_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Pick the correctly split sentence for \"aufhören\" (the movie ends).",
+            "options": [
+              "Der Film hört auf.",
+              "Der Film aufhört.",
+              "Der Film hört.",
+              "Aufhört der Film."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_017",
+              "unit02_vocab_006"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_09",
+          "lessonId": "unit06_lesson_02",
+          "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "er kauft ein",
+            "options": [
+              "he shops",
+              "he gets up",
+              "he tidies up",
+              "he stops"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_018"
+            ]
+          },
+          "tags": [
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_10",
+          "lessonId": "unit06_lesson_02",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich räume ___.",
+            "promptEn": "I tidy up.",
+            "correctAnswers": [
+              "auf"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_019"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_11",
+          "lessonId": "unit06_lesson_02",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Der Film hört ___.",
+            "promptEn": "The movie ends.",
+            "correctAnswers": [
+              "auf"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_017",
+              "unit02_vocab_006"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit06_lesson_03",
+      "unitId": "unit_06",
+      "order": 3,
+      "title": "Grammar B: Telling time",
+      "type": "Grammar B",
+      "learningObjective": "Tell the time on the hour and say \"at [time]\" using um, and recognize halb for half-past.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit06_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit06_lesson_03_ex_01",
+          "lessonId": "unit06_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sieben\" mean?",
+            "options": [
+              "seven",
+              "eight",
+              "six",
+              "nine"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_050"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "numbers"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_02",
+          "lessonId": "unit06_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"acht\" mean?",
+            "options": [
+              "eight",
+              "seven",
+              "eighteen",
+              "eighty"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_051"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "numbers"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_03",
+          "lessonId": "unit06_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "um",
+                "right": "at (a time)",
+                "vocabRef": "unit06_vocab_021"
+              },
+              {
+                "left": "die Minute",
+                "right": "minute",
+                "vocabRef": "unit06_vocab_022"
+              },
+              {
+                "left": "die Stunde",
+                "right": "hour",
+                "vocabRef": "unit06_vocab_023"
+              },
+              {
+                "left": "der Tag",
+                "right": "day",
+                "vocabRef": "unit06_vocab_025"
+              },
+              {
+                "left": "die Woche",
+                "right": "week",
+                "vocabRef": "unit06_vocab_026"
+              }
+            ]
+          },
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_04",
+          "lessonId": "unit06_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "\"Halb acht\" bedeutet… (Halb acht means…)",
+            "options": [
+              "7:30",
+              "8:30",
+              "8:00",
+              "7:00"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_024"
+            ]
+          },
+          "tags": [
+            "telling-time",
+            "halb-recognition-only"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_05",
+          "lessonId": "unit06_lesson_03",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: It's eight o'clock.",
+            "tokens": [
+              "ist",
+              "Es",
+              "acht",
+              "Uhr",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit03_vocab_016",
+              "unit01_vocab_051"
+            ]
+          },
+          "tags": [
+            "telling-time",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_06",
+          "lessonId": "unit06_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: At seven o'clock I get up.",
+            "tokens": [
+              "stehe",
+              "Um sieben Uhr",
+              "ich",
+              "auf",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit06_vocab_021",
+              "unit01_vocab_050",
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "telling-time",
+            "separable-verbs",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_07",
+          "lessonId": "unit06_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "The clock shows 8:00. Which phrase is correct?",
+            "options": [
+              "Es ist acht Uhr.",
+              "Es ist um acht.",
+              "Acht ist es Uhr.",
+              "Uhr acht ist es."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_016",
+              "unit01_vocab_051"
+            ]
+          },
+          "tags": [
+            "telling-time"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_08",
+          "lessonId": "unit06_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Stunde",
+            "options": [
+              "hour",
+              "minute",
+              "day",
+              "week"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_023"
+            ]
+          },
+          "tags": [
+            "time"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_09",
+          "lessonId": "unit06_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es ist sieben ___.",
+            "promptEn": "It's seven o'clock.",
+            "correctAnswers": [
+              "Uhr"
+            ],
+            "vocabRefs": [
+              "unit03_vocab_016",
+              "unit01_vocab_050"
+            ]
+          },
+          "tags": [
+            "telling-time",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_10",
+          "lessonId": "unit06_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ acht Uhr stehe ich auf.",
+            "promptEn": "At eight o'clock I get up.",
+            "correctAnswers": [
+              "Um"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_021",
+              "unit01_vocab_051",
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "telling-time",
+            "separable-verbs",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit06_lesson_04",
+      "unitId": "unit_06",
+      "order": 4,
+      "title": "Skills: A Typical Day (Reading) + Frequency",
+      "type": "Skills",
+      "learningObjective": "Describe how often you do things and comprehend a short written/spoken description of someone's daily routine.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit06_lesson_04_ex_01",
+          "lessonId": "unit06_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Abend",
+            "options": [
+              "evening",
+              "morning",
+              "afternoon",
+              "night"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_013"
+            ]
+          },
+          "tags": [
+            "times-of-day",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_02",
+          "lessonId": "unit06_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Montag",
+            "options": [
+              "Monday",
+              "Tuesday",
+              "Friday",
+              "Sunday"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_001"
+            ]
+          },
+          "tags": [
+            "days-of-week",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_03",
+          "lessonId": "unit06_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "jeden Tag",
+                "right": "every day",
+                "vocabRef": "unit06_vocab_027"
+              },
+              {
+                "left": "immer",
+                "right": "always",
+                "vocabRef": "unit06_vocab_028"
+              },
+              {
+                "left": "oft",
+                "right": "often",
+                "vocabRef": "unit06_vocab_029"
+              },
+              {
+                "left": "manchmal",
+                "right": "sometimes",
+                "vocabRef": "unit06_vocab_030"
+              },
+              {
+                "left": "nie",
+                "right": "never",
+                "vocabRef": "unit06_vocab_031"
+              }
+            ]
+          },
+          "tags": [
+            "frequency-adverbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_04",
+          "lessonId": "unit06_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "heute",
+                "right": "today",
+                "vocabRef": "unit06_vocab_032"
+              },
+              {
+                "left": "morgen",
+                "right": "tomorrow",
+                "vocabRef": "unit06_vocab_033"
+              },
+              {
+                "left": "gestern",
+                "right": "yesterday",
+                "vocabRef": "unit06_vocab_034"
+              },
+              {
+                "left": "frühstücken",
+                "right": "to have breakfast",
+                "vocabRef": "unit06_vocab_035"
+              },
+              {
+                "left": "duschen",
+                "right": "to shower",
+                "vocabRef": "unit06_vocab_036"
+              }
+            ]
+          },
+          "tags": [
+            "time-words",
+            "daily-routine-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_05",
+          "lessonId": "unit06_lesson_04",
+          "order": 5,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Lara. Ich stehe um sieben Uhr auf. Ich frühstücke und dusche. Am Morgen arbeite ich. Am Nachmittag räume ich auf. Am Abend sehe ich fern, aber nicht jeden Tag — manchmal kaufe ich ein. Am Wochenende ist es ruhig. Ich bin nie traurig, ich bin immer glücklich!",
+            "wordCount": 49,
+            "questions": [
+              {
+                "promptEn": "What time does Lara get up?",
+                "options": [
+                  "Seven o'clock",
+                  "Eight o'clock",
+                  "Six o'clock",
+                  "Not stated"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does she do in the afternoon?",
+                "options": [
+                  "Tidy up",
+                  "Shop",
+                  "Watch TV",
+                  "Shower"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Does she watch TV every day?",
+                "options": [
+                  "No, not every day",
+                  "Yes, every day",
+                  "Never",
+                  "Not stated"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "How does Lara feel?",
+                "options": [
+                  "Always happy",
+                  "Always sad",
+                  "Sometimes nervous",
+                  "Often tired"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_06",
+          "lessonId": "unit06_lesson_04",
+          "order": 6,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich bin immer glücklich.",
+            "options": [
+              "I am always happy.",
+              "I am never happy.",
+              "I am sometimes sad.",
+              "I am often tired."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_028"
+            ]
+          },
+          "tags": [
+            "frequency-adverbs",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_07",
+          "lessonId": "unit06_lesson_04",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, what does Lara do in the morning?",
+            "options": [
+              "Work",
+              "Shop",
+              "Watch TV",
+              "Tidy up"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_014"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_08",
+          "lessonId": "unit06_lesson_04",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___ glücklich.",
+            "promptEn": "I am always happy.",
+            "correctAnswers": [
+              "immer"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_028"
+            ]
+          },
+          "tags": [
+            "frequency-adverbs",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit06_lesson_04_ex_09",
+          "lessonId": "unit06_lesson_04",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___ traurig.",
+            "promptEn": "I am never sad.",
+            "correctAnswers": [
+              "nie"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_031"
+            ]
+          },
+          "tags": [
+            "frequency-adverbs",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit06_lesson_05",
+      "unitId": "unit_06",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences describing a daily routine, and demonstrate mastery of all Unit 6 vocab and grammar to pass the unit gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit06_grammar_001",
+        "unit06_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit06_lesson_05_ex_01",
+          "lessonId": "unit06_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"Wednesday\"?",
+            "options": [
+              "Mittwoch",
+              "Montag",
+              "Donnerstag",
+              "Sonntag"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_003"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "days-of-week"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_02",
+          "lessonId": "unit06_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "\"Er kauft ein.\" — what does this mean?",
+            "options": [
+              "He shops.",
+              "He gets up.",
+              "He watches TV.",
+              "He tidies up."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_018"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_03",
+          "lessonId": "unit06_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Abend",
+                "right": "evening",
+                "vocabRef": "unit06_vocab_013"
+              },
+              {
+                "left": "aufstehen",
+                "right": "to get up",
+                "vocabRef": "unit06_vocab_015"
+              },
+              {
+                "left": "um",
+                "right": "at (a time)",
+                "vocabRef": "unit06_vocab_021"
+              },
+              {
+                "left": "immer",
+                "right": "always",
+                "vocabRef": "unit06_vocab_028"
+              },
+              {
+                "left": "fernsehen",
+                "right": "to watch TV",
+                "vocabRef": "unit06_vocab_020"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_04",
+          "lessonId": "unit06_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I get up at seven o'clock.",
+            "tokens": [
+              "stehe",
+              "Ich",
+              "um sieben Uhr",
+              "auf",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit06_vocab_015",
+              "unit06_vocab_021",
+              "unit01_vocab_050"
+            ]
+          },
+          "tags": [
+            "production",
+            "separable-verbs",
+            "telling-time"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_05",
+          "lessonId": "unit06_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: In the evening I watch TV.",
+            "tokens": [
+              "sehe",
+              "Am Abend",
+              "ich",
+              "fern",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit06_vocab_013",
+              "unit06_vocab_020"
+            ]
+          },
+          "tags": [
+            "production",
+            "separable-verbs",
+            "fixed-phrase-am"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_06",
+          "lessonId": "unit06_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I am always tired.",
+            "tokens": [
+              "bin",
+              "Ich",
+              "immer",
+              "müde",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit06_vocab_028",
+              "unit01_vocab_057"
+            ]
+          },
+          "tags": [
+            "production",
+            "frequency-adverbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_07",
+          "lessonId": "unit06_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Am Montag arbeite ich.",
+            "options": [
+              "On Monday I work.",
+              "On Tuesday I shop.",
+              "On Friday I tidy up.",
+              "On Sunday I rest."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_001"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening",
+            "fixed-phrase-am"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_08",
+          "lessonId": "unit06_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich stehe auf.",
+            "correctAnswers": [
+              "Ich stehe auf",
+              "Ich stehe auf."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_09",
+          "lessonId": "unit06_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Es ist acht Uhr.",
+            "correctAnswers": [
+              "Es ist acht Uhr",
+              "Es ist acht Uhr."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_10",
+          "lessonId": "unit06_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die Schule ___ an.",
+            "promptEn": "School starts.",
+            "correctAnswers": [
+              "fängt"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_016",
+              "unit02_vocab_009"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval",
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_05_ex_11",
+          "lessonId": "unit06_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir kaufen ___.",
+            "promptEn": "We go shopping.",
+            "correctAnswers": [
+              "ein"
+            ],
+            "vocabRefs": [
+              "unit06_vocab_018"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval",
+            "separable-verbs"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit06_quiz",
+    "unitId": "unit_06",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit06_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "days_times_vocab",
+        "remediationSourceLessonId": "unit06_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"Thursday\"?",
+          "options": [
+            "Donnerstag",
+            "Dienstag",
+            "Mittwoch",
+            "Sonntag"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_004"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "days_times_vocab",
+        "remediationSourceLessonId": "unit06_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"evening\"?",
+          "options": [
+            "der Abend",
+            "der Morgen",
+            "der Mittag",
+            "die Nacht"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_03",
+        "order": 3,
+        "type": "listen_and_select",
+        "objectiveTag": "days_times_vocab",
+        "remediationSourceLessonId": "unit06_lesson_01",
+        "payload": {
+          "ttsText": "Samstag",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Friday"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_006"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_04",
+        "order": 4,
+        "type": "tap_to_build",
+        "objectiveTag": "separable_verb_word_order",
+        "remediationSourceLessonId": "unit06_lesson_02",
+        "payload": {
+          "promptEn": "Build: I get up.",
+          "tokens": [
+            "stehe",
+            "Ich",
+            "auf",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit06_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_05",
+        "order": 5,
+        "type": "tap_to_build",
+        "objectiveTag": "separable_verb_word_order",
+        "remediationSourceLessonId": "unit06_lesson_02",
+        "payload": {
+          "promptEn": "Build: We go shopping.",
+          "tokens": [
+            "kaufen",
+            "Wir",
+            "ein",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit06_vocab_018"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "separable_verb_word_order",
+        "remediationSourceLessonId": "unit06_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich räume ___.",
+          "promptEn": "I tidy up.",
+          "correctAnswers": [
+            "auf"
+          ],
+          "vocabRefs": [
+            "unit06_vocab_019"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "separable_verb_word_order",
+        "remediationSourceLessonId": "unit06_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Pick the correctly split sentence for \"anfangen\" (school starts).",
+          "options": [
+            "Die Schule fängt an.",
+            "Die Schule anfängt.",
+            "Fängt die Schule an",
+            "Die Schule an fängt."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_016",
+            "unit02_vocab_009"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_08",
+        "order": 8,
+        "type": "multiple_choice",
+        "objectiveTag": "telling_time_on_hour",
+        "remediationSourceLessonId": "unit06_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "The clock shows 8:00. Which phrase is correct?",
+          "options": [
+            "Es ist acht Uhr.",
+            "Es ist um acht.",
+            "Acht ist es Uhr.",
+            "Uhr acht ist es."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit03_vocab_016",
+            "unit01_vocab_051"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_09",
+        "order": 9,
+        "type": "tap_to_build",
+        "objectiveTag": "telling_time_um",
+        "remediationSourceLessonId": "unit06_lesson_03",
+        "payload": {
+          "promptEn": "Build: At seven o'clock I get up.",
+          "tokens": [
+            "stehe",
+            "Um sieben Uhr",
+            "ich",
+            "auf",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit06_vocab_021",
+            "unit01_vocab_050",
+            "unit06_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_10",
+        "order": 10,
+        "type": "fill_in_blank",
+        "objectiveTag": "telling_time_um",
+        "remediationSourceLessonId": "unit06_lesson_03",
+        "payload": {
+          "sentenceDe": "Es ist sieben ___.",
+          "promptEn": "It's seven o'clock.",
+          "correctAnswers": [
+            "Uhr"
+          ],
+          "vocabRefs": [
+            "unit03_vocab_016",
+            "unit01_vocab_050"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_11",
+        "order": 11,
+        "type": "multiple_choice",
+        "objectiveTag": "frequency_adverbs",
+        "remediationSourceLessonId": "unit06_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"manchmal\" mean?",
+          "options": [
+            "sometimes",
+            "always",
+            "never",
+            "often"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_030"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_12",
+        "order": 12,
+        "type": "listen_and_select",
+        "objectiveTag": "frequency_adverbs",
+        "remediationSourceLessonId": "unit06_lesson_04",
+        "payload": {
+          "ttsText": "Ich bin nie traurig.",
+          "options": [
+            "I am never sad.",
+            "I am always sad.",
+            "I am sometimes happy.",
+            "I am often tired."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_031"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_13",
+        "order": 13,
+        "type": "fill_in_blank",
+        "objectiveTag": "frequency_adverbs",
+        "remediationSourceLessonId": "unit06_lesson_04",
+        "payload": {
+          "sentenceDe": "Ich bin ___ glücklich.",
+          "promptEn": "I am always happy.",
+          "correctAnswers": [
+            "immer"
+          ],
+          "vocabRefs": [
+            "unit06_vocab_028"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_14",
+        "order": 14,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_5_interleave",
+        "remediationSourceLessonId": "unit02_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which ending goes with \"wir\" for regular verbs? (wir arbeit___)",
+          "options": [
+            "en",
+            "e",
+            "st",
+            "t"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_014"
+          ]
+        }
+      },
+      {
+        "id": "unit06_quiz_ex_15",
+        "order": 15,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_5_interleave",
+        "remediationSourceLessonId": "unit05_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"es gibt\" mean?",
+          "options": [
+            "there is / there are",
+            "it has",
+            "there was",
+            "he gives"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit05_vocab_011"
+          ]
+        }
+      }
+    ]
+  }
+}

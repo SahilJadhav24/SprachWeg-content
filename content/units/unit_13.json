@@ -1,0 +1,2140 @@
+{
+  "unit": {
+    "id": "unit_13",
+    "level": "A1",
+    "order": 13,
+    "title": "Completing the Picture",
+    "description": "Round out your A1 toolkit: three more modal verbs (dürfen, sollen, wollen), a small set of dative pronouns and determiners you'll need to recognize, and a wide batch of everyday verbs, prepositions, and adjectives that didn't fit any single earlier unit's theme.",
+    "grammarFocus": [
+      "dürfen, sollen, wollen — completing the modal verb family (4th installment of the modal+infinitive-at-end frame)",
+      "Dative personal pronouns (mir, dir, ihm) as fixed phrases only — extending the dative fixed-phrase convention to pronouns",
+      "Determiner stems (welch-, jed-, dies-, all-, ander-) — receptive recognition only, full declension out of scope"
+    ],
+    "vocabFocus": [
+      "high-frequency everyday verbs with no single thematic home",
+      "basic prepositions",
+      "general-purpose adjectives/adverbs",
+      "bureaucracy/forms vocabulary",
+      "modern-life vocabulary"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit13_lesson_01",
+      "unitId": "unit_13",
+      "order": 1,
+      "title": "Vocabulary: Everyday Essentials (Verbs & Prepositions)",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall a wide batch of high-frequency verbs and basic prepositions.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit13_lesson_01_ex_01",
+          "lessonId": "unit13_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sehr\" mean?",
+            "options": [
+              "very",
+              "always",
+              "never",
+              "often"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_019"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_02",
+          "lessonId": "unit13_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"gern\" mean?",
+            "options": [
+              "gladly / like doing",
+              "never",
+              "always",
+              "soon"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_024"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_03",
+          "lessonId": "unit13_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "geben",
+                "right": "to give",
+                "vocabRef": "unit13_vocab_001"
+              },
+              {
+                "left": "nehmen",
+                "right": "to take",
+                "vocabRef": "unit13_vocab_002"
+              },
+              {
+                "left": "schreiben",
+                "right": "to write",
+                "vocabRef": "unit13_vocab_003"
+              },
+              {
+                "left": "sagen",
+                "right": "to say",
+                "vocabRef": "unit13_vocab_004"
+              },
+              {
+                "left": "wissen",
+                "right": "to know",
+                "vocabRef": "unit13_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_04",
+          "lessonId": "unit13_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "helfen",
+                "right": "to help",
+                "vocabRef": "unit13_vocab_006"
+              },
+              {
+                "left": "bringen",
+                "right": "to bring",
+                "vocabRef": "unit13_vocab_007"
+              },
+              {
+                "left": "finden",
+                "right": "to find",
+                "vocabRef": "unit13_vocab_008"
+              },
+              {
+                "left": "bleiben",
+                "right": "to stay",
+                "vocabRef": "unit13_vocab_009"
+              },
+              {
+                "left": "glauben",
+                "right": "to believe",
+                "vocabRef": "unit13_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_05",
+          "lessonId": "unit13_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "fliegen",
+                "right": "to fly",
+                "vocabRef": "unit13_vocab_011"
+              },
+              {
+                "left": "liegen",
+                "right": "to lie/be located",
+                "vocabRef": "unit13_vocab_012"
+              },
+              {
+                "left": "sitzen",
+                "right": "to sit",
+                "vocabRef": "unit13_vocab_013"
+              },
+              {
+                "left": "laufen",
+                "right": "to run/walk",
+                "vocabRef": "unit13_vocab_014"
+              },
+              {
+                "left": "leben",
+                "right": "to live",
+                "vocabRef": "unit13_vocab_015"
+              }
+            ]
+          },
+          "tags": [
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_06",
+          "lessonId": "unit13_lesson_01",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "verstehen",
+                "right": "to understand",
+                "vocabRef": "unit13_vocab_016"
+              },
+              {
+                "left": "öffnen",
+                "right": "to open",
+                "vocabRef": "unit13_vocab_017"
+              },
+              {
+                "left": "schließen",
+                "right": "to close",
+                "vocabRef": "unit13_vocab_018"
+              },
+              {
+                "left": "beginnen",
+                "right": "to begin",
+                "vocabRef": "unit13_vocab_019"
+              },
+              {
+                "left": "bekommen",
+                "right": "to receive/get",
+                "vocabRef": "unit13_vocab_020"
+              }
+            ]
+          },
+          "tags": [
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_07",
+          "lessonId": "unit13_lesson_01",
+          "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "von",
+                "right": "from/of",
+                "vocabRef": "unit13_vocab_021"
+              },
+              {
+                "left": "für",
+                "right": "for",
+                "vocabRef": "unit13_vocab_022"
+              },
+              {
+                "left": "bei",
+                "right": "at/near",
+                "vocabRef": "unit13_vocab_023"
+              },
+              {
+                "left": "durch",
+                "right": "through",
+                "vocabRef": "unit13_vocab_024"
+              },
+              {
+                "left": "gegen",
+                "right": "against",
+                "vocabRef": "unit13_vocab_025"
+              }
+            ]
+          },
+          "tags": [
+            "prepositions"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_08",
+          "lessonId": "unit13_lesson_01",
+          "order": 8,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "unter",
+                "right": "under",
+                "vocabRef": "unit13_vocab_026"
+              },
+              {
+                "left": "bis",
+                "right": "until",
+                "vocabRef": "unit13_vocab_027"
+              },
+              {
+                "left": "seit",
+                "right": "since",
+                "vocabRef": "unit13_vocab_028"
+              },
+              {
+                "left": "über",
+                "right": "over/about",
+                "vocabRef": "unit13_vocab_029"
+              },
+              {
+                "left": "vor",
+                "right": "before/in front of",
+                "vocabRef": "unit13_vocab_030"
+              }
+            ]
+          },
+          "tags": [
+            "prepositions"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_09",
+          "lessonId": "unit13_lesson_01",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"to understand\"?",
+            "options": [
+              "verstehen",
+              "vergessen",
+              "versuchen",
+              "verkaufen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_016"
+            ]
+          },
+          "tags": [
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_10",
+          "lessonId": "unit13_lesson_01",
+          "order": 10,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"to find\"?",
+            "options": [
+              "finden",
+              "fahren",
+              "fliegen",
+              "fragen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_008"
+            ]
+          },
+          "tags": [
+            "verbs"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_11",
+          "lessonId": "unit13_lesson_01",
+          "order": 11,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which preposition means \"under\"?",
+            "options": [
+              "unter",
+              "über",
+              "vor",
+              "bei"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_026"
+            ]
+          },
+          "tags": [
+            "prepositions"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_12",
+          "lessonId": "unit13_lesson_01",
+          "order": 12,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "bei",
+            "options": [
+              "at / near",
+              "until",
+              "for",
+              "before"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_023"
+            ]
+          },
+          "tags": [
+            "listening",
+            "prepositions"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_13",
+          "lessonId": "unit13_lesson_01",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ dir das Buch.",
+            "promptEn": "I give you the book.",
+            "correctAnswers": [
+              "gebe"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_001"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_14",
+          "lessonId": "unit13_lesson_01",
+          "order": 14,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir wohnen ___ drei Jahren hier.",
+            "promptEn": "We've lived here for three years.",
+            "correctAnswers": [
+              "seit"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_028"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit13_lesson_01_ex_15",
+          "lessonId": "unit13_lesson_01",
+          "order": 15,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Auto ist ___ dem Haus.",
+            "promptEn": "The car is in front of the house.",
+            "correctAnswers": [
+              "vor"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_030"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit13_lesson_02",
+      "unitId": "unit_13",
+      "order": 2,
+      "title": "Grammar A: More Modals — dürfen, sollen, wollen",
+      "type": "Grammar A",
+      "learningObjective": "Conjugate dürfen, sollen, and wollen, and use all three in the modal+infinitive-at-the-end frame.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit13_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit13_lesson_02_ex_01",
+          "lessonId": "unit13_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"müssen\" goes with \"ich\"?",
+            "options": [
+              "muss",
+              "musst",
+              "müssen",
+              "müsst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
+          },
+          "tags": [
+            "modals",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_02",
+          "lessonId": "unit13_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"können\" goes with \"wir\"?",
+            "options": [
+              "können",
+              "kann",
+              "könnt",
+              "kannst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_028"
+            ]
+          },
+          "tags": [
+            "modals",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_03",
+          "lessonId": "unit13_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich darf",
+                "right": "I may",
+                "vocabRef": "unit13_vocab_031"
+              },
+              {
+                "left": "du darfst",
+                "right": "you may",
+                "vocabRef": "unit13_vocab_031"
+              },
+              {
+                "left": "er darf",
+                "right": "he may",
+                "vocabRef": "unit13_vocab_031"
+              },
+              {
+                "left": "wir dürfen",
+                "right": "we may",
+                "vocabRef": "unit13_vocab_031"
+              },
+              {
+                "left": "ihr dürft",
+                "right": "you (pl.) may",
+                "vocabRef": "unit13_vocab_031"
+              }
+            ]
+          },
+          "tags": [
+            "modals",
+            "duerfen"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_04",
+          "lessonId": "unit13_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich soll",
+                "right": "I should",
+                "vocabRef": "unit13_vocab_032"
+              },
+              {
+                "left": "du sollst",
+                "right": "you should",
+                "vocabRef": "unit13_vocab_032"
+              },
+              {
+                "left": "er soll",
+                "right": "he should",
+                "vocabRef": "unit13_vocab_032"
+              },
+              {
+                "left": "wir sollen",
+                "right": "we should",
+                "vocabRef": "unit13_vocab_032"
+              },
+              {
+                "left": "ihr sollt",
+                "right": "you (pl.) should",
+                "vocabRef": "unit13_vocab_032"
+              }
+            ]
+          },
+          "tags": [
+            "modals",
+            "sollen"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_05",
+          "lessonId": "unit13_lesson_02",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich will",
+                "right": "I want to",
+                "vocabRef": "unit13_vocab_033"
+              },
+              {
+                "left": "du willst",
+                "right": "you want to",
+                "vocabRef": "unit13_vocab_033"
+              },
+              {
+                "left": "er will",
+                "right": "he wants to",
+                "vocabRef": "unit13_vocab_033"
+              },
+              {
+                "left": "wir wollen",
+                "right": "we want to",
+                "vocabRef": "unit13_vocab_033"
+              },
+              {
+                "left": "ihr wollt",
+                "right": "you (pl.) want to",
+                "vocabRef": "unit13_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "modals",
+            "wollen"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_06",
+          "lessonId": "unit13_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You're not allowed to smoke here.",
+            "tokens": [
+              "darf",
+              "Hier",
+              "man",
+              "nicht",
+              "rauchen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit13_vocab_031"
+            ]
+          },
+          "tags": [
+            "modals"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_07",
+          "lessonId": "unit13_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You should sleep early.",
+            "tokens": [
+              "sollst",
+              "Du",
+              "früh",
+              "schlafen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit13_vocab_032"
+            ]
+          },
+          "tags": [
+            "modals"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_08",
+          "lessonId": "unit13_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I want to go to Berlin.",
+            "tokens": [
+              "will",
+              "Ich",
+              "nach",
+              "Berlin",
+              "fahren",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "modals"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_09",
+          "lessonId": "unit13_lesson_02",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which modal expresses permission (\"may\")?",
+            "options": [
+              "dürfen",
+              "sollen",
+              "wollen",
+              "müssen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_031"
+            ]
+          },
+          "tags": [
+            "modals"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_10",
+          "lessonId": "unit13_lesson_02",
+          "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "ich will",
+            "options": [
+              "I want to",
+              "I should",
+              "I may",
+              "I must"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "modals"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_11",
+          "lessonId": "unit13_lesson_02",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Hier ___ man nicht rauchen.",
+            "promptEn": "You're not allowed to smoke here.",
+            "correctAnswers": [
+              "darf"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_031"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_12",
+          "lessonId": "unit13_lesson_02",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ nach Hause gehen.",
+            "promptEn": "I want to go home.",
+            "correctAnswers": [
+              "will"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit13_lesson_03",
+      "unitId": "unit_13",
+      "order": 3,
+      "title": "Grammar B: Finishing Touches — Dative Pronouns (Fixed Phrases) & Determiners (Recognition)",
+      "type": "Grammar B",
+      "learningObjective": "Recognize mir, dir, ihm in common fixed expressions, and recognize welch-/jed-/dies-/all-/ander- in their most frequent spoken forms.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit13_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit13_lesson_03_ex_01",
+          "lessonId": "unit13_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which is the accusative form of \"du\"?",
+            "options": [
+              "dich",
+              "dir",
+              "du",
+              "dein"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "pronouns",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_02",
+          "lessonId": "unit13_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which is the accusative form of \"er\"?",
+            "options": [
+              "ihn",
+              "ihm",
+              "er",
+              "sein"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "pronouns",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_03",
+          "lessonId": "unit13_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Wie geht es dir?",
+                "right": "How are you?",
+                "vocabRef": "unit13_vocab_035"
+              },
+              {
+                "left": "Es geht mir gut.",
+                "right": "I'm doing well.",
+                "vocabRef": "unit13_vocab_034"
+              },
+              {
+                "left": "Kannst du mir helfen?",
+                "right": "Can you help me?",
+                "vocabRef": "unit13_vocab_034"
+              },
+              {
+                "left": "Ich gebe dir das Buch.",
+                "right": "I give you the book.",
+                "vocabRef": "unit13_vocab_035"
+              },
+              {
+                "left": "Er hilft ihm.",
+                "right": "He helps him.",
+                "vocabRef": "unit13_vocab_036"
+              }
+            ]
+          },
+          "tags": [
+            "dative-fixed-phrase"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_04",
+          "lessonId": "unit13_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Welche Farbe?",
+                "right": "Which color?",
+                "vocabRef": "unit13_vocab_037"
+              },
+              {
+                "left": "Jeder Tag",
+                "right": "Every day",
+                "vocabRef": "unit13_vocab_038"
+              },
+              {
+                "left": "Dieses Buch",
+                "right": "This book",
+                "vocabRef": "unit13_vocab_039"
+              },
+              {
+                "left": "Alle Leute",
+                "right": "All the people",
+                "vocabRef": "unit13_vocab_040"
+              },
+              {
+                "left": "Der andere Tag",
+                "right": "The other day",
+                "vocabRef": "unit13_vocab_041"
+              }
+            ]
+          },
+          "tags": [
+            "determiners",
+            "receptive"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_05",
+          "lessonId": "unit13_lesson_03",
+          "order": 5,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Wie geht es dir?\" mean?",
+            "options": [
+              "How are you?",
+              "Where are you?",
+              "Who are you?",
+              "What is this?"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_035"
+            ]
+          },
+          "tags": [
+            "dative-fixed-phrase"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_06",
+          "lessonId": "unit13_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Jeder Tag\" mean?",
+            "options": [
+              "Every day",
+              "Which day",
+              "This day",
+              "The other day"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_038"
+            ]
+          },
+          "tags": [
+            "determiners"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_07",
+          "lessonId": "unit13_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Kannst du mir helfen?",
+            "options": [
+              "Can you help me?",
+              "Can I help you?",
+              "Are you helping him?",
+              "Can you help him?"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_034"
+            ]
+          },
+          "tags": [
+            "listening",
+            "dative-fixed-phrase"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_08",
+          "lessonId": "unit13_lesson_03",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wie geht es ___?",
+            "promptEn": "How are you?",
+            "correctAnswers": [
+              "dir"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_035"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "dative-fixed-phrase"
+          ]
+        },
+        {
+          "id": "unit13_lesson_03_ex_09",
+          "lessonId": "unit13_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es geht ___ gut.",
+            "promptEn": "I'm doing well.",
+            "correctAnswers": [
+              "mir"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_034"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "dative-fixed-phrase"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit13_lesson_04",
+      "unitId": "unit_13",
+      "order": 4,
+      "title": "Skills: Forms, Technology & Modern Life",
+      "type": "Skills",
+      "learningObjective": "Recognize general-purpose adjectives/adverbs, bureaucracy/forms vocabulary, and modern-life vocabulary, and comprehend a short passage tying the unit together.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit13_lesson_04_ex_01",
+          "lessonId": "unit13_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich gebe dir das Buch.",
+            "options": [
+              "I give you the book.",
+              "I take the book.",
+              "I write the book.",
+              "I find the book."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_001"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_02",
+          "lessonId": "unit13_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich will nach Berlin fahren.",
+            "options": [
+              "I want to go to Berlin.",
+              "I have to go to Berlin.",
+              "I can go to Berlin.",
+              "I may go to Berlin."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_03",
+          "lessonId": "unit13_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "schnell",
+                "right": "fast",
+                "vocabRef": "unit13_vocab_042"
+              },
+              {
+                "left": "langsam",
+                "right": "slow",
+                "vocabRef": "unit13_vocab_043"
+              },
+              {
+                "left": "wichtig",
+                "right": "important",
+                "vocabRef": "unit13_vocab_044"
+              },
+              {
+                "left": "richtig",
+                "right": "correct",
+                "vocabRef": "unit13_vocab_045"
+              },
+              {
+                "left": "falsch",
+                "right": "wrong",
+                "vocabRef": "unit13_vocab_046"
+              }
+            ]
+          },
+          "tags": [
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_04",
+          "lessonId": "unit13_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "möglich",
+                "right": "possible",
+                "vocabRef": "unit13_vocab_047"
+              },
+              {
+                "left": "normal",
+                "right": "normal",
+                "vocabRef": "unit13_vocab_048"
+              },
+              {
+                "left": "klar",
+                "right": "clear",
+                "vocabRef": "unit13_vocab_049"
+              },
+              {
+                "left": "kaputt",
+                "right": "broken",
+                "vocabRef": "unit13_vocab_050"
+              },
+              {
+                "left": "früher",
+                "right": "earlier/formerly",
+                "vocabRef": "unit13_vocab_051"
+              }
+            ]
+          },
+          "tags": [
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_05",
+          "lessonId": "unit13_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "später",
+                "right": "later",
+                "vocabRef": "unit13_vocab_052"
+              },
+              {
+                "left": "jetzt",
+                "right": "now",
+                "vocabRef": "unit13_vocab_053"
+              },
+              {
+                "left": "schon",
+                "right": "already",
+                "vocabRef": "unit13_vocab_054"
+              },
+              {
+                "left": "noch",
+                "right": "still/yet",
+                "vocabRef": "unit13_vocab_055"
+              },
+              {
+                "left": "gleich",
+                "right": "same/right away",
+                "vocabRef": "unit13_vocab_056"
+              }
+            ]
+          },
+          "tags": [
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_06",
+          "lessonId": "unit13_lesson_04",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Formular",
+                "right": "form",
+                "vocabRef": "unit13_vocab_058"
+              },
+              {
+                "left": "unterschreiben",
+                "right": "to sign",
+                "vocabRef": "unit13_vocab_059"
+              },
+              {
+                "left": "die Unterschrift",
+                "right": "signature",
+                "vocabRef": "unit13_vocab_060"
+              },
+              {
+                "left": "das Internet",
+                "right": "the internet",
+                "vocabRef": "unit13_vocab_062"
+              },
+              {
+                "left": "die E-Mail",
+                "right": "email",
+                "vocabRef": "unit13_vocab_063"
+              }
+            ]
+          },
+          "tags": [
+            "bureaucracy",
+            "modern-life"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_07",
+          "lessonId": "unit13_lesson_04",
+          "order": 7,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"hoch\" mean?",
+            "options": [
+              "high",
+              "low",
+              "fast",
+              "slow"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_057"
+            ]
+          },
+          "tags": [
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_08",
+          "lessonId": "unit13_lesson_04",
+          "order": 8,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"das Beispiel\" mean?",
+            "options": [
+              "example",
+              "form",
+              "signature",
+              "account"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_061"
+            ]
+          },
+          "tags": [
+            "bureaucracy"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_09",
+          "lessonId": "unit13_lesson_04",
+          "order": 9,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"das Konto\" mean?",
+            "options": [
+              "account",
+              "internet",
+              "email",
+              "police"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_064"
+            ]
+          },
+          "tags": [
+            "modern-life"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_10",
+          "lessonId": "unit13_lesson_04",
+          "order": 10,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Polizei\" mean?",
+            "options": [
+              "the police",
+              "the post office",
+              "the bank",
+              "the hospital"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_065"
+            ]
+          },
+          "tags": [
+            "modern-life"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_11",
+          "lessonId": "unit13_lesson_04",
+          "order": 11,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Sara. Ich brauche ein neues Konto. Ich öffne das Internet und finde ein Formular. Das Formular ist nicht kompliziert, aber ich muss es richtig ausfüllen. Zuerst schreibe ich meinen Namen. Dann unterschreibe ich. Ich schicke eine E-Mail an die Bank. Später bekomme ich eine Antwort: Alles ist klar und richtig! Jetzt habe ich ein Konto. Das war schnell!",
+            "wordCount": 61,
+            "questions": [
+              {
+                "promptEn": "What does Sara need?",
+                "options": [
+                  "A new account",
+                  "A new phone",
+                  "A new car",
+                  "A new house"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Where does she find the form?",
+                "options": [
+                  "On the internet",
+                  "At the bank",
+                  "At the post office",
+                  "At home"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does she do after writing her name?",
+                "options": [
+                  "She signs",
+                  "She calls",
+                  "She pays",
+                  "She leaves"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Is everything correct in the end?",
+                "options": [
+                  "Yes, clear and correct",
+                  "No, it's wrong",
+                  "She doesn't know",
+                  "She has to try again"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_12",
+          "lessonId": "unit13_lesson_04",
+          "order": 12,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Das ist sehr wichtig.",
+            "options": [
+              "That's very important.",
+              "That's very fast.",
+              "That's very clear.",
+              "That's very broken."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_044"
+            ]
+          },
+          "tags": [
+            "listening",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_13",
+          "lessonId": "unit13_lesson_04",
+          "order": 13,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, what does Sara open?",
+            "options": [
+              "The internet",
+              "A letter",
+              "A book",
+              "A door"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_062"
+            ]
+          },
+          "tags": [
+            "comprehension"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_14",
+          "lessonId": "unit13_lesson_04",
+          "order": 14,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Formular ist nicht kompliziert, aber ich muss es ___ ausfüllen.",
+            "promptEn": "I have to fill it out correctly.",
+            "correctAnswers": [
+              "richtig"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_045"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit13_lesson_04_ex_15",
+          "lessonId": "unit13_lesson_04",
+          "order": 15,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich brauche ein neues ___.",
+            "promptEn": "I need a new account.",
+            "correctAnswers": [
+              "Konto"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_064"
+            ]
+          },
+          "tags": [
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit13_lesson_05",
+      "unitId": "unit_13",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences using the new modals, recognize the dative fixed phrases and determiner stems in context, and pass the final gate of the course.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit13_grammar_001",
+        "unit13_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit13_lesson_05_ex_01",
+          "lessonId": "unit13_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sollen\" mean?",
+            "options": [
+              "should / supposed to",
+              "may",
+              "want to",
+              "must"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_032"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_02",
+          "lessonId": "unit13_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"verstehen\" mean?",
+            "options": [
+              "to understand",
+              "to forget",
+              "to try",
+              "to sell"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_016"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_03",
+          "lessonId": "unit13_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "dürfen",
+                "right": "may",
+                "vocabRef": "unit13_vocab_031"
+              },
+              {
+                "left": "wollen",
+                "right": "to want to",
+                "vocabRef": "unit13_vocab_033"
+              },
+              {
+                "left": "Wie geht es dir?",
+                "right": "How are you?",
+                "vocabRef": "unit13_vocab_035"
+              },
+              {
+                "left": "schnell",
+                "right": "fast",
+                "vocabRef": "unit13_vocab_042"
+              },
+              {
+                "left": "das Formular",
+                "right": "form",
+                "vocabRef": "unit13_vocab_058"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_04",
+          "lessonId": "unit13_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I want to go home.",
+            "tokens": [
+              "will",
+              "Ich",
+              "nach",
+              "Hause",
+              "gehen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "production"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_05",
+          "lessonId": "unit13_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You're not allowed to smoke here.",
+            "tokens": [
+              "darf",
+              "Hier",
+              "man",
+              "nicht",
+              "rauchen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit13_vocab_031"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "production"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_06",
+          "lessonId": "unit13_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Can you help me?",
+            "tokens": [
+              "du",
+              "Kannst",
+              "mir",
+              "helfen",
+              "?"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit13_vocab_034"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "production"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_07",
+          "lessonId": "unit13_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Du sollst früh schlafen.",
+            "options": [
+              "You should sleep early.",
+              "You want to sleep early.",
+              "You may sleep early.",
+              "You must sleep early."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_032"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_08",
+          "lessonId": "unit13_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich will nach Hause gehen.",
+            "correctAnswers": [
+              "Ich will nach Hause gehen",
+              "Ich will nach Hause gehen."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "mixed-review",
+            "dictation"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_09",
+          "lessonId": "unit13_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Hier darf man nicht rauchen.",
+            "correctAnswers": [
+              "Hier darf man nicht rauchen",
+              "Hier darf man nicht rauchen."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "mixed-review",
+            "dictation"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_10",
+          "lessonId": "unit13_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ einen Kaffee, bitte.",
+            "promptEn": "I want a coffee, please.",
+            "correctAnswers": [
+              "will"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit13_lesson_05_ex_11",
+          "lessonId": "unit13_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es geht ___ gut, danke.",
+            "promptEn": "I'm doing well, thanks.",
+            "correctAnswers": [
+              "mir"
+            ],
+            "vocabRefs": [
+              "unit13_vocab_034"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit13_quiz",
+    "unitId": "unit_13",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit13_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "everyday_verbs",
+        "remediationSourceLessonId": "unit13_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"to give\"?",
+          "options": [
+            "geben",
+            "nehmen",
+            "bringen",
+            "finden"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_001"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_02",
+        "order": 2,
+        "type": "fill_in_blank",
+        "objectiveTag": "everyday_verbs",
+        "remediationSourceLessonId": "unit13_lesson_01",
+        "payload": {
+          "sentenceDe": "Ich ___ den Bus.",
+          "promptEn": "I take the bus.",
+          "correctAnswers": [
+            "nehme"
+          ],
+          "vocabRefs": [
+            "unit13_vocab_002"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_03",
+        "order": 3,
+        "type": "multiple_choice",
+        "objectiveTag": "prepositions",
+        "remediationSourceLessonId": "unit13_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which preposition means \"since\"?",
+          "options": [
+            "seit",
+            "bis",
+            "über",
+            "vor"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_028"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_04",
+        "order": 4,
+        "type": "fill_in_blank",
+        "objectiveTag": "prepositions",
+        "remediationSourceLessonId": "unit13_lesson_01",
+        "payload": {
+          "sentenceDe": "Wir gehen ___ den Park.",
+          "promptEn": "We walk through the park.",
+          "correctAnswers": [
+            "durch"
+          ],
+          "vocabRefs": [
+            "unit13_vocab_024"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_05",
+        "order": 5,
+        "type": "multiple_choice",
+        "objectiveTag": "modal_durfen",
+        "remediationSourceLessonId": "unit13_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"dürfen\" goes with \"wir\"?",
+          "options": [
+            "dürfen",
+            "darf",
+            "dürft",
+            "darfst"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_031"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "modal_wollen",
+        "remediationSourceLessonId": "unit13_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich ___ nach Berlin fahren.",
+          "promptEn": "I want to go to Berlin.",
+          "correctAnswers": [
+            "will"
+          ],
+          "vocabRefs": [
+            "unit13_vocab_033"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_07",
+        "order": 7,
+        "type": "tap_to_build",
+        "objectiveTag": "modal_sollen",
+        "remediationSourceLessonId": "unit13_lesson_02",
+        "payload": {
+          "promptEn": "Build: You should sleep early.",
+          "tokens": [
+            "sollst",
+            "Du",
+            "früh",
+            "schlafen",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit13_vocab_032"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_08",
+        "order": 8,
+        "type": "multiple_choice",
+        "objectiveTag": "dative_fixed_phrase",
+        "remediationSourceLessonId": "unit13_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"Wie geht es dir?\" mean?",
+          "options": [
+            "How are you?",
+            "Where are you?",
+            "Who is this?",
+            "What is this?"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_035"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_09",
+        "order": 9,
+        "type": "fill_in_blank",
+        "objectiveTag": "dative_fixed_phrase",
+        "remediationSourceLessonId": "unit13_lesson_03",
+        "payload": {
+          "sentenceDe": "Es geht ___ gut.",
+          "promptEn": "I'm doing well.",
+          "correctAnswers": [
+            "mir"
+          ],
+          "vocabRefs": [
+            "unit13_vocab_034"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_10",
+        "order": 10,
+        "type": "multiple_choice",
+        "objectiveTag": "determiners",
+        "remediationSourceLessonId": "unit13_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"Jeder Tag\" mean?",
+          "options": [
+            "Every day",
+            "Which day",
+            "This day",
+            "The other day"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_038"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_11",
+        "order": 11,
+        "type": "multiple_choice",
+        "objectiveTag": "adjectives",
+        "remediationSourceLessonId": "unit13_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"kaputt\" mean?",
+          "options": [
+            "broken",
+            "clear",
+            "important",
+            "possible"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_050"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_12",
+        "order": 12,
+        "type": "fill_in_blank",
+        "objectiveTag": "bureaucracy",
+        "remediationSourceLessonId": "unit13_lesson_04",
+        "payload": {
+          "sentenceDe": "Ich brauche ein neues ___.",
+          "promptEn": "I need a new account.",
+          "correctAnswers": [
+            "Konto"
+          ],
+          "vocabRefs": [
+            "unit13_vocab_064"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_13",
+        "order": 13,
+        "type": "listen_and_select",
+        "objectiveTag": "modal_wollen",
+        "remediationSourceLessonId": "unit13_lesson_02",
+        "payload": {
+          "ttsText": "Ich will nach Berlin fahren.",
+          "options": [
+            "I want to go to Berlin.",
+            "I have to go to Berlin.",
+            "I can go to Berlin.",
+            "I may go to Berlin."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_033"
+          ]
+        }
+      },
+      {
+        "id": "unit13_quiz_ex_14",
+        "order": 14,
+        "type": "multiple_choice",
+        "objectiveTag": "everyday_verbs",
+        "remediationSourceLessonId": "unit13_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"to believe\"?",
+          "options": [
+            "glauben",
+            "bleiben",
+            "leben",
+            "laufen"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit13_vocab_010"
+          ]
+        }
+      }
+    ]
+  }
+}

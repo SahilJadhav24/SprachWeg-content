@@ -1,0 +1,728 @@
+{
+  "items": [
+    {
+      "id": "unit01_grammar_001",
+      "unitId": "unit_01",
+      "title": "sein — the verb \"to be\"",
+      "explanation": "sein means \"to be\" and is the single most common verb in German — you'll use it constantly. Like English \"to be\" (I am, you are, he is), it's irregular, so the forms don't follow a tidy pattern and are worth memorizing as a block. Pair each personal pronoun with its form: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Note that sie (she), sie (they), and Sie (formal \"you\") look alike — the verb form and context tell them apart. In a plain statement the verb sits in second position: Ich bin müde (I am tired).",
+      "examples": [
+        {
+          "de": "Ich bin Anna.",
+          "en": "I am Anna."
+        },
+        {
+          "de": "Du bist nett.",
+          "en": "You are nice."
+        },
+        {
+          "de": "Er ist müde.",
+          "en": "He is tired."
+        },
+        {
+          "de": "Wir sind aus Indien.",
+          "en": "We are from India."
+        },
+        {
+          "de": "Sind Sie Herr Müller?",
+          "en": "Are you Mr. Müller? (yes/no question — verb moves to first position)"
+        }
+      ]
+    },
+    {
+      "id": "unit01_grammar_002",
+      "unitId": "unit_01",
+      "title": "heißen — \"to be called / to be named\"",
+      "explanation": "Germans usually give their name with heißen (\"to be called\") rather than \"my name is\": Ich heiße Anna literally = \"I am called Anna.\" Unlike sein, heißen is regular, so it follows the standard verb-ending pattern you'll see on most German verbs: ich heiße, du heißt, er/sie/es heißt, wir heißen, ihr heißt, sie/Sie heißen. To ask someone's name, put the question word wie (\"how\") first and invert: Wie heißt du? (informal) or Wie heißen Sie? (formal). (The \"ß\" is a German letter pronounced like a sharp \"s\".)",
+      "examples": [
+        {
+          "de": "Ich heiße Tom.",
+          "en": "I'm called Tom. / My name is Tom."
+        },
+        {
+          "de": "Wie heißt du?",
+          "en": "What's your name? (informal)"
+        },
+        {
+          "de": "Wie heißen Sie?",
+          "en": "What's your name? (formal)"
+        },
+        {
+          "de": "Er heißt Max.",
+          "en": "He's called Max."
+        }
+      ]
+    },
+    {
+      "id": "unit01_grammar_003",
+      "unitId": "unit_01",
+      "title": "Personal pronouns & du vs Sie",
+      "explanation": "Personal pronouns are the words for the people doing the action: ich (I), du (you, informal), er (he), sie (she), es (it), wir (we), ihr (you, plural informal), sie (they), and Sie (you, formal — always capitalized). The big difference from English: German has three words for \"you\". Use du with one friend, family member, child, or peer; ihr for several such people; and Sie (capital S) with strangers, older people, officials, or in any polite/professional first meeting. When unsure on a first contact, Sie is the safe, respectful choice. The verb ending always matches the pronoun (e.g., du bist, ihr seid, Sie sind).",
+      "examples": [
+        {
+          "de": "Ich komme aus Indien.",
+          "en": "I come from India."
+        },
+        {
+          "de": "Wie heißt du?",
+          "en": "What's your name? (to a friend)"
+        },
+        {
+          "de": "Woher kommen Sie?",
+          "en": "Where are you from? (to a stranger, politely)"
+        },
+        {
+          "de": "Kommt ihr aus Berlin?",
+          "en": "Do you (all) come from Berlin?"
+        },
+        {
+          "de": "Sie ist nett, und sie sind auch nett.",
+          "en": "She is nice, and they are also nice."
+        }
+      ]
+    },
+    {
+      "id": "unit02_grammar_001",
+      "unitId": "unit_02",
+      "title": "Regular verbs — the -e, -st, -t, -en, -t, -en pattern",
+      "explanation": "Unlike sein (Unit 1), which is irregular, most German verbs are regular (\"weak\") verbs and follow one predictable ending pattern for every person: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Take the verb stem (the infinitive minus -en) and add the ending: wohn-en → ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen. The same pattern works for lernen, arbeiten, spielen, machen, brauchen, and dozens more — once you know this one pattern, you can conjugate almost any new German verb correctly. Heißen (Unit 1) actually already followed this exact pattern — you just didn't have a name for it yet.",
+      "examples": [
+        {
+          "de": "Ich wohne in Berlin.",
+          "en": "I live in Berlin."
+        },
+        {
+          "de": "Du lernst Deutsch.",
+          "en": "You are learning German."
+        },
+        {
+          "de": "Er arbeitet viel.",
+          "en": "He works a lot."
+        },
+        {
+          "de": "Wir spielen Fußball.",
+          "en": "We play football."
+        },
+        {
+          "de": "Was machst du?",
+          "en": "What do you do?"
+        }
+      ]
+    },
+    {
+      "id": "unit02_grammar_002",
+      "unitId": "unit_02",
+      "title": "Asking real questions with w-words",
+      "explanation": "In Unit 1 you learned wie (\"how/what\") and woher (\"where from\") to ask someone's name and origin. Those are part of a bigger family of w-questions (called W-Fragen in German, because nearly all of them start with \"w\"): was (what), wo (where), wann (when), warum (why), plus wer (who) and wie (how) from Unit 1. The word order is always the same: question word → verb → subject (verb-second). This is the same inversion you already used for yes/no questions — the question word just takes the very first slot instead of the verb. Wo and woher are easy to confuse: wo asks \"where (location)\", woher asks \"where from (origin)\" — both trigger the same inversion.",
+      "examples": [
+        {
+          "de": "Was machst du?",
+          "en": "What do you do?"
+        },
+        {
+          "de": "Wo wohnst du?",
+          "en": "Where do you live?"
+        },
+        {
+          "de": "Wann arbeitest du?",
+          "en": "When do you work?"
+        },
+        {
+          "de": "Warum lernst du Deutsch?",
+          "en": "Why are you learning German?"
+        },
+        {
+          "de": "Wie alt bist du?",
+          "en": "How old are you?"
+        }
+      ]
+    },
+    {
+      "id": "unit03_grammar_001",
+      "unitId": "unit_03",
+      "title": "Every noun has a gender — der, die, das",
+      "explanation": "Every German noun is grammatically masculine (der), feminine (die), or neuter (das) — and this is mostly not predictable from meaning: die Sonne (the sun) is feminine, der Mond (the moon) is masculine, for no logical reason. The single most important habit to build now: always learn a noun together with its article — say and write \"der Tisch,\" never just \"Tisch.\" A couple of weak hints exist (many nouns ending in -e are feminine, like die Lampe, die Tasche), but treat them as hints, not rules. At this stage we only use these articles in the nominative case — when the noun is the subject of the sentence, as in Der Tisch ist groß. The articles themselves change in other cases (accusative, etc.), but that begins in Unit 5 — for now, der/die/das simply mark gender.",
+      "examples": [
+        {
+          "de": "Der Tisch ist groß.",
+          "en": "The table is big."
+        },
+        {
+          "de": "Die Tasche ist neu.",
+          "en": "The bag is new."
+        },
+        {
+          "de": "Das Fenster ist klein.",
+          "en": "The window is small."
+        },
+        {
+          "de": "Der Hund und die Katze sind hier.",
+          "en": "The dog and the cat are here."
+        },
+        {
+          "de": "Das ist die Uhr.",
+          "en": "That's the clock."
+        }
+      ]
+    },
+    {
+      "id": "unit03_grammar_002",
+      "unitId": "unit_03",
+      "title": "ein/eine — introducing something for the first time",
+      "explanation": "Indefinite articles (ein, eine — like English \"a/an\") introduce something new or speak about it generally, while definite articles (der, die, das — \"the\") refer to something specific or already mentioned. The indefinite article still tracks the noun's gender, but in the nominative it only has two forms: ein for masculine and neuter nouns, eine for feminine nouns (der Tisch → ein Tisch; das Fenster → ein Fenster; die Tasche → eine Tasche). The question Was ist das? (\"What is that?\") is the natural place to practice this: answer with the indefinite article the first time you name something — Was ist das? — Das ist ein Hund. Once everyone knows which dog you mean, you'd switch to der Hund.",
+      "examples": [
+        {
+          "de": "Was ist das? — Das ist ein Computer.",
+          "en": "What's that? — That's a computer."
+        },
+        {
+          "de": "Ist das eine Katze? — Ja, das ist eine Katze.",
+          "en": "Is that a cat? — Yes, that's a cat."
+        },
+        {
+          "de": "Ist das ein Hund oder eine Katze?",
+          "en": "Is that a dog or a cat?"
+        },
+        {
+          "de": "Das ist ein Fahrrad.",
+          "en": "That's a bicycle."
+        },
+        {
+          "de": "Das ist eine Blume.",
+          "en": "That's a flower."
+        }
+      ]
+    },
+    {
+      "id": "unit04_grammar_001",
+      "unitId": "unit_04",
+      "title": "haben — \"to have\"",
+      "explanation": "haben is German's second essential present-tense verb (after sein, Unit 1) and, like sein, it's irregular enough to memorize as a block: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. You'll use it constantly to talk about what you have — family, objects, time. One important wrinkle: when the thing you have is a masculine noun, the indefinite article ein changes to einen (Ich habe einen Bruder, not ein Bruder). For now, just memorize einen as the form haben uses with masculine nouns — the full grammatical reason (the accusative case) is explained properly in Unit 5. Feminine (eine) and neuter (ein) objects don't change at all: Ich habe eine Schwester / Ich habe ein Kind look exactly like their nominative forms.",
+      "examples": [
+        {
+          "de": "Ich habe einen Bruder.",
+          "en": "I have a brother."
+        },
+        {
+          "de": "Du hast eine Schwester.",
+          "en": "You have a sister."
+        },
+        {
+          "de": "Er hat ein Kind.",
+          "en": "He has a child."
+        },
+        {
+          "de": "Wir haben Geschwister.",
+          "en": "We have siblings."
+        },
+        {
+          "de": "Habt ihr eine Oma?",
+          "en": "Do you (all) have a grandma? (yes/no question — verb moves to first position)"
+        }
+      ]
+    },
+    {
+      "id": "unit04_grammar_002",
+      "unitId": "unit_04",
+      "title": "mein/dein — \"my\" and \"your,\" and the gender-agreement pattern",
+      "explanation": "Possessive pronouns work like Unit 3's der/die/das: they agree with the noun's gender, not with the person who owns it. Before a masculine or neuter noun, use the bare form: mein Vater, mein Kind. Before a feminine or plural noun, add -e: meine Mutter, meine Geschwister. dein (your, informal singular) follows exactly the same pattern: dein Bruder, deine Schwester. Two more possessives exist — sein (his) and ihr (her) — and you'll start seeing them in context now, but they're not drilled to production yet in this unit: both are homographs of words you already know (sein is also Unit 1's verb \"to be\"; ihr is also Unit 1's pronoun \"you, plural informal\"). Context and word order tell them apart — full practice with sein/ihr as possessives waits until later units.",
+      "examples": [
+        {
+          "de": "Das ist meine Mutter.",
+          "en": "That's my mother."
+        },
+        {
+          "de": "Ist das dein Bruder?",
+          "en": "Is that your brother?"
+        },
+        {
+          "de": "Mein Vater ist stark.",
+          "en": "My father is strong."
+        },
+        {
+          "de": "Deine Schwester ist klug.",
+          "en": "Your sister is smart."
+        },
+        {
+          "de": "Das ist seine Schwester. Sie ist nett.",
+          "en": "That's his sister. She is nice. (recognition only — not drilled to production this unit)"
+        }
+      ]
+    },
+    {
+      "id": "unit05_grammar_001",
+      "unitId": "unit_05",
+      "title": "The accusative case — marking the direct object",
+      "explanation": "You've already used the accusative case without a name for it: in Unit 4, haben's object changed ein to einen for masculine nouns (Ich habe einen Bruder). That wasn't a one-off quirk — it's the accusative case, which marks the direct object of a verb (the thing the action happens to). The rule is simpler than it sounds: only the masculine forms change. Definite articles: der → den (der Tisch → den Tisch); die and das never change in the accusative (die Lampe stays die Lampe, das Bild stays das Bild), and plural die never changes either. Indefinite articles follow the same masculine-only pattern: ein → einen (exactly what you already learned with haben); eine and ein (neuter) don't change. Any verb that takes a direct object uses this pattern — not just haben, but brauchen (Unit 2), sehen, kaufen, and many more you'll meet later.",
+      "examples": [
+        {
+          "de": "Ich brauche einen Tisch.",
+          "en": "I need a table. (masc. — ein → einen)"
+        },
+        {
+          "de": "Ich sehe den Stuhl.",
+          "en": "I see the chair. (masc. — der → den)"
+        },
+        {
+          "de": "Wir haben die Lampe.",
+          "en": "We have the lamp. (fem. — unchanged)"
+        },
+        {
+          "de": "Du brauchst das Bild.",
+          "en": "You need the picture. (neut. — unchanged)"
+        },
+        {
+          "de": "Sie hat die Brüder.",
+          "en": "She has the brothers. (used loosely for the pattern — plural, unchanged)"
+        }
+      ]
+    },
+    {
+      "id": "unit05_grammar_002",
+      "unitId": "unit_05",
+      "title": "es gibt — \"there is / there are\"",
+      "explanation": "es gibt is the standard German way to say something exists — \"there is\" or \"there are.\" It's a fixed phrase: es never changes and the verb is always gibt, no matter how many things you're talking about (Es gibt ein Sofa / Es gibt zwei Sofas — gibt stays the same either way). The important grammar point: whatever comes after es gibt is always in the accusative case, following exactly the pattern from this unit's first GrammarRule (Es gibt einen Schrank, masculine ein→einen; Es gibt ein Bett, neuter unchanged). You'll often see es gibt paired with a location, like Im Wohnzimmer gibt es ein Sofa (\"In the living room there's a sofa\") — phrases like im Wohnzimmer or in der Küche use the dative case for the location, which you haven't formally learned yet (that's Unit 8). For now, treat these location phrases as fixed chunks to recognize and reuse, the same way you've already been using aus der Schweiz since Unit 1.",
+      "examples": [
+        {
+          "de": "Es gibt einen Schrank.",
+          "en": "There's a wardrobe."
+        },
+        {
+          "de": "Es gibt ein Bett im Schlafzimmer.",
+          "en": "There's a bed in the bedroom."
+        },
+        {
+          "de": "Im Wohnzimmer gibt es ein Sofa.",
+          "en": "In the living room there's a sofa."
+        },
+        {
+          "de": "Gibt es eine Dusche im Bad?",
+          "en": "Is there a shower in the bathroom?"
+        },
+        {
+          "de": "Es gibt zwei Zimmer.",
+          "en": "There are two rooms."
+        }
+      ]
+    },
+    {
+      "id": "unit06_grammar_001",
+      "unitId": "unit_06",
+      "title": "Separable verbs — the prefix that jumps to the end",
+      "explanation": "Some German verbs are built from a small word (a \"prefix,\" like auf-, an-) glued onto a base verb: aufstehen = auf + stehen (\"up\" + \"stand\" = \"get up\"). In the infinitive they're written as one word, but once you conjugate them in a main clause, the prefix detaches and jumps to the very end of the clause, while the stem conjugates completely normally using the endings you already know from Unit 2 (-e/-st/-t/-en/-t/-en): aufstehen → ich stehe auf, du stehst auf, er steht auf, wir stehen auf, ihr steht auf, sie stehen auf. The same applies to anfangen (→ fängt an), aufhören (→ hört auf), einkaufen (→ kauft ein), aufräumen (→ räumt auf), and fernsehen (→ sieht fern). This split-prefix pattern is one of German's most distinctive structures — and yes, the prefix really does wait all the way until the end, even in a longer sentence.",
+      "examples": [
+        {
+          "de": "Ich stehe um sieben Uhr auf.",
+          "en": "I get up at seven o'clock."
+        },
+        {
+          "de": "Die Schule fängt an.",
+          "en": "School starts."
+        },
+        {
+          "de": "Der Film hört auf.",
+          "en": "The movie ends."
+        },
+        {
+          "de": "Wir kaufen heute ein.",
+          "en": "We're shopping today."
+        },
+        {
+          "de": "Er sieht jeden Abend fern.",
+          "en": "He watches TV every evening."
+        }
+      ]
+    },
+    {
+      "id": "unit06_grammar_002",
+      "unitId": "unit_06",
+      "title": "Telling time — Es ist … Uhr, um … Uhr, and halb",
+      "explanation": "To say what time it is, use Es ist [number] Uhr (Es ist acht Uhr — \"It's eight o'clock\"), reusing numbers you already know from Units 1–2. To say \"at [time],\" use um [number] Uhr (Ich stehe um sieben Uhr auf). One important trap: halb means \"half,\" but German counts toward the next hour, not the last one — halb acht means 7:30 (halfway to eight), not 8:30. This is the opposite of how English speakers might first guess, so go slowly with it; this unit only asks you to recognize halb in context, not produce it yet. Days of the week and times of day pair with the fixed phrase am (am Montag — \"on Monday,\" am Morgen — \"in the morning\"); nighttime uses in der Nacht instead. am and in der are dative-case forms you haven't formally learned yet — for now, treat them as fixed chunks to recognize and reuse, the same way you've been using aus der Schweiz since Unit 1.",
+      "examples": [
+        {
+          "de": "Es ist acht Uhr.",
+          "en": "It's eight o'clock."
+        },
+        {
+          "de": "Ich stehe um sieben Uhr auf.",
+          "en": "I get up at seven o'clock."
+        },
+        {
+          "de": "Es ist halb acht.",
+          "en": "It's 7:30. (recognition only — not drilled to production this unit)"
+        },
+        {
+          "de": "Am Montag arbeite ich.",
+          "en": "On Monday I work."
+        },
+        {
+          "de": "Am Abend sehe ich fern.",
+          "en": "In the evening I watch TV."
+        }
+      ]
+    },
+    {
+      "id": "unit07_grammar_001",
+      "unitId": "unit_07",
+      "title": "möchten — would like (with the accusative case in productive use)",
+      "explanation": "möchten is the natural way to politely request or order something — \"would like.\" Conjugation: ich möchte, du möchtest, er/sie/es möchte, wir möchten, ihr möchtet, sie/Sie möchten. The object of möchten follows Unit 5's accusative rule exactly: masculine nouns change ein to einen (Ich möchte einen Kaffee), while feminine (eine) and neuter (ein) objects stay the same as their nominative forms (Ich möchte eine Suppe / Ich möchte ein Brot). This is the same accusative pattern Unit 4 first hinted at with haben and Unit 5 taught in full — here you're finally using it productively, on a whole lesson's worth of new nouns, instead of memorizing it as an exception.",
+      "examples": [
+        {
+          "de": "Ich möchte einen Kaffee, bitte.",
+          "en": "I would like a coffee, please."
+        },
+        {
+          "de": "Ich möchte eine Suppe.",
+          "en": "I would like a soup."
+        },
+        {
+          "de": "Möchtest du ein Brot?",
+          "en": "Would you like some bread?"
+        },
+        {
+          "de": "Wir möchten ein Stück Kuchen.",
+          "en": "We would like a piece of cake."
+        }
+      ]
+    },
+    {
+      "id": "unit07_grammar_002",
+      "unitId": "unit_07",
+      "title": "mögen (general liking) vs möchten (specific request), and plural noun patterns",
+      "explanation": "mögen expresses general liking — not a specific request right now, but an ongoing preference: Ich mag Äpfel (\"I like apples,\" a general statement). Its conjugation is irregular in the singular: ich mag, du magst, er/sie/es mag, then regular in the plural: wir mögen, ihr mögt, sie/Sie mögen. Contrast it directly with Lesson 2's möchten, which requests one specific thing right now: Ich möchte einen Apfel (\"I would like an apple\"). Notice that mögen for general statements about food often drops the article entirely and uses the bare plural (Ich mag Bananen, not Ich mag die Bananen) — a natural pattern, not a rule to memorize separately. Separately, this lesson also surveys the common ways German nouns form their plural, all drawn from nouns you already know: adding -e (der Tag → die Tage), adding -en (die Woche → die Wochen), adding -er plus an umlaut (das Buch → die Bücher — not yet taught, but the pattern), adding -s for borrowed words (das Auto → die Autos), an umlaut with no added letters (der Bruder → die Brüder), or no change at all (der Lehrer → die Lehrer — not yet taught, but the pattern). There's no single rule that predicts which pattern a noun uses — that's why every vocabulary entry has given you the plural directly since Unit 1. This survey is a recognition aid, not a replacement for that.",
+      "examples": [
+        {
+          "de": "Ich mag Äpfel.",
+          "en": "I like apples."
+        },
+        {
+          "de": "Ich möchte einen Apfel.",
+          "en": "I would like an apple."
+        },
+        {
+          "de": "der Tag → die Tage; die Woche → die Wochen; das Auto → die Autos; der Bruder → die Brüder.",
+          "en": "day → days; week → weeks; car → cars; brother → brothers."
+        },
+        {
+          "de": "Magst du Kaffee? — Ja, ich mag Kaffee sehr.",
+          "en": "Do you like coffee? — Yes, I like coffee a lot."
+        }
+      ]
+    },
+    {
+      "id": "unit08_grammar_001",
+      "unitId": "unit_08",
+      "title": "Saying where something is — in/an/auf + the dative article",
+      "explanation": "To say where something is (answering a Wo? question), German uses in (\"in\"), an (\"at/on,\" vertical surfaces and points like corners), or auf (\"on,\" horizontal surfaces) — and these three prepositions change the article that follows: der/das → dem (masculine and neuter), die → der (feminine). Two of these combinations contract into a single word you've already been using: in + dem → im and an + dem → am. (auf never contracts — it's always auf dem.) This is exactly the pattern behind every fixed phrase you've memorized since Unit 1: aus der Schweiz (feminine die → der), im Wohnzimmer and im Restaurant (neuter das → dem → im), in der Küche (feminine), am Montag and am Morgen (masculine der → dem → am). None of those were exceptions — they were all this one pattern, waiting to be explained. Scope note: this unit teaches in/an/auf for location only. It does not cover the full German dative case (dative pronouns, indirect objects, or other dative prepositions like bei/mit/nach) — those stay outside A1 entirely.",
+      "examples": [
+        {
+          "de": "Wo ist die Bank? — Die Bank ist an der Ecke.",
+          "en": "Where is the bank? — The bank is at the corner."
+        },
+        {
+          "de": "Der Bahnhof ist in der Stadt.",
+          "en": "The train station is in the city."
+        },
+        {
+          "de": "Ich bin im Supermarkt.",
+          "en": "I am in the supermarket. (in + dem → im)"
+        },
+        {
+          "de": "Wir sind am Bahnhof.",
+          "en": "We are at the train station. (an + dem → am)"
+        },
+        {
+          "de": "Das Auto ist auf der Straße.",
+          "en": "The car is on the street."
+        }
+      ]
+    },
+    {
+      "id": "unit08_grammar_002",
+      "unitId": "unit_08",
+      "title": "The imperative — Sie-form (formal) and du-form (informal)",
+      "explanation": "To give a command, instruction, or direction, German uses the imperative. The formal Sie-imperative — the one you'll use most in this unit, since asking a stranger for directions calls for the formal register — puts the verb first and keeps Sie: Gehen Sie geradeaus! (\"Go straight ahead!\"), Warten Sie hier! (\"Wait here!\"). Separable verbs (Unit 6) behave exactly the same way they always do — the prefix detaches to the very end: Biegen Sie rechts ab! (\"Turn right!\"). The informal du-imperative drops du entirely and uses the bare verb stem, no ending: Geh! (\"Go!\"), Warte! (\"Wait!\"). This unit introduces the du-form for recognition only — you'll see and hear it, but full production drilling is saved for later, since the formal form is what you'll actually need most when navigating a new city.",
+      "examples": [
+        {
+          "de": "Gehen Sie geradeaus!",
+          "en": "Go straight ahead! (formal)"
+        },
+        {
+          "de": "Biegen Sie rechts ab!",
+          "en": "Turn right! (formal, separable verb)"
+        },
+        {
+          "de": "Warten Sie hier!",
+          "en": "Wait here! (formal)"
+        },
+        {
+          "de": "Geh geradeaus!",
+          "en": "Go straight ahead! (informal, recognition only)"
+        }
+      ]
+    },
+    {
+      "id": "unit09_grammar_001",
+      "unitId": "unit_09",
+      "title": "Accusative pronouns — replacing a noun you've already mentioned",
+      "explanation": "Once a noun has already come up, German often replaces it with a short pronoun rather than repeating it — and exactly like the accusative articles you learned in Unit 5, these pronouns take a special accusative form when they're the object of a verb. Full set: ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie. Only three forms genuinely change shape in a way you need to memorize fresh — mich, dich, and ihn — the rest are either identical to their nominative form or already familiar pronouns reused in a new role.",
+      "examples": [
+        {
+          "de": "Ich mag den Pullover. Ich kaufe ihn.",
+          "en": "I like the sweater. I'm buying it."
+        },
+        {
+          "de": "Ich habe die Jacke. Ich brauche sie nicht.",
+          "en": "I have the jacket. I don't need it."
+        },
+        {
+          "de": "Magst du mich?",
+          "en": "Do you like me?"
+        },
+        {
+          "de": "Wir brauchen euch.",
+          "en": "We need you (plural)."
+        }
+      ]
+    },
+    {
+      "id": "unit09_grammar_002",
+      "unitId": "unit_09",
+      "title": "kein/keine/keinen — saying \"no\" or \"not a\" in front of a noun",
+      "explanation": "You already know nicht (Unit 2) for negating a verb or action: Ich arbeite nicht (\"I'm not working\"). When you want to negate a noun instead — saying you don't have something, or that something isn't a particular thing — German uses kein instead of nicht, and it follows the exact same gender pattern as ein/eine/einen (Unit 5): kein for masculine and neuter nominative (kein Mann, kein Geld), keine for feminine and all plurals (keine Jacke, keine Schuhe), and keinen for masculine accusative, mirroring einen (Ich kaufe keinen Pullover). One important wrinkle: once you're talking about a pronoun rather than a fresh noun, plain nicht comes back — Ich kaufe sie nicht (\"I'm not buying it\"), not Ich kaufe sie keine.",
+      "examples": [
+        {
+          "de": "Ich habe kein Geld.",
+          "en": "I have no money. (neuter)"
+        },
+        {
+          "de": "Sie hat keine Jacke.",
+          "en": "She doesn't have a jacket. (feminine)"
+        },
+        {
+          "de": "Ich kaufe keinen Pullover.",
+          "en": "I'm not buying a sweater. (masculine accusative)"
+        },
+        {
+          "de": "Ich kaufe sie nicht.",
+          "en": "I'm not buying it. (pronoun → nicht, not kein)"
+        }
+      ]
+    },
+    {
+      "id": "unit10_grammar_001",
+      "unitId": "unit_10",
+      "title": "müssen — must/have to, and where the \"real\" verb goes",
+      "explanation": "müssen is your first modal verb — a verb that doesn't act alone but governs a second verb. Conjugation follows the same shape Unit 7's mögen uses: irregular in the singular, regular in the plural — ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen. The conjugated modal sits in its usual verb-position-2 slot, but the actual action — what you must do — goes to the infinitive, pushed all the way to the end of the clause: Ich muss arbeiten (\"I have to work\"). One important trap: a separable verb (Unit 6) used this way stays joined as one word — Ich muss aufstehen is correct; it does not split into auf and stehen the way it would if it were the conjugated verb (Ich stehe auf). Separable verbs only split when they themselves are doing the conjugating.",
+      "examples": [
+        {
+          "de": "Ich muss arbeiten.",
+          "en": "I have to work."
+        },
+        {
+          "de": "Du musst früh aufstehen.",
+          "en": "You have to get up early. (aufstehen stays joined as the infinitive)"
+        },
+        {
+          "de": "Wir müssen das Projekt planen.",
+          "en": "We have to plan the project."
+        },
+        {
+          "de": "Er muss um sieben Uhr im Büro sein.",
+          "en": "He has to be in the office at seven o'clock."
+        }
+      ]
+    },
+    {
+      "id": "unit10_grammar_002",
+      "unitId": "unit_10",
+      "title": "können — can/be able to, and \"verb position\" tied together",
+      "explanation": "können follows the exact same conjugation shape as müssen and mögen: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können. It takes the same infinitive-at-the-end frame: Ich kann Deutsch sprechen (\"I can speak German\"). Now that you've seen this pattern twice, here's the rule that's been running underneath everything since Unit 1, finally named: German's conjugated verb always sits in a fixed slot — position 2 in a statement (Ich spreche Deutsch), position 1 in a yes/no question (Sprichst du Deutsch?). Whatever doesn't fit in that slot gets pushed to the very end of the clause instead — a separable verb's detached prefix (Ich stehe auf, Unit 6), or, as you've now learned twice, a modal's infinitive (Ich muss arbeiten, Ich kann Deutsch sprechen). This two-part shape is sometimes called the \"verb bracket\" — one verb-piece near the front, one at the very end — and it's one of the most distinctive features of German sentence structure.",
+      "examples": [
+        {
+          "de": "Ich kann Deutsch sprechen.",
+          "en": "I can speak German."
+        },
+        {
+          "de": "Kannst du gut kochen?",
+          "en": "Can you cook well?"
+        },
+        {
+          "de": "Sie kann gut kochen.",
+          "en": "She can cook well."
+        },
+        {
+          "de": "Wir können die Aufgabe planen.",
+          "en": "We can plan the task."
+        }
+      ]
+    },
+    {
+      "id": "unit11_grammar_001",
+      "unitId": "unit_11",
+      "title": "werden — talking about the future, in the same frame you already know",
+      "explanation": "To talk about something that will happen, German uses werden + an infinitive — this is the simple future. werden's conjugation is irregular and has its own shape (not the same pattern as Unit 10's müssen/können): ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden. But the sentence frame is one you've now seen three times: the conjugated verb (werde, wirst, wird...) sits in its usual verb-position-2 slot, and the actual action — what will happen — goes to the infinitive, pushed all the way to the end of the clause: Ich werde schwimmen (\"I will swim\"). If the sentence starts with something other than the subject — like a time word — the subject moves after the conjugated verb, the same inversion rule you've used since Unit 1: Morgen werde ich wandern (\"Tomorrow I will hike\"), not Morgen ich werde wandern.",
+      "examples": [
+        {
+          "de": "Ich werde schwimmen.",
+          "en": "I will swim."
+        },
+        {
+          "de": "Du wirst lesen.",
+          "en": "You will read."
+        },
+        {
+          "de": "Morgen werde ich wandern.",
+          "en": "Tomorrow I will hike."
+        },
+        {
+          "de": "Vielleicht werden wir einen Ausflug machen.",
+          "en": "Maybe we will go on an outing."
+        }
+      ]
+    },
+    {
+      "id": "unit11_grammar_002",
+      "unitId": "unit_11",
+      "title": "gern — liking to do something, not liking a thing",
+      "explanation": "Back in Unit 7, mögen expressed liking a thing — a noun: Ich mag Fußball (\"I like football,\" the sport/object itself). gern expresses liking an activity — it doesn't stand alone, it attaches to a verb, sitting immediately after the conjugated verb: Ich spiele gern Fußball (\"I like playing football\" / literally \"I play football gladly\"). To say you don't like doing something, add nicht right before gern: Ich lese nicht gern. (\"I don't like reading.\") Both mögen and gern express \"liking,\" but they answer slightly different questions — mögen answers \"what do you like?\" (a thing), gern answers \"what do you like doing?\" (an activity) — and German keeps them grammatically distinct rather than using one word for both.",
+      "examples": [
+        {
+          "de": "Ich spiele gern Fußball.",
+          "en": "I like playing football."
+        },
+        {
+          "de": "Ich lese nicht gern.",
+          "en": "I don't like reading."
+        },
+        {
+          "de": "Wir schwimmen gern im Meer.",
+          "en": "We like swimming in the sea."
+        },
+        {
+          "de": "Ich mag Fußball, und ich spiele auch gern Fußball.",
+          "en": "I like football (the sport), and I also like playing football (the activity)."
+        }
+      ]
+    },
+    {
+      "id": "unit12_grammar_001",
+      "unitId": "unit_12",
+      "title": "sprechen — finishing what Unit 2 started",
+      "explanation": "Back in Unit 2, you learned sprechen in just two forms — ich spreche, du sprichst — enough to ask and answer \"what languages do you speak,\" with the full conjugation deliberately deferred. Here is the rest of it, and none of it should be a surprise: sprechen changes its stem vowel (e to i) in the du and er/sie/es forms only — you already learned half of that pattern with du sprichst. The er/sie/es form follows the exact same stem change: er/sie/es spricht. The plural forms go back to being completely regular, using the same endings every regular verb uses since Unit 2: wir sprechen, ihr sprecht, sie/Sie sprechen. Putting it all together: ich spreche, du sprichst, er/sie/es spricht, wir sprechen, ihr sprecht, sie/Sie sprechen. Nothing here is a new rule — it is the same stem-change pattern and the same regular-ending pattern you have already used dozens of times, just assembled into one complete table for a verb you have been using piece by piece since Unit 2.",
+      "examples": [
+        {
+          "de": "Ich spreche Deutsch.",
+          "en": "I speak German."
+        },
+        {
+          "de": "Sprichst du Englisch?",
+          "en": "Do you speak English?"
+        },
+        {
+          "de": "Er spricht gut Deutsch.",
+          "en": "He speaks German well."
+        },
+        {
+          "de": "Wir sprechen Deutsch und Englisch.",
+          "en": "We speak German and English."
+        }
+      ]
+    },
+    {
+      "id": "unit13_grammar_001",
+      "unitId": "unit_13",
+      "title": "dürfen, sollen, wollen: completing the modal family",
+      "explanation": "You've now met two modal-shaped pairs: müssen/können (Unit 10) and the future auxiliary werden (Unit 11). Here are the three remaining modals the A1 word list expects. dürfen (\"may/be allowed to,\" permission): ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen. sollen (\"should/supposed to,\" obligation or advice from someone else): ich soll, du sollst, er/sie/es soll, wir sollen, ihr sollt, sie/Sie sollen. wollen (\"to want to,\" desire — the direct, less-polite cousin of Unit 7's möchten): ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. All three take the exact same frame you already know: conjugated modal in position 2, the action's infinitive pushed to the end — Hier darf man nicht rauchen, Du sollst früh schlafen, Ich will nach Berlin fahren.",
+      "examples": [
+        {
+          "de": "Hier darf man nicht rauchen.",
+          "en": "You're not allowed to smoke here."
+        },
+        {
+          "de": "Du sollst früh schlafen.",
+          "en": "You should sleep early."
+        },
+        {
+          "de": "Ich will nach Berlin fahren.",
+          "en": "I want to go to Berlin."
+        },
+        {
+          "de": "Wollen Sie einen Kaffee?",
+          "en": "Do you want a coffee?"
+        }
+      ]
+    },
+    {
+      "id": "unit13_grammar_002",
+      "unitId": "unit_13",
+      "title": "A few more pronouns and \"which/every/this/all/other\" — recognition, not a new case system",
+      "explanation": "German pronouns change shape in the dative case the same way they already change in the accusative (Unit 9: mich, dich, ihn...). The full dative pronoun table is not part of this course — CLAUDE.md scopes dative to fixed phrases only, the same way Units 1, 5, 6, 7, and 8 have already used dative locations (aus der Schweiz, im Wohnzimmer, am Montag) without teaching the mechanism behind them. This unit applies that exact same idea to a few extremely common dative pronoun phrases instead: Wie geht es dir? (\"How are you?\"), Es geht mir gut (\"I'm doing well\"), Kannst du mir helfen? (\"Can you help me?\"), Ich helfe ihm (\"I'm helping him\"). Learn these as whole chunks, the same way you learned aus der Schweiz — not as a paradigm to generalize from. Separately, five more words are worth recognizing even though their full grammar (how they change ending by gender and case) is out of scope: welche (\"which,\" Welche Farbe?), jeder (\"every/each,\" Jeder Tag), dieses (\"this,\" Dieses Buch), alle (\"all,\" Alle Leute), andere (\"other,\" Der andere Tag). You'll recognize these in the form shown — you won't be asked to produce other versions of them (welcher, jede, diese, etc.) at this level.",
+      "examples": [
+        {
+          "de": "Wie geht es dir?",
+          "en": "How are you?"
+        },
+        {
+          "de": "Es geht mir gut.",
+          "en": "I'm doing well."
+        },
+        {
+          "de": "Kannst du mir helfen?",
+          "en": "Can you help me?"
+        },
+        {
+          "de": "Welche Farbe magst du?",
+          "en": "Which color do you like?"
+        }
+      ]
+    },
+    {
+      "id": "unit14_grammar_001",
+      "unitId": "unit_14",
+      "title": "Reflexive verbs and pronouns — mich, dich, sich, uns, euch",
+      "explanation": "Some German verbs are reflexive — the action bounces back onto the subject, and the verb needs a reflexive pronoun to show that. You already know the accusative pronouns from Unit 9 (mich, dich, ihn/sie/es, uns, euch, sie/Sie). Reflexive pronouns reuse almost the exact same set — the only new piece is sich, which covers er/sie/es (singular) AND sie/Sie (plural/formal) as a reflexive form: ich freue mich, du freust dich, er/sie/es freut sich, wir freuen uns, ihr freut euch, sie/Sie freuen sich. The reflexive pronoun sits right after the conjugated verb, in the normal position-2 sentence frame you already know. Common reflexive verbs: sich freuen (to be happy), sich treffen (to meet each other), sich vorstellen (to introduce oneself), sich waschen (to wash oneself), sich anziehen/sich ausziehen (to dress/undress oneself), sich anmelden (to register), sich kümmern um (to take care of).",
+      "examples": [
+        {
+          "de": "Ich freue mich sehr.",
+          "en": "I'm very happy."
+        },
+        {
+          "de": "Wir treffen uns am Bahnhof.",
+          "en": "We're meeting at the train station."
+        },
+        {
+          "de": "Darf ich mich vorstellen?",
+          "en": "May I introduce myself?"
+        },
+        {
+          "de": "Sie kümmert sich um die Kinder.",
+          "en": "She takes care of the children."
+        }
+      ]
+    },
+    {
+      "id": "unit14_grammar_002",
+      "unitId": "unit_14",
+      "title": "Three more determiner stems (recognition) and finishing the connectors",
+      "explanation": "Unit 13 introduced five determiner stems for recognition only (welch-, jed-, dies-, all-, ander-) — words whose full grammar (endings that change by gender and case) is out of scope for this course, but whose most common spoken form is worth recognizing. This unit adds three more to that same receptive-only category: letzte (last), nächste (next), and die meisten (most/most of the). As with Unit 13's set, you'll recognize these in the form shown — you won't be asked to produce other inflected forms (letzter, nächstes, meiste, etc.) at this level. Separately, two small but genuinely productive additions: denn joins und, aber, and oder (Units 1-3) as a fourth coordinating conjunction — it means \"because/for\" and, like the other three, doesn't change the word order of the clause that follows. And zwischen (between) and daneben (next to it) add two more prepositions of place to the ones you already know (in, an, auf, über, unter, vor from Units 8 and 13).",
+      "examples": [
+        {
+          "de": "Wir treffen uns nächste Woche.",
+          "en": "We're meeting next week."
+        },
+        {
+          "de": "Die meisten Leute sind hier.",
+          "en": "Most people are here."
+        },
+        {
+          "de": "Ich bleibe zu Hause, denn ich bin krank.",
+          "en": "I'm staying home because I'm sick."
+        },
+        {
+          "de": "Der Bahnhof liegt zwischen den Häusern.",
+          "en": "The train station is between the houses."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sprachweg-content",
+  "version": "1.0.0",
+  "description": "SprachWeg A1 curriculum content (units, lessons, exercises, vocabulary, grammar) served as static JSON over GitHub Pages.",
+  "main": "index.js",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "test": "node scripts/validate.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
