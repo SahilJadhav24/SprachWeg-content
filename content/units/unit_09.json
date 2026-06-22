@@ -36,11 +36,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"der Bahnhof\" mean?",
-            "options": ["train station", "bus stop", "airport", "bridge"],
+            "options": [
+              "train station",
+              "bus stop",
+              "airport",
+              "bridge"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit08_vocab_003"]
+            "vocabRefs": [
+              "unit08_vocab_003"
+            ]
           },
-          "tags": ["unit08-recall", "city"]
+          "tags": [
+            "unit08-recall",
+            "city"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_02",
@@ -51,11 +61,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"die Straße\" mean?",
-            "options": ["street", "bridge", "corner", "square"],
+            "options": [
+              "street",
+              "bridge",
+              "corner",
+              "square"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit08_vocab_002"]
+            "vocabRefs": [
+              "unit08_vocab_002"
+            ]
           },
-          "tags": ["unit08-recall", "city"]
+          "tags": [
+            "unit08-recall",
+            "city"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_03",
@@ -65,14 +85,36 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "die Hose", "right": "pants / trousers", "vocabRef": "unit09_vocab_001" },
-              { "left": "das Hemd", "right": "shirt", "vocabRef": "unit09_vocab_002" },
-              { "left": "der Rock", "right": "skirt", "vocabRef": "unit09_vocab_003" },
-              { "left": "das Kleid", "right": "dress", "vocabRef": "unit09_vocab_004" },
-              { "left": "die Jacke", "right": "jacket", "vocabRef": "unit09_vocab_005" }
+              {
+                "left": "die Hose",
+                "right": "pants / trousers",
+                "vocabRef": "unit09_vocab_001"
+              },
+              {
+                "left": "das Hemd",
+                "right": "shirt",
+                "vocabRef": "unit09_vocab_002"
+              },
+              {
+                "left": "der Rock",
+                "right": "skirt",
+                "vocabRef": "unit09_vocab_003"
+              },
+              {
+                "left": "das Kleid",
+                "right": "dress",
+                "vocabRef": "unit09_vocab_004"
+              },
+              {
+                "left": "die Jacke",
+                "right": "jacket",
+                "vocabRef": "unit09_vocab_005"
+              }
             ]
           },
-          "tags": ["clothing"]
+          "tags": [
+            "clothing"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_04",
@@ -82,14 +124,36 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "der Schuh", "right": "shoe", "vocabRef": "unit09_vocab_006" },
-              { "left": "die Mütze", "right": "cap / beanie", "vocabRef": "unit09_vocab_007" },
-              { "left": "der Hut", "right": "hat", "vocabRef": "unit09_vocab_008" },
-              { "left": "der Mantel", "right": "coat", "vocabRef": "unit09_vocab_009" },
-              { "left": "der Pullover", "right": "sweater", "vocabRef": "unit09_vocab_010" }
+              {
+                "left": "der Schuh",
+                "right": "shoe",
+                "vocabRef": "unit09_vocab_006"
+              },
+              {
+                "left": "die Mütze",
+                "right": "cap / beanie",
+                "vocabRef": "unit09_vocab_007"
+              },
+              {
+                "left": "der Hut",
+                "right": "hat",
+                "vocabRef": "unit09_vocab_008"
+              },
+              {
+                "left": "der Mantel",
+                "right": "coat",
+                "vocabRef": "unit09_vocab_009"
+              },
+              {
+                "left": "der Pullover",
+                "right": "sweater",
+                "vocabRef": "unit09_vocab_010"
+              }
             ]
           },
-          "tags": ["clothing"]
+          "tags": [
+            "clothing"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_05",
@@ -99,13 +163,31 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "die Socke", "right": "sock", "vocabRef": "unit09_vocab_011" },
-              { "left": "der Gürtel", "right": "belt", "vocabRef": "unit09_vocab_012" },
-              { "left": "der Preis", "right": "price", "vocabRef": "unit09_vocab_013" },
-              { "left": "das Geld", "right": "money", "vocabRef": "unit09_vocab_014" }
+              {
+                "left": "die Socke",
+                "right": "sock",
+                "vocabRef": "unit09_vocab_011"
+              },
+              {
+                "left": "der Gürtel",
+                "right": "belt",
+                "vocabRef": "unit09_vocab_012"
+              },
+              {
+                "left": "der Preis",
+                "right": "price",
+                "vocabRef": "unit09_vocab_013"
+              },
+              {
+                "left": "das Geld",
+                "right": "money",
+                "vocabRef": "unit09_vocab_014"
+              }
             ]
           },
-          "tags": ["shopping"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_06",
@@ -116,11 +198,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"skirt\"?",
-            "options": ["der Rock", "die Hose", "das Kleid", "die Jacke"],
+            "options": [
+              "der Rock",
+              "die Hose",
+              "das Kleid",
+              "die Jacke"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_003"]
+            "vocabRefs": [
+              "unit09_vocab_003"
+            ]
           },
-          "tags": ["clothing", "discrimination"]
+          "tags": [
+            "clothing",
+            "discrimination"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_07",
@@ -131,11 +223,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"cap / beanie\"?",
-            "options": ["die Mütze", "der Hut", "der Mantel", "der Pullover"],
+            "options": [
+              "die Mütze",
+              "der Hut",
+              "der Mantel",
+              "der Pullover"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_007"]
+            "vocabRefs": [
+              "unit09_vocab_007"
+            ]
           },
-          "tags": ["clothing", "discrimination"]
+          "tags": [
+            "clothing",
+            "discrimination"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_08",
@@ -145,11 +247,22 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "die Mütze",
-            "options": ["cap / beanie", "coat", "belt", "hat"],
+            "options": [
+              "cap / beanie",
+              "coat",
+              "belt",
+              "hat"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_007"]
+            "vocabRefs": [
+              "unit09_vocab_007"
+            ]
           },
-          "tags": ["clothing", "listening", "discrimination"]
+          "tags": [
+            "clothing",
+            "listening",
+            "discrimination"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_09",
@@ -160,10 +273,18 @@
           "payload": {
             "sentenceDe": "Die ___ ist groß.",
             "promptEn": "The jacket is big.",
-            "correctAnswers": ["Jacke"],
-            "vocabRefs": ["unit09_vocab_005", "unit03_vocab_047"]
+            "correctAnswers": [
+              "Jacke"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_005",
+              "unit03_vocab_047"
+            ]
           },
-          "tags": ["clothing", "retrieval"]
+          "tags": [
+            "clothing",
+            "retrieval"
+          ]
         },
         {
           "id": "unit09_lesson_01_ex_10",
@@ -174,10 +295,18 @@
           "payload": {
             "sentenceDe": "Der ___ ist klein.",
             "promptEn": "The shoe is small.",
-            "correctAnswers": ["Schuh"],
-            "vocabRefs": ["unit09_vocab_006", "unit03_vocab_048"]
+            "correctAnswers": [
+              "Schuh"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_006",
+              "unit03_vocab_048"
+            ]
           },
-          "tags": ["clothing", "retrieval"]
+          "tags": [
+            "clothing",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -189,7 +318,9 @@
       "type": "Grammar A",
       "learningObjective": "Replace an already-mentioned noun with the correct accusative pronoun as a verb's direct object.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit09_grammar_001"],
+      "grammarRuleRefs": [
+        "unit09_grammar_001"
+      ],
       "exercises": [
         {
           "id": "unit09_lesson_02_ex_01",
@@ -200,11 +331,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form goes with a masculine noun as a direct object — \"den\" or \"der\"?",
-            "options": ["den", "der", "die", "das"],
+            "options": [
+              "den",
+              "der",
+              "die",
+              "das"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit03_vocab_001"]
+            "vocabRefs": [
+              "unit03_vocab_001"
+            ]
           },
-          "tags": ["unit05-recall", "accusative"]
+          "tags": [
+            "unit05-recall",
+            "accusative"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_02",
@@ -215,11 +356,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Ich brauche ___ Tisch. Which word fits?",
-            "options": ["den", "der", "die", "das"],
+            "options": [
+              "den",
+              "der",
+              "die",
+              "das"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit03_vocab_001"]
+            "vocabRefs": [
+              "unit03_vocab_001"
+            ]
           },
-          "tags": ["unit05-recall", "accusative"]
+          "tags": [
+            "unit05-recall",
+            "accusative"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_03",
@@ -229,14 +380,31 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "mich", "right": "me" },
-              { "left": "dich", "right": "you" },
-              { "left": "ihn", "right": "him / it (masc.)" },
-              { "left": "sie", "right": "her / it (fem.)" },
-              { "left": "es", "right": "it (neut.)" }
+              {
+                "left": "mich",
+                "right": "me"
+              },
+              {
+                "left": "dich",
+                "right": "you"
+              },
+              {
+                "left": "ihn",
+                "right": "him / it (masc.)"
+              },
+              {
+                "left": "sie",
+                "right": "her / it (fem.)"
+              },
+              {
+                "left": "es",
+                "right": "it (neut.)"
+              }
             ]
           },
-          "tags": ["accusative-pronouns"]
+          "tags": [
+            "accusative-pronouns"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_04",
@@ -247,11 +415,18 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"us\" as an accusative pronoun?",
-            "options": ["uns", "euch", "sie", "wir"],
+            "options": [
+              "uns",
+              "euch",
+              "sie",
+              "wir"
+            ],
             "correctIndex": 0,
             "vocabRefs": []
           },
-          "tags": ["accusative-pronouns"]
+          "tags": [
+            "accusative-pronouns"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_05",
@@ -262,11 +437,18 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"you\" (plural) as an accusative pronoun?",
-            "options": ["euch", "uns", "ihr", "sie"],
+            "options": [
+              "euch",
+              "uns",
+              "ihr",
+              "sie"
+            ],
             "correctIndex": 0,
             "vocabRefs": []
           },
-          "tags": ["accusative-pronouns"]
+          "tags": [
+            "accusative-pronouns"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_06",
@@ -276,14 +458,36 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "kaufen", "right": "to buy", "vocabRef": "unit09_vocab_015" },
-              { "left": "verkaufen", "right": "to sell", "vocabRef": "unit09_vocab_016" },
-              { "left": "das Geschäft", "right": "shop / store", "vocabRef": "unit09_vocab_017" },
-              { "left": "der Euro", "right": "euro", "vocabRef": "unit09_vocab_018" },
-              { "left": "kosten", "right": "to cost", "vocabRef": "unit09_vocab_019" }
+              {
+                "left": "kaufen",
+                "right": "to buy",
+                "vocabRef": "unit09_vocab_015"
+              },
+              {
+                "left": "verkaufen",
+                "right": "to sell",
+                "vocabRef": "unit09_vocab_016"
+              },
+              {
+                "left": "das Geschäft",
+                "right": "shop / store",
+                "vocabRef": "unit09_vocab_017"
+              },
+              {
+                "left": "der Euro",
+                "right": "euro",
+                "vocabRef": "unit09_vocab_018"
+              },
+              {
+                "left": "kosten",
+                "right": "to cost",
+                "vocabRef": "unit09_vocab_019"
+              }
             ]
           },
-          "tags": ["shopping"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_07",
@@ -293,11 +497,27 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I am buying it (the sweater).",
-            "tokens": ["kaufe", "Ich", "ihn", "."],
-            "correctOrder": [1, 0, 2, 3],
-            "vocabRefs": ["unit09_vocab_015", "unit09_vocab_010"]
+            "tokens": [
+              "kaufe",
+              "Ich",
+              "ihn",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit09_vocab_015",
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["accusative-pronouns", "word-order"]
+          "tags": [
+            "accusative-pronouns",
+            "word-order"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_08",
@@ -307,11 +527,27 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I have it (the jacket).",
-            "tokens": ["habe", "Ich", "sie", "."],
-            "correctOrder": [1, 0, 2, 3],
-            "vocabRefs": ["unit04_vocab_013", "unit09_vocab_005"]
+            "tokens": [
+              "habe",
+              "Ich",
+              "sie",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit09_vocab_005"
+            ]
           },
-          "tags": ["accusative-pronouns", "word-order"]
+          "tags": [
+            "accusative-pronouns",
+            "word-order"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_09",
@@ -322,25 +558,44 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Ich mag den Pullover. Ich kaufe ___. Which pronoun fits?",
-            "options": ["ihn", "sie", "es", "uns"],
+            "options": [
+              "ihn",
+              "sie",
+              "es",
+              "uns"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_010"]
+            "vocabRefs": [
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["accusative-pronouns", "gender-agreement"]
+          "tags": [
+            "accusative-pronouns",
+            "gender-agreement"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_10",
           "lessonId": "unit09_lesson_02",
           "order": 10,
-          "phase": "Produce",
-          "type": "fill_in_blank",
+          "phase": "Practice",
+          "type": "listen_and_select",
           "payload": {
-            "sentenceDe": "Ich mag den Pullover. Ich kaufe ___.",
-            "promptEn": "I like the sweater. I'm buying it.",
-            "correctAnswers": ["ihn"],
-            "vocabRefs": ["unit09_vocab_010"]
+            "ttsText": "das Geschäft",
+            "options": [
+              "shop / store",
+              "euro",
+              "to cost",
+              "to sell"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit09_vocab_017"
+            ]
           },
-          "tags": ["accusative-pronouns", "retrieval"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_02_ex_11",
@@ -349,12 +604,41 @@
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
+            "sentenceDe": "Ich mag den Pullover. Ich kaufe ___.",
+            "promptEn": "I like the sweater. I'm buying it.",
+            "correctAnswers": [
+              "ihn"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_010"
+            ]
+          },
+          "tags": [
+            "accusative-pronouns",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit09_lesson_02_ex_12",
+          "lessonId": "unit09_lesson_02",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
             "sentenceDe": "Brauchst du die Jacke? Ja, ich brauche ___.",
             "promptEn": "Do you need the jacket? Yes, I need it.",
-            "correctAnswers": ["sie"],
-            "vocabRefs": ["unit09_vocab_005", "unit02_vocab_017"]
+            "correctAnswers": [
+              "sie"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_005",
+              "unit02_vocab_017"
+            ]
           },
-          "tags": ["accusative-pronouns", "retrieval"]
+          "tags": [
+            "accusative-pronouns",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -366,7 +650,9 @@
       "type": "Grammar B",
       "learningObjective": "Use kein/keine/keinen to say \"no\" or \"not a\" in front of a noun, and distinguish this from Unit 2's nicht (which negates verbs/actions, not nouns).",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit09_grammar_002"],
+      "grammarRuleRefs": [
+        "unit09_grammar_002"
+      ],
       "exercises": [
         {
           "id": "unit09_lesson_03_ex_01",
@@ -377,11 +663,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Ich arbeite ___. Which word fits (\"I'm not working\")?",
-            "options": ["nicht", "kein", "keine", "keinen"],
+            "options": [
+              "nicht",
+              "kein",
+              "keine",
+              "keinen"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit02_vocab_019"]
+            "vocabRefs": [
+              "unit02_vocab_019"
+            ]
           },
-          "tags": ["unit02-recall", "negation"]
+          "tags": [
+            "unit02-recall",
+            "negation"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_02",
@@ -392,11 +688,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Ich kaufe ___ Pullover. (masculine, accusative) Which word fits?",
-            "options": ["einen", "eine", "ein", "der"],
+            "options": [
+              "einen",
+              "eine",
+              "ein",
+              "der"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_010"]
+            "vocabRefs": [
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["unit05-recall", "accusative"]
+          "tags": [
+            "unit05-recall",
+            "accusative"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_03",
@@ -406,14 +712,36 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "billig", "right": "cheap", "vocabRef": "unit09_vocab_021" },
-              { "left": "teuer", "right": "expensive", "vocabRef": "unit09_vocab_022" },
-              { "left": "die Größe", "right": "size", "vocabRef": "unit09_vocab_023" },
-              { "left": "anprobieren", "right": "to try on", "vocabRef": "unit09_vocab_024" },
-              { "left": "der Kunde", "right": "customer (male)", "vocabRef": "unit09_vocab_025" }
+              {
+                "left": "billig",
+                "right": "cheap",
+                "vocabRef": "unit09_vocab_021"
+              },
+              {
+                "left": "teuer",
+                "right": "expensive",
+                "vocabRef": "unit09_vocab_022"
+              },
+              {
+                "left": "die Größe",
+                "right": "size",
+                "vocabRef": "unit09_vocab_023"
+              },
+              {
+                "left": "anprobieren",
+                "right": "to try on",
+                "vocabRef": "unit09_vocab_024"
+              },
+              {
+                "left": "der Kunde",
+                "right": "customer (male)",
+                "vocabRef": "unit09_vocab_025"
+              }
             ]
           },
-          "tags": ["shopping"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_04",
@@ -424,11 +752,20 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"die Kundin\" mean?",
-            "options": ["customer (female)", "salesman", "saleswoman", "cashier"],
+            "options": [
+              "customer (female)",
+              "salesman",
+              "saleswoman",
+              "cashier"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_026"]
+            "vocabRefs": [
+              "unit09_vocab_026"
+            ]
           },
-          "tags": ["shopping"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_05",
@@ -439,11 +776,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "\"Ich habe kein Geld\" means…",
-            "options": ["I have no money", "I have some money", "I need money", "I sell money"],
+            "options": [
+              "I have no money",
+              "I have some money",
+              "I need money",
+              "I sell money"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_020", "unit09_vocab_014"]
+            "vocabRefs": [
+              "unit09_vocab_020",
+              "unit09_vocab_014"
+            ]
           },
-          "tags": ["negation"]
+          "tags": [
+            "negation"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_06",
@@ -453,11 +800,29 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I have no money.",
-            "tokens": ["habe", "Ich", "kein", "Geld", "."],
-            "correctOrder": [1, 0, 2, 3, 4],
-            "vocabRefs": ["unit09_vocab_020", "unit09_vocab_014"]
+            "tokens": [
+              "habe",
+              "Ich",
+              "kein",
+              "Geld",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit09_vocab_020",
+              "unit09_vocab_014"
+            ]
           },
-          "tags": ["kein", "word-order"]
+          "tags": [
+            "kein",
+            "word-order"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_07",
@@ -467,11 +832,31 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I'm not buying a sweater.",
-            "tokens": ["kaufe", "Ich", "keinen", "Pullover", "."],
-            "correctOrder": [1, 0, 2, 3, 4],
-            "vocabRefs": ["unit09_vocab_015", "unit09_vocab_020", "unit09_vocab_010"]
+            "tokens": [
+              "kaufe",
+              "Ich",
+              "keinen",
+              "Pullover",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit09_vocab_015",
+              "unit09_vocab_020",
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["kein", "accusative", "word-order"]
+          "tags": [
+            "kein",
+            "accusative",
+            "word-order"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_08",
@@ -482,25 +867,43 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which fits: \"Ich kaufe sie ___.\" (a pronoun, not buying it)?",
-            "options": ["nicht", "kein", "keine", "keinen"],
+            "options": [
+              "nicht",
+              "kein",
+              "keine",
+              "keinen"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_020"]
+            "vocabRefs": [
+              "unit09_vocab_020"
+            ]
           },
-          "tags": ["kein-nicht-contrast"]
+          "tags": [
+            "kein-nicht-contrast"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_09",
           "lessonId": "unit09_lesson_03",
           "order": 9,
-          "phase": "Produce",
-          "type": "fill_in_blank",
+          "phase": "Practice",
+          "type": "listen_and_select",
           "payload": {
-            "sentenceDe": "Ich habe ___ Geld.",
-            "promptEn": "I have no money.",
-            "correctAnswers": ["kein"],
-            "vocabRefs": ["unit09_vocab_020", "unit09_vocab_014"]
+            "ttsText": "die Größe",
+            "options": [
+              "size",
+              "cheap",
+              "expensive",
+              "to try on"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit09_vocab_023"
+            ]
           },
-          "tags": ["kein", "retrieval"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_03_ex_10",
@@ -509,12 +912,42 @@
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
+            "sentenceDe": "Ich habe ___ Geld.",
+            "promptEn": "I have no money.",
+            "correctAnswers": [
+              "kein"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_020",
+              "unit09_vocab_014"
+            ]
+          },
+          "tags": [
+            "kein",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit09_lesson_03_ex_11",
+          "lessonId": "unit09_lesson_03",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
             "sentenceDe": "Ich kaufe ___ Pullover.",
             "promptEn": "I'm not buying a sweater.",
-            "correctAnswers": ["keinen"],
-            "vocabRefs": ["unit09_vocab_020", "unit09_vocab_010"]
+            "correctAnswers": [
+              "keinen"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_020",
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["kein", "retrieval"]
+          "tags": [
+            "kein",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -535,11 +968,21 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "die Jacke",
-            "options": ["jacket", "coat", "sweater", "shirt"],
+            "options": [
+              "jacket",
+              "coat",
+              "sweater",
+              "shirt"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_005"]
+            "vocabRefs": [
+              "unit09_vocab_005"
+            ]
           },
-          "tags": ["clothing", "listening"]
+          "tags": [
+            "clothing",
+            "listening"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_02",
@@ -549,11 +992,23 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "Ich kaufe keinen Pullover.",
-            "options": ["I'm not buying a sweater.", "I'm buying a sweater.", "I like the sweater.", "I need a sweater."],
+            "options": [
+              "I'm not buying a sweater.",
+              "I'm buying a sweater.",
+              "I like the sweater.",
+              "I need a sweater."
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_015", "unit09_vocab_020", "unit09_vocab_010"]
+            "vocabRefs": [
+              "unit09_vocab_015",
+              "unit09_vocab_020",
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["kein", "listening"]
+          "tags": [
+            "kein",
+            "listening"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_03",
@@ -563,14 +1018,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "der Verkäufer", "right": "salesman", "vocabRef": "unit09_vocab_027" },
-              { "left": "die Verkäuferin", "right": "saleswoman", "vocabRef": "unit09_vocab_028" },
-              { "left": "bezahlen", "right": "to pay", "vocabRef": "unit09_vocab_029" },
-              { "left": "die Kasse", "right": "cash register / checkout", "vocabRef": "unit09_vocab_030" },
-              { "left": "die Quittung", "right": "receipt", "vocabRef": "unit09_vocab_031" }
+              {
+                "left": "der Verkäufer",
+                "right": "salesman",
+                "vocabRef": "unit09_vocab_027"
+              },
+              {
+                "left": "die Verkäuferin",
+                "right": "saleswoman",
+                "vocabRef": "unit09_vocab_028"
+              },
+              {
+                "left": "bezahlen",
+                "right": "to pay",
+                "vocabRef": "unit09_vocab_029"
+              },
+              {
+                "left": "die Kasse",
+                "right": "cash register / checkout",
+                "vocabRef": "unit09_vocab_030"
+              },
+              {
+                "left": "die Quittung",
+                "right": "receipt",
+                "vocabRef": "unit09_vocab_031"
+              }
             ]
           },
-          "tags": ["shopping", "service"]
+          "tags": [
+            "shopping",
+            "service"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_04",
@@ -581,11 +1059,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"umtauschen\" mean?",
-            "options": ["to exchange / return", "to buy", "to sell", "to pay"],
+            "options": [
+              "to exchange / return",
+              "to buy",
+              "to sell",
+              "to pay"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_032"]
+            "vocabRefs": [
+              "unit09_vocab_032"
+            ]
           },
-          "tags": ["shopping", "separable-verb"]
+          "tags": [
+            "shopping",
+            "separable-verb"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_05",
@@ -596,11 +1084,20 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"passen\" mean?",
-            "options": ["to fit", "to wear", "to try on", "to cost"],
+            "options": [
+              "to fit",
+              "to wear",
+              "to try on",
+              "to cost"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_033"]
+            "vocabRefs": [
+              "unit09_vocab_033"
+            ]
           },
-          "tags": ["shopping"]
+          "tags": [
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_06",
@@ -611,11 +1108,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"anziehen\" mean?",
-            "options": ["to put on / wear", "to take off", "to try on", "to buy"],
+            "options": [
+              "to put on / wear",
+              "to take off",
+              "to try on",
+              "to buy"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_034"]
+            "vocabRefs": [
+              "unit09_vocab_034"
+            ]
           },
-          "tags": ["shopping", "separable-verb"]
+          "tags": [
+            "shopping",
+            "separable-verb"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_07",
@@ -629,27 +1136,50 @@
             "questions": [
               {
                 "promptEn": "Where is Lisa?",
-                "options": ["In the shop", "At home", "In the restaurant", "At the train station"],
+                "options": [
+                  "In the shop",
+                  "At home",
+                  "In the restaurant",
+                  "At the train station"
+                ],
                 "correctIndex": 0
               },
               {
                 "promptEn": "What does she try on?",
-                "options": ["A jacket", "A sweater", "A skirt", "A coat"],
+                "options": [
+                  "A jacket",
+                  "A sweater",
+                  "A skirt",
+                  "A coat"
+                ],
                 "correctIndex": 0
               },
               {
                 "promptEn": "Does she buy the jacket?",
-                "options": ["No, it's too expensive", "Yes, she loves it", "She doesn't say", "She returns it"],
+                "options": [
+                  "No, it's too expensive",
+                  "Yes, she loves it",
+                  "She doesn't say",
+                  "She returns it"
+                ],
                 "correctIndex": 0
               },
               {
                 "promptEn": "What does she buy instead?",
-                "options": ["A sweater", "A skirt", "Shoes", "A belt"],
+                "options": [
+                  "A sweater",
+                  "A skirt",
+                  "Shoes",
+                  "A belt"
+                ],
                 "correctIndex": 0
               }
             ]
           },
-          "tags": ["reading", "unit-once"]
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_08",
@@ -659,11 +1189,22 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "Ich bezahle an der Kasse.",
-            "options": ["I pay at the checkout.", "I wait at the checkout.", "I sell at the checkout.", "I shop at the checkout."],
+            "options": [
+              "I pay at the checkout.",
+              "I wait at the checkout.",
+              "I sell at the checkout.",
+              "I shop at the checkout."
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_029", "unit09_vocab_030"]
+            "vocabRefs": [
+              "unit09_vocab_029",
+              "unit09_vocab_030"
+            ]
           },
-          "tags": ["shopping", "listening"]
+          "tags": [
+            "shopping",
+            "listening"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_09",
@@ -674,11 +1215,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "According to the passage, why doesn't Lisa buy the jacket?",
-            "options": ["It's too expensive", "It doesn't fit", "It's the wrong color", "She doesn't like it"],
+            "options": [
+              "It's too expensive",
+              "It doesn't fit",
+              "It's the wrong color",
+              "She doesn't like it"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_022"]
+            "vocabRefs": [
+              "unit09_vocab_022"
+            ]
           },
-          "tags": ["reading", "comprehension"]
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_10",
@@ -689,10 +1240,18 @@
           "payload": {
             "sentenceDe": "Ich ___ die Jacke an.",
             "promptEn": "I try on the jacket.",
-            "correctAnswers": ["probiere"],
-            "vocabRefs": ["unit09_vocab_024", "unit09_vocab_005"]
+            "correctAnswers": [
+              "probiere"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_024",
+              "unit09_vocab_005"
+            ]
           },
-          "tags": ["shopping", "retrieval"]
+          "tags": [
+            "shopping",
+            "retrieval"
+          ]
         },
         {
           "id": "unit09_lesson_04_ex_11",
@@ -703,10 +1262,18 @@
           "payload": {
             "sentenceDe": "Die Hose ___ gut.",
             "promptEn": "The pants fit well.",
-            "correctAnswers": ["passt"],
-            "vocabRefs": ["unit09_vocab_033", "unit09_vocab_001"]
+            "correctAnswers": [
+              "passt"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_033",
+              "unit09_vocab_001"
+            ]
           },
-          "tags": ["shopping", "retrieval"]
+          "tags": [
+            "shopping",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -719,7 +1286,10 @@
       "learningObjective": "Produce several connected sentences about shopping for clothes, and demonstrate mastery of all Unit 9 vocab and grammar to pass the unit gate.",
       "xpReward": 20,
       "unitQuizXp": 50,
-      "grammarRuleRefs": ["unit09_grammar_001", "unit09_grammar_002"],
+      "grammarRuleRefs": [
+        "unit09_grammar_001",
+        "unit09_grammar_002"
+      ],
       "exercises": [
         {
           "id": "unit09_lesson_05_ex_01",
@@ -730,11 +1300,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"shop / store\"?",
-            "options": ["das Geschäft", "die Kasse", "der Preis", "das Geld"],
+            "options": [
+              "das Geschäft",
+              "die Kasse",
+              "der Preis",
+              "das Geld"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_017"]
+            "vocabRefs": [
+              "unit09_vocab_017"
+            ]
           },
-          "tags": ["mixed-review", "shopping"]
+          "tags": [
+            "mixed-review",
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_02",
@@ -745,11 +1325,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which pronoun replaces \"den Pullover\" as a direct object?",
-            "options": ["ihn", "sie", "es", "uns"],
+            "options": [
+              "ihn",
+              "sie",
+              "es",
+              "uns"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_010"]
+            "vocabRefs": [
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["mixed-review", "accusative-pronouns"]
+          "tags": [
+            "mixed-review",
+            "accusative-pronouns"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_03",
@@ -759,14 +1349,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "die Jacke", "right": "jacket", "vocabRef": "unit09_vocab_005" },
-              { "left": "kaufen", "right": "to buy", "vocabRef": "unit09_vocab_015" },
-              { "left": "kein", "right": "no / not a", "vocabRef": "unit09_vocab_020" },
-              { "left": "billig", "right": "cheap", "vocabRef": "unit09_vocab_021" },
-              { "left": "die Kasse", "right": "checkout", "vocabRef": "unit09_vocab_030" }
+              {
+                "left": "die Jacke",
+                "right": "jacket",
+                "vocabRef": "unit09_vocab_005"
+              },
+              {
+                "left": "kaufen",
+                "right": "to buy",
+                "vocabRef": "unit09_vocab_015"
+              },
+              {
+                "left": "kein",
+                "right": "no / not a",
+                "vocabRef": "unit09_vocab_020"
+              },
+              {
+                "left": "billig",
+                "right": "cheap",
+                "vocabRef": "unit09_vocab_021"
+              },
+              {
+                "left": "die Kasse",
+                "right": "checkout",
+                "vocabRef": "unit09_vocab_030"
+              }
             ]
           },
-          "tags": ["mixed-review", "consolidation"]
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_04",
@@ -776,11 +1389,27 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I am buying it.",
-            "tokens": ["kaufe", "Ich", "ihn", "."],
-            "correctOrder": [1, 0, 2, 3],
-            "vocabRefs": ["unit09_vocab_015", "unit09_vocab_010"]
+            "tokens": [
+              "kaufe",
+              "Ich",
+              "ihn",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit09_vocab_015",
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["production", "accusative-pronouns"]
+          "tags": [
+            "production",
+            "accusative-pronouns"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_05",
@@ -790,11 +1419,29 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I have no jacket.",
-            "tokens": ["habe", "Ich", "keine", "Jacke", "."],
-            "correctOrder": [1, 0, 2, 3, 4],
-            "vocabRefs": ["unit09_vocab_020", "unit09_vocab_005"]
+            "tokens": [
+              "habe",
+              "Ich",
+              "keine",
+              "Jacke",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit09_vocab_020",
+              "unit09_vocab_005"
+            ]
           },
-          "tags": ["production", "kein"]
+          "tags": [
+            "production",
+            "kein"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_06",
@@ -804,11 +1451,31 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I pay at the checkout.",
-            "tokens": ["bezahle", "Ich", "an", "der", "Kasse", "."],
-            "correctOrder": [1, 0, 2, 3, 4, 5],
-            "vocabRefs": ["unit09_vocab_029", "unit09_vocab_030"]
+            "tokens": [
+              "bezahle",
+              "Ich",
+              "an",
+              "der",
+              "Kasse",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit09_vocab_029",
+              "unit09_vocab_030"
+            ]
           },
-          "tags": ["production", "shopping"]
+          "tags": [
+            "production",
+            "shopping"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_07",
@@ -818,11 +1485,22 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "Die Hose passt gut.",
-            "options": ["The pants fit well.", "The pants are expensive.", "The pants are cheap.", "The pants are new."],
+            "options": [
+              "The pants fit well.",
+              "The pants are expensive.",
+              "The pants are cheap.",
+              "The pants are new."
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_001", "unit09_vocab_033"]
+            "vocabRefs": [
+              "unit09_vocab_001",
+              "unit09_vocab_033"
+            ]
           },
-          "tags": ["mixed-review", "listening"]
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_08",
@@ -832,10 +1510,16 @@
           "type": "listen_and_type",
           "payload": {
             "ttsText": "Ich kaufe ihn.",
-            "correctAnswers": ["Ich kaufe ihn", "Ich kaufe ihn."],
+            "correctAnswers": [
+              "Ich kaufe ihn",
+              "Ich kaufe ihn."
+            ],
             "allowSlowReplay": true
           },
-          "tags": ["dictation", "production"]
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_09",
@@ -845,10 +1529,16 @@
           "type": "listen_and_type",
           "payload": {
             "ttsText": "Ich habe kein Geld.",
-            "correctAnswers": ["Ich habe kein Geld", "Ich habe kein Geld."],
+            "correctAnswers": [
+              "Ich habe kein Geld",
+              "Ich habe kein Geld."
+            ],
             "allowSlowReplay": true
           },
-          "tags": ["dictation", "production"]
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_10",
@@ -859,10 +1549,18 @@
           "payload": {
             "sentenceDe": "Ich kaufe ___ Pullover.",
             "promptEn": "I'm not buying a sweater.",
-            "correctAnswers": ["keinen"],
-            "vocabRefs": ["unit09_vocab_020", "unit09_vocab_010"]
+            "correctAnswers": [
+              "keinen"
+            ],
+            "vocabRefs": [
+              "unit09_vocab_020",
+              "unit09_vocab_010"
+            ]
           },
-          "tags": ["production", "retrieval"]
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         },
         {
           "id": "unit09_lesson_05_ex_11",
@@ -873,10 +1571,18 @@
           "payload": {
             "sentenceDe": "Ich brauche ___ nicht.",
             "promptEn": "I don't need it.",
-            "correctAnswers": ["sie"],
-            "vocabRefs": ["unit02_vocab_017", "unit09_vocab_005"]
+            "correctAnswers": [
+              "sie"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_017",
+              "unit09_vocab_005"
+            ]
           },
-          "tags": ["production", "retrieval"]
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         }
       ]
     }
@@ -895,9 +1601,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "What does \"die Hose\" mean?",
-          "options": ["pants / trousers", "shirt", "skirt", "dress"],
+          "options": [
+            "pants / trousers",
+            "shirt",
+            "skirt",
+            "dress"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_001"]
+          "vocabRefs": [
+            "unit09_vocab_001"
+          ]
         }
       },
       {
@@ -909,9 +1622,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "What does \"der Pullover\" mean?",
-          "options": ["sweater", "coat", "cap", "belt"],
+          "options": [
+            "sweater",
+            "coat",
+            "cap",
+            "belt"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_010"]
+          "vocabRefs": [
+            "unit09_vocab_010"
+          ]
         }
       },
       {
@@ -923,8 +1643,12 @@
         "payload": {
           "sentenceDe": "Ich mag den Pullover. Ich kaufe ___.",
           "promptEn": "I like the sweater. I'm buying it.",
-          "correctAnswers": ["ihn"],
-          "vocabRefs": ["unit09_vocab_010"]
+          "correctAnswers": [
+            "ihn"
+          ],
+          "vocabRefs": [
+            "unit09_vocab_010"
+          ]
         }
       },
       {
@@ -936,9 +1660,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which pronoun replaces \"die Jacke\"?",
-          "options": ["sie", "ihn", "es", "uns"],
+          "options": [
+            "sie",
+            "ihn",
+            "es",
+            "uns"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_005"]
+          "vocabRefs": [
+            "unit09_vocab_005"
+          ]
         }
       },
       {
@@ -949,9 +1680,21 @@
         "remediationSourceLessonId": "unit09_lesson_02",
         "payload": {
           "promptEn": "Build: I have it (the jacket).",
-          "tokens": ["habe", "Ich", "sie", "."],
-          "correctOrder": [1, 0, 2, 3],
-          "vocabRefs": ["unit09_vocab_005"]
+          "tokens": [
+            "habe",
+            "Ich",
+            "sie",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit09_vocab_005"
+          ]
         }
       },
       {
@@ -963,8 +1706,13 @@
         "payload": {
           "sentenceDe": "Ich habe ___ Geld.",
           "promptEn": "I have no money.",
-          "correctAnswers": ["kein"],
-          "vocabRefs": ["unit09_vocab_020", "unit09_vocab_014"]
+          "correctAnswers": [
+            "kein"
+          ],
+          "vocabRefs": [
+            "unit09_vocab_020",
+            "unit09_vocab_014"
+          ]
         }
       },
       {
@@ -976,9 +1724,17 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which form goes with \"Pullover\" (masculine, accusative)?",
-          "options": ["keinen", "kein", "keine", "keins"],
+          "options": [
+            "keinen",
+            "kein",
+            "keine",
+            "keins"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_020", "unit09_vocab_010"]
+          "vocabRefs": [
+            "unit09_vocab_020",
+            "unit09_vocab_010"
+          ]
         }
       },
       {
@@ -989,9 +1745,24 @@
         "remediationSourceLessonId": "unit09_lesson_03",
         "payload": {
           "promptEn": "Build: She doesn't have a jacket.",
-          "tokens": ["hat", "Sie", "keine", "Jacke", "."],
-          "correctOrder": [1, 0, 2, 3, 4],
-          "vocabRefs": ["unit09_vocab_020", "unit09_vocab_005"]
+          "tokens": [
+            "hat",
+            "Sie",
+            "keine",
+            "Jacke",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit09_vocab_020",
+            "unit09_vocab_005"
+          ]
         }
       },
       {
@@ -1003,9 +1774,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which fits: \"Ich kaufe sie ___.\" (a pronoun, not buying it)?",
-          "options": ["nicht", "kein", "keine", "keinen"],
+          "options": [
+            "nicht",
+            "kein",
+            "keine",
+            "keinen"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_020"]
+          "vocabRefs": [
+            "unit09_vocab_020"
+          ]
         }
       },
       {
@@ -1017,9 +1795,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "What does \"die Quittung\" mean?",
-          "options": ["receipt", "checkout", "customer", "salesman"],
+          "options": [
+            "receipt",
+            "checkout",
+            "customer",
+            "salesman"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_031"]
+          "vocabRefs": [
+            "unit09_vocab_031"
+          ]
         }
       },
       {
@@ -1030,9 +1815,17 @@
         "remediationSourceLessonId": "unit09_lesson_04",
         "payload": {
           "ttsText": "Ich probiere die Hose an.",
-          "options": ["I try on the pants.", "I buy the pants.", "I wear the pants.", "I exchange the pants."],
+          "options": [
+            "I try on the pants.",
+            "I buy the pants.",
+            "I wear the pants.",
+            "I exchange the pants."
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit09_vocab_024", "unit09_vocab_001"]
+          "vocabRefs": [
+            "unit09_vocab_024",
+            "unit09_vocab_001"
+          ]
         }
       },
       {
@@ -1044,9 +1837,17 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which dative form goes with \"die Ecke\" after \"an\"?",
-          "options": ["der", "dem", "die", "das"],
+          "options": [
+            "der",
+            "dem",
+            "die",
+            "das"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit08_vocab_010", "unit08_vocab_016"]
+          "vocabRefs": [
+            "unit08_vocab_010",
+            "unit08_vocab_016"
+          ]
         }
       },
       {
@@ -1057,9 +1858,17 @@
         "remediationSourceLessonId": "unit07_lesson_03",
         "payload": {
           "ttsText": "Ich mag Äpfel.",
-          "options": ["I like apples.", "I would like an apple.", "I have an apple.", "I need an apple."],
+          "options": [
+            "I like apples.",
+            "I would like an apple.",
+            "I have an apple.",
+            "I need an apple."
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit07_vocab_027", "unit07_vocab_003"]
+          "vocabRefs": [
+            "unit07_vocab_027",
+            "unit07_vocab_003"
+          ]
         }
       }
     ]

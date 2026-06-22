@@ -582,6 +582,29 @@
           "id": "unit11_lesson_02_ex_08",
           "lessonId": "unit11_lesson_02",
           "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Zukunft",
+            "options": [
+              "the future",
+              "tomorrow",
+              "soon",
+              "maybe / perhaps"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_023"
+            ]
+          },
+          "tags": [
+            "werden"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_09",
+          "lessonId": "unit11_lesson_02",
+          "order": 9,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -601,9 +624,9 @@
           ]
         },
         {
-          "id": "unit11_lesson_02_ex_09",
+          "id": "unit11_lesson_02_ex_10",
           "lessonId": "unit11_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -847,6 +870,29 @@
           "id": "unit11_lesson_03_ex_08",
           "lessonId": "unit11_lesson_03",
           "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Mannschaft",
+            "options": [
+              "team",
+              "game",
+              "ball",
+              "together"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_028"
+            ]
+          },
+          "tags": [
+            "leisure"
+          ]
+        },
+        {
+          "id": "unit11_lesson_03_ex_09",
+          "lessonId": "unit11_lesson_03",
+          "order": 9,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -866,9 +912,9 @@
           ]
         },
         {
-          "id": "unit11_lesson_03_ex_09",
+          "id": "unit11_lesson_03_ex_10",
           "lessonId": "unit11_lesson_03",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

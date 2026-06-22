@@ -773,6 +773,29 @@
           "id": "unit13_lesson_02_ex_10",
           "lessonId": "unit13_lesson_02",
           "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "ich will",
+            "options": [
+              "I want to",
+              "I should",
+              "I may",
+              "I must"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_033"
+            ]
+          },
+          "tags": [
+            "modals"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_11",
+          "lessonId": "unit13_lesson_02",
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -790,9 +813,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_11",
+          "id": "unit13_lesson_02_ex_12",
           "lessonId": "unit13_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

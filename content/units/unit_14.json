@@ -842,6 +842,29 @@
           "id": "unit14_lesson_02_ex_11",
           "lessonId": "unit14_lesson_02",
           "order": 11,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "sich anmelden",
+            "options": [
+              "to register (oneself)",
+              "to undress (oneself)",
+              "to meet (each other)",
+              "to take care (of)"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_031"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_12",
+          "lessonId": "unit14_lesson_02",
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -859,9 +882,9 @@
           ]
         },
         {
-          "id": "unit14_lesson_02_ex_12",
+          "id": "unit14_lesson_02_ex_13",
           "lessonId": "unit14_lesson_02",
-          "order": 12,
+          "order": 13,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -879,9 +902,9 @@
           ]
         },
         {
-          "id": "unit14_lesson_02_ex_13",
+          "id": "unit14_lesson_02_ex_14",
           "lessonId": "unit14_lesson_02",
-          "order": 13,
+          "order": 14,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

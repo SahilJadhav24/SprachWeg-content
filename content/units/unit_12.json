@@ -507,6 +507,29 @@
           "id": "unit12_lesson_02_ex_08",
           "lessonId": "unit12_lesson_02",
           "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "am Abend",
+            "options": [
+              "in the evening",
+              "in the morning",
+              "the weekend",
+              "my child"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_013"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_09",
+          "lessonId": "unit12_lesson_02",
+          "order": 9,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -525,9 +548,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_02_ex_09",
+          "id": "unit12_lesson_02_ex_10",
           "lessonId": "unit12_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -780,6 +803,29 @@
           "id": "unit12_lesson_03_ex_08",
           "lessonId": "unit12_lesson_03",
           "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Strand",
+            "options": [
+              "beach",
+              "intersection",
+              "no bread",
+              "tasty"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_005"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_09",
+          "lessonId": "unit12_lesson_03",
+          "order": 9,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -798,9 +844,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_03_ex_09",
+          "id": "unit12_lesson_03_ex_10",
           "lessonId": "unit12_lesson_03",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

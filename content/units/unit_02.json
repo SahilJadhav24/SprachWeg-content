@@ -576,6 +576,29 @@
           "id": "unit02_lesson_02_ex_10",
           "lessonId": "unit02_lesson_02",
           "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Stadt",
+            "options": [
+              "city / town",
+              "work / job",
+              "school",
+              "hobby"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_021"
+            ]
+          },
+          "tags": [
+            "regular-verbs"
+          ]
+        },
+        {
+          "id": "unit02_lesson_02_ex_11",
+          "lessonId": "unit02_lesson_02",
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -595,9 +618,9 @@
           ]
         },
         {
-          "id": "unit02_lesson_02_ex_11",
+          "id": "unit02_lesson_02_ex_12",
           "lessonId": "unit02_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

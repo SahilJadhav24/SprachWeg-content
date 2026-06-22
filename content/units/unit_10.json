@@ -38,11 +38,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"die Hose\" mean?",
-            "options": ["pants / trousers", "shirt", "jacket", "shoe"],
+            "options": [
+              "pants / trousers",
+              "shirt",
+              "jacket",
+              "shoe"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_001"]
+            "vocabRefs": [
+              "unit09_vocab_001"
+            ]
           },
-          "tags": ["unit09-recall", "shopping"]
+          "tags": [
+            "unit09-recall",
+            "shopping"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_02",
@@ -53,11 +63,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"das Geschäft\" mean?",
-            "options": ["shop / store", "money", "price", "receipt"],
+            "options": [
+              "shop / store",
+              "money",
+              "price",
+              "receipt"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit09_vocab_017"]
+            "vocabRefs": [
+              "unit09_vocab_017"
+            ]
           },
-          "tags": ["unit09-recall", "shopping"]
+          "tags": [
+            "unit09-recall",
+            "shopping"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_03",
@@ -67,14 +87,36 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "der Lehrer", "right": "teacher (male)", "vocabRef": "unit10_vocab_001" },
-              { "left": "die Lehrerin", "right": "teacher (female)", "vocabRef": "unit10_vocab_002" },
-              { "left": "der Arzt", "right": "doctor (male)", "vocabRef": "unit10_vocab_003" },
-              { "left": "die Ärztin", "right": "doctor (female)", "vocabRef": "unit10_vocab_004" },
-              { "left": "der Ingenieur", "right": "engineer (male)", "vocabRef": "unit10_vocab_005" }
+              {
+                "left": "der Lehrer",
+                "right": "teacher (male)",
+                "vocabRef": "unit10_vocab_001"
+              },
+              {
+                "left": "die Lehrerin",
+                "right": "teacher (female)",
+                "vocabRef": "unit10_vocab_002"
+              },
+              {
+                "left": "der Arzt",
+                "right": "doctor (male)",
+                "vocabRef": "unit10_vocab_003"
+              },
+              {
+                "left": "die Ärztin",
+                "right": "doctor (female)",
+                "vocabRef": "unit10_vocab_004"
+              },
+              {
+                "left": "der Ingenieur",
+                "right": "engineer (male)",
+                "vocabRef": "unit10_vocab_005"
+              }
             ]
           },
-          "tags": ["professions"]
+          "tags": [
+            "professions"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_04",
@@ -84,14 +126,36 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "die Ingenieurin", "right": "engineer (female)", "vocabRef": "unit10_vocab_006" },
-              { "left": "der Koch", "right": "cook (male)", "vocabRef": "unit10_vocab_007" },
-              { "left": "die Köchin", "right": "cook (female)", "vocabRef": "unit10_vocab_008" },
-              { "left": "der Polizist", "right": "police officer (male)", "vocabRef": "unit10_vocab_009" },
-              { "left": "die Polizistin", "right": "police officer (female)", "vocabRef": "unit10_vocab_010" }
+              {
+                "left": "die Ingenieurin",
+                "right": "engineer (female)",
+                "vocabRef": "unit10_vocab_006"
+              },
+              {
+                "left": "der Koch",
+                "right": "cook (male)",
+                "vocabRef": "unit10_vocab_007"
+              },
+              {
+                "left": "die Köchin",
+                "right": "cook (female)",
+                "vocabRef": "unit10_vocab_008"
+              },
+              {
+                "left": "der Polizist",
+                "right": "police officer (male)",
+                "vocabRef": "unit10_vocab_009"
+              },
+              {
+                "left": "die Polizistin",
+                "right": "police officer (female)",
+                "vocabRef": "unit10_vocab_010"
+              }
             ]
           },
-          "tags": ["professions"]
+          "tags": [
+            "professions"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_05",
@@ -101,13 +165,31 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "der Anwalt", "right": "lawyer (male)", "vocabRef": "unit10_vocab_011" },
-              { "left": "die Anwältin", "right": "lawyer (female)", "vocabRef": "unit10_vocab_012" },
-              { "left": "der Friseur", "right": "hairdresser (male)", "vocabRef": "unit10_vocab_013" },
-              { "left": "die Friseurin", "right": "hairdresser (female)", "vocabRef": "unit10_vocab_014" }
+              {
+                "left": "der Anwalt",
+                "right": "lawyer (male)",
+                "vocabRef": "unit10_vocab_011"
+              },
+              {
+                "left": "die Anwältin",
+                "right": "lawyer (female)",
+                "vocabRef": "unit10_vocab_012"
+              },
+              {
+                "left": "der Friseur",
+                "right": "hairdresser (male)",
+                "vocabRef": "unit10_vocab_013"
+              },
+              {
+                "left": "die Friseurin",
+                "right": "hairdresser (female)",
+                "vocabRef": "unit10_vocab_014"
+              }
             ]
           },
-          "tags": ["professions"]
+          "tags": [
+            "professions"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_06",
@@ -118,11 +200,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"doctor\" (male)?",
-            "options": ["der Arzt", "der Anwalt", "der Koch", "der Polizist"],
+            "options": [
+              "der Arzt",
+              "der Anwalt",
+              "der Koch",
+              "der Polizist"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_003"]
+            "vocabRefs": [
+              "unit10_vocab_003"
+            ]
           },
-          "tags": ["professions", "discrimination"]
+          "tags": [
+            "professions",
+            "discrimination"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_07",
@@ -133,11 +225,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"lawyer\" (female)?",
-            "options": ["die Anwältin", "die Ärztin", "die Köchin", "die Polizistin"],
+            "options": [
+              "die Anwältin",
+              "die Ärztin",
+              "die Köchin",
+              "die Polizistin"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_012"]
+            "vocabRefs": [
+              "unit10_vocab_012"
+            ]
           },
-          "tags": ["professions", "discrimination"]
+          "tags": [
+            "professions",
+            "discrimination"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_08",
@@ -147,11 +249,22 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "der Arzt",
-            "options": ["doctor (male)", "lawyer (male)", "cook (male)", "police officer (male)"],
+            "options": [
+              "doctor (male)",
+              "lawyer (male)",
+              "cook (male)",
+              "police officer (male)"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_003"]
+            "vocabRefs": [
+              "unit10_vocab_003"
+            ]
           },
-          "tags": ["professions", "listening", "discrimination"]
+          "tags": [
+            "professions",
+            "listening",
+            "discrimination"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_09",
@@ -162,10 +275,17 @@
           "payload": {
             "sentenceDe": "Der ___ ist nett.",
             "promptEn": "The teacher (male) is nice.",
-            "correctAnswers": ["Lehrer"],
-            "vocabRefs": ["unit10_vocab_001"]
+            "correctAnswers": [
+              "Lehrer"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_001"
+            ]
           },
-          "tags": ["professions", "retrieval"]
+          "tags": [
+            "professions",
+            "retrieval"
+          ]
         },
         {
           "id": "unit10_lesson_01_ex_10",
@@ -176,10 +296,17 @@
           "payload": {
             "sentenceDe": "Die ___ ist freundlich.",
             "promptEn": "The hairdresser (female) is friendly.",
-            "correctAnswers": ["Friseurin"],
-            "vocabRefs": ["unit10_vocab_014"]
+            "correctAnswers": [
+              "Friseurin"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_014"
+            ]
           },
-          "tags": ["professions", "retrieval"]
+          "tags": [
+            "professions",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -191,7 +318,9 @@
       "type": "Grammar A",
       "learningObjective": "Conjugate müssen across all persons and use it with a main verb pushed to the infinitive at the end of the clause.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit10_grammar_001"],
+      "grammarRuleRefs": [
+        "unit10_grammar_001"
+      ],
       "exercises": [
         {
           "id": "unit10_lesson_02_ex_01",
@@ -202,11 +331,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"mögen\" goes with \"wir\"?",
-            "options": ["mögen", "mag", "magst", "möget"],
+            "options": [
+              "mögen",
+              "mag",
+              "magst",
+              "möget"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit07_vocab_027"]
+            "vocabRefs": [
+              "unit07_vocab_027"
+            ]
           },
-          "tags": ["unit07-recall", "moegen-pattern"]
+          "tags": [
+            "unit07-recall",
+            "moegen-pattern"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_02",
@@ -217,11 +356,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"mögen\" goes with \"ich\"?",
-            "options": ["mag", "magst", "mögen", "mögt"],
+            "options": [
+              "mag",
+              "magst",
+              "mögen",
+              "mögt"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit07_vocab_027"]
+            "vocabRefs": [
+              "unit07_vocab_027"
+            ]
           },
-          "tags": ["unit07-recall", "moegen-pattern"]
+          "tags": [
+            "unit07-recall",
+            "moegen-pattern"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_03",
@@ -231,14 +380,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "ich", "right": "muss", "vocabRef": "unit10_vocab_015" },
-              { "left": "du", "right": "musst", "vocabRef": "unit10_vocab_015" },
-              { "left": "er/sie/es", "right": "muss", "vocabRef": "unit10_vocab_015" },
-              { "left": "wir", "right": "müssen", "vocabRef": "unit10_vocab_015" },
-              { "left": "ihr", "right": "müsst", "vocabRef": "unit10_vocab_015" }
+              {
+                "left": "ich",
+                "right": "muss",
+                "vocabRef": "unit10_vocab_015"
+              },
+              {
+                "left": "du",
+                "right": "musst",
+                "vocabRef": "unit10_vocab_015"
+              },
+              {
+                "left": "er/sie/es",
+                "right": "muss",
+                "vocabRef": "unit10_vocab_015"
+              },
+              {
+                "left": "wir",
+                "right": "müssen",
+                "vocabRef": "unit10_vocab_015"
+              },
+              {
+                "left": "ihr",
+                "right": "müsst",
+                "vocabRef": "unit10_vocab_015"
+              }
             ]
           },
-          "tags": ["muessen", "conjugation"]
+          "tags": [
+            "muessen",
+            "conjugation"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_04",
@@ -248,14 +420,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "das Büro", "right": "office", "vocabRef": "unit10_vocab_016" },
-              { "left": "die Firma", "right": "company / firm", "vocabRef": "unit10_vocab_017" },
-              { "left": "der Chef", "right": "boss (male)", "vocabRef": "unit10_vocab_018" },
-              { "left": "die Chefin", "right": "boss (female)", "vocabRef": "unit10_vocab_019" },
-              { "left": "der Kollege", "right": "colleague (male)", "vocabRef": "unit10_vocab_020" }
+              {
+                "left": "das Büro",
+                "right": "office",
+                "vocabRef": "unit10_vocab_016"
+              },
+              {
+                "left": "die Firma",
+                "right": "company / firm",
+                "vocabRef": "unit10_vocab_017"
+              },
+              {
+                "left": "der Chef",
+                "right": "boss (male)",
+                "vocabRef": "unit10_vocab_018"
+              },
+              {
+                "left": "die Chefin",
+                "right": "boss (female)",
+                "vocabRef": "unit10_vocab_019"
+              },
+              {
+                "left": "der Kollege",
+                "right": "colleague (male)",
+                "vocabRef": "unit10_vocab_020"
+              }
             ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_05",
@@ -265,14 +460,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "die Kollegin", "right": "colleague (female)", "vocabRef": "unit10_vocab_021" },
-              { "left": "das Projekt", "right": "project", "vocabRef": "unit10_vocab_022" },
-              { "left": "die Besprechung", "right": "meeting", "vocabRef": "unit10_vocab_023" },
-              { "left": "verdienen", "right": "to earn", "vocabRef": "unit10_vocab_024" },
-              { "left": "planen", "right": "to plan", "vocabRef": "unit10_vocab_025" }
+              {
+                "left": "die Kollegin",
+                "right": "colleague (female)",
+                "vocabRef": "unit10_vocab_021"
+              },
+              {
+                "left": "das Projekt",
+                "right": "project",
+                "vocabRef": "unit10_vocab_022"
+              },
+              {
+                "left": "die Besprechung",
+                "right": "meeting",
+                "vocabRef": "unit10_vocab_023"
+              },
+              {
+                "left": "verdienen",
+                "right": "to earn",
+                "vocabRef": "unit10_vocab_024"
+              },
+              {
+                "left": "planen",
+                "right": "to plan",
+                "vocabRef": "unit10_vocab_025"
+              }
             ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_06",
@@ -283,11 +501,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"früh\" mean?",
-            "options": ["early", "late", "fast", "slow"],
+            "options": [
+              "early",
+              "late",
+              "fast",
+              "slow"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_026"]
+            "vocabRefs": [
+              "unit10_vocab_026"
+            ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_07",
@@ -298,11 +526,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"spät\" mean?",
-            "options": ["late", "early", "soon", "never"],
+            "options": [
+              "late",
+              "early",
+              "soon",
+              "never"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_027"]
+            "vocabRefs": [
+              "unit10_vocab_027"
+            ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_08",
@@ -312,11 +550,27 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I have to work.",
-            "tokens": ["muss", "Ich", "arbeiten", "."],
-            "correctOrder": [1, 0, 2, 3],
-            "vocabRefs": ["unit10_vocab_015", "unit02_vocab_014"]
+            "tokens": [
+              "muss",
+              "Ich",
+              "arbeiten",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015",
+              "unit02_vocab_014"
+            ]
           },
-          "tags": ["muessen", "word-order"]
+          "tags": [
+            "muessen",
+            "word-order"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_09",
@@ -326,11 +580,31 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: You have to get up early.",
-            "tokens": ["musst", "Du", "früh", "aufstehen", "."],
-            "correctOrder": [1, 0, 2, 3, 4],
-            "vocabRefs": ["unit10_vocab_015", "unit10_vocab_026", "unit06_vocab_015"]
+            "tokens": [
+              "musst",
+              "Du",
+              "früh",
+              "aufstehen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015",
+              "unit10_vocab_026",
+              "unit06_vocab_015"
+            ]
           },
-          "tags": ["muessen", "word-order", "separable-verb-trap"],
+          "tags": [
+            "muessen",
+            "word-order",
+            "separable-verb-trap"
+          ],
           "notes": "Drills the separable-verb-stays-joined-as-infinitive trap, reusing Unit 6's 'aufstehen' (unit06_vocab_015) as its own spec intends."
         },
         {
@@ -342,25 +616,44 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"müssen\" goes with \"er\"?",
-            "options": ["muss", "musst", "müssen", "müsst"],
+            "options": [
+              "muss",
+              "musst",
+              "müssen",
+              "müsst"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_015"]
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
           },
-          "tags": ["muessen", "conjugation"]
+          "tags": [
+            "muessen",
+            "conjugation"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_11",
           "lessonId": "unit10_lesson_02",
           "order": 11,
-          "phase": "Produce",
-          "type": "fill_in_blank",
+          "phase": "Practice",
+          "type": "listen_and_select",
           "payload": {
-            "sentenceDe": "Ich ___ arbeiten.",
-            "promptEn": "I have to work.",
-            "correctAnswers": ["muss"],
-            "vocabRefs": ["unit10_vocab_015"]
+            "ttsText": "die Besprechung",
+            "options": [
+              "meeting",
+              "office",
+              "project",
+              "colleague"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_023"
+            ]
           },
-          "tags": ["muessen", "retrieval"]
+          "tags": [
+            "work"
+          ]
         },
         {
           "id": "unit10_lesson_02_ex_12",
@@ -369,12 +662,43 @@
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
+            "sentenceDe": "Ich ___ arbeiten.",
+            "promptEn": "I have to work.",
+            "correctAnswers": [
+              "muss"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
+          },
+          "tags": [
+            "muessen",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit10_lesson_02_ex_13",
+          "lessonId": "unit10_lesson_02",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
             "sentenceDe": "Ich muss früh ___.",
             "promptEn": "I have to get up early.",
-            "correctAnswers": ["aufstehen"],
-            "vocabRefs": ["unit10_vocab_015", "unit10_vocab_026", "unit06_vocab_015"]
+            "correctAnswers": [
+              "aufstehen"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015",
+              "unit10_vocab_026",
+              "unit06_vocab_015"
+            ]
           },
-          "tags": ["muessen", "retrieval", "separable-verb-trap"]
+          "tags": [
+            "muessen",
+            "retrieval",
+            "separable-verb-trap"
+          ]
         }
       ]
     },
@@ -386,7 +710,9 @@
       "type": "Grammar B",
       "learningObjective": "Conjugate können across all persons, and understand \"verb position\" as the single rule tying together SVO order, yes/no inversion, separable-verb prefixes, and modal infinitives.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit10_grammar_002"],
+      "grammarRuleRefs": [
+        "unit10_grammar_002"
+      ],
       "exercises": [
         {
           "id": "unit10_lesson_03_ex_01",
@@ -397,11 +723,20 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"müssen\" goes with \"ich\"?",
-            "options": ["muss", "musst", "müssen", "müsst"],
+            "options": [
+              "muss",
+              "musst",
+              "müssen",
+              "müsst"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_015"]
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
           },
-          "tags": ["muessen-recall"]
+          "tags": [
+            "muessen-recall"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_02",
@@ -412,11 +747,20 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"müssen\" goes with \"wir\"?",
-            "options": ["müssen", "muss", "musst", "müsst"],
+            "options": [
+              "müssen",
+              "muss",
+              "musst",
+              "müsst"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_015"]
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
           },
-          "tags": ["muessen-recall"]
+          "tags": [
+            "muessen-recall"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_03",
@@ -426,14 +770,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "ich", "right": "kann", "vocabRef": "unit10_vocab_028" },
-              { "left": "du", "right": "kannst", "vocabRef": "unit10_vocab_028" },
-              { "left": "er/sie/es", "right": "kann", "vocabRef": "unit10_vocab_028" },
-              { "left": "wir", "right": "können", "vocabRef": "unit10_vocab_028" },
-              { "left": "ihr", "right": "könnt", "vocabRef": "unit10_vocab_028" }
+              {
+                "left": "ich",
+                "right": "kann",
+                "vocabRef": "unit10_vocab_028"
+              },
+              {
+                "left": "du",
+                "right": "kannst",
+                "vocabRef": "unit10_vocab_028"
+              },
+              {
+                "left": "er/sie/es",
+                "right": "kann",
+                "vocabRef": "unit10_vocab_028"
+              },
+              {
+                "left": "wir",
+                "right": "können",
+                "vocabRef": "unit10_vocab_028"
+              },
+              {
+                "left": "ihr",
+                "right": "könnt",
+                "vocabRef": "unit10_vocab_028"
+              }
             ]
           },
-          "tags": ["koennen", "conjugation"]
+          "tags": [
+            "koennen",
+            "conjugation"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_04",
@@ -443,14 +810,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "die Pause", "right": "break", "vocabRef": "unit10_vocab_029" },
-              { "left": "der Termin", "right": "appointment", "vocabRef": "unit10_vocab_030" },
-              { "left": "die Aufgabe", "right": "task", "vocabRef": "unit10_vocab_031" },
-              { "left": "schwierig", "right": "difficult", "vocabRef": "unit10_vocab_032" },
-              { "left": "einfach", "right": "easy / simple", "vocabRef": "unit10_vocab_033" }
+              {
+                "left": "die Pause",
+                "right": "break",
+                "vocabRef": "unit10_vocab_029"
+              },
+              {
+                "left": "der Termin",
+                "right": "appointment",
+                "vocabRef": "unit10_vocab_030"
+              },
+              {
+                "left": "die Aufgabe",
+                "right": "task",
+                "vocabRef": "unit10_vocab_031"
+              },
+              {
+                "left": "schwierig",
+                "right": "difficult",
+                "vocabRef": "unit10_vocab_032"
+              },
+              {
+                "left": "einfach",
+                "right": "easy / simple",
+                "vocabRef": "unit10_vocab_033"
+              }
             ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_05",
@@ -461,11 +851,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"organisieren\" mean?",
-            "options": ["to organize", "to plan", "to earn", "to work"],
+            "options": [
+              "to organize",
+              "to plan",
+              "to earn",
+              "to work"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_034"]
+            "vocabRefs": [
+              "unit10_vocab_034"
+            ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_06",
@@ -475,11 +875,29 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I can speak German.",
-            "tokens": ["kann", "Ich", "Deutsch", "sprechen", "."],
-            "correctOrder": [1, 0, 2, 3, 4],
-            "vocabRefs": ["unit10_vocab_028", "unit02_vocab_037"]
+            "tokens": [
+              "kann",
+              "Ich",
+              "Deutsch",
+              "sprechen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit10_vocab_028",
+              "unit02_vocab_037"
+            ]
           },
-          "tags": ["koennen", "word-order"]
+          "tags": [
+            "koennen",
+            "word-order"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_07",
@@ -489,11 +907,32 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: We can plan the task.",
-            "tokens": ["können", "Wir", "die", "Aufgabe", "planen", "."],
-            "correctOrder": [1, 0, 2, 3, 4, 5],
-            "vocabRefs": ["unit10_vocab_028", "unit10_vocab_031", "unit10_vocab_025"]
+            "tokens": [
+              "können",
+              "Wir",
+              "die",
+              "Aufgabe",
+              "planen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit10_vocab_028",
+              "unit10_vocab_031",
+              "unit10_vocab_025"
+            ]
           },
-          "tags": ["koennen", "word-order"]
+          "tags": [
+            "koennen",
+            "word-order"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_08",
@@ -504,25 +943,44 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"können\" goes with \"du\"?",
-            "options": ["kannst", "kann", "können", "könnt"],
+            "options": [
+              "kannst",
+              "kann",
+              "können",
+              "könnt"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_028"]
+            "vocabRefs": [
+              "unit10_vocab_028"
+            ]
           },
-          "tags": ["koennen", "conjugation"]
+          "tags": [
+            "koennen",
+            "conjugation"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_09",
           "lessonId": "unit10_lesson_03",
           "order": 9,
-          "phase": "Produce",
-          "type": "fill_in_blank",
+          "phase": "Practice",
+          "type": "listen_and_select",
           "payload": {
-            "sentenceDe": "Ich ___ gut kochen.",
-            "promptEn": "I can cook well.",
-            "correctAnswers": ["kann"],
-            "vocabRefs": ["unit10_vocab_028", "unit02_vocab_030"]
+            "ttsText": "der Termin",
+            "options": [
+              "appointment",
+              "break",
+              "task",
+              "difficult"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_030"
+            ]
           },
-          "tags": ["koennen", "retrieval"]
+          "tags": [
+            "work"
+          ]
         },
         {
           "id": "unit10_lesson_03_ex_10",
@@ -531,12 +989,42 @@
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
+            "sentenceDe": "Ich ___ gut kochen.",
+            "promptEn": "I can cook well.",
+            "correctAnswers": [
+              "kann"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_028",
+              "unit02_vocab_030"
+            ]
+          },
+          "tags": [
+            "koennen",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit10_lesson_03_ex_11",
+          "lessonId": "unit10_lesson_03",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
             "sentenceDe": "___ Sie Deutsch sprechen?",
             "promptEn": "Can you (formal) speak German?",
-            "correctAnswers": ["Können"],
-            "vocabRefs": ["unit10_vocab_028", "unit02_vocab_037"]
+            "correctAnswers": [
+              "Können"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_028",
+              "unit02_vocab_037"
+            ]
           },
-          "tags": ["koennen", "retrieval"]
+          "tags": [
+            "koennen",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -557,11 +1045,21 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "der Ingenieur",
-            "options": ["engineer (male)", "doctor (male)", "lawyer (male)", "cook (male)"],
+            "options": [
+              "engineer (male)",
+              "doctor (male)",
+              "lawyer (male)",
+              "cook (male)"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_005"]
+            "vocabRefs": [
+              "unit10_vocab_005"
+            ]
           },
-          "tags": ["professions", "listening"]
+          "tags": [
+            "professions",
+            "listening"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_02",
@@ -571,11 +1069,21 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "die Besprechung",
-            "options": ["meeting", "break", "appointment", "task"],
+            "options": [
+              "meeting",
+              "break",
+              "appointment",
+              "task"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_023"]
+            "vocabRefs": [
+              "unit10_vocab_023"
+            ]
           },
-          "tags": ["work", "listening"]
+          "tags": [
+            "work",
+            "listening"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_03",
@@ -585,14 +1093,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "der Urlaub", "right": "vacation", "vocabRef": "unit10_vocab_035" },
-              { "left": "krank", "right": "sick", "vocabRef": "unit10_vocab_036" },
-              { "left": "das Gehalt", "right": "salary", "vocabRef": "unit10_vocab_037" },
-              { "left": "der Vertrag", "right": "contract", "vocabRef": "unit10_vocab_038" },
-              { "left": "die Erfahrung", "right": "experience", "vocabRef": "unit10_vocab_039" }
+              {
+                "left": "der Urlaub",
+                "right": "vacation",
+                "vocabRef": "unit10_vocab_035"
+              },
+              {
+                "left": "krank",
+                "right": "sick",
+                "vocabRef": "unit10_vocab_036"
+              },
+              {
+                "left": "das Gehalt",
+                "right": "salary",
+                "vocabRef": "unit10_vocab_037"
+              },
+              {
+                "left": "der Vertrag",
+                "right": "contract",
+                "vocabRef": "unit10_vocab_038"
+              },
+              {
+                "left": "die Erfahrung",
+                "right": "experience",
+                "vocabRef": "unit10_vocab_039"
+              }
             ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_04",
@@ -603,11 +1134,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"zusammenarbeiten\" mean?",
-            "options": ["to work together", "to plan", "to organize", "to earn"],
+            "options": [
+              "to work together",
+              "to plan",
+              "to organize",
+              "to earn"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_040"]
+            "vocabRefs": [
+              "unit10_vocab_040"
+            ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_05",
@@ -618,11 +1159,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "What does \"fertig\" mean?",
-            "options": ["finished / ready", "difficult", "easy", "early"],
+            "options": [
+              "finished / ready",
+              "difficult",
+              "easy",
+              "early"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_041"]
+            "vocabRefs": [
+              "unit10_vocab_041"
+            ]
           },
-          "tags": ["work", "vocab"]
+          "tags": [
+            "work",
+            "vocab"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_06",
@@ -636,27 +1187,50 @@
             "questions": [
               {
                 "promptEn": "What is Paul's profession?",
-                "options": ["Engineer", "Doctor", "Teacher", "Cook"],
+                "options": [
+                  "Engineer",
+                  "Doctor",
+                  "Teacher",
+                  "Cook"
+                ],
                 "correctIndex": 0
               },
               {
                 "promptEn": "What time is Paul in the office?",
-                "options": ["Eight o'clock", "Seven o'clock", "Nine o'clock", "Six o'clock"],
+                "options": [
+                  "Eight o'clock",
+                  "Seven o'clock",
+                  "Nine o'clock",
+                  "Six o'clock"
+                ],
                 "correctIndex": 0
               },
               {
                 "promptEn": "What must Paul plan?",
-                "options": ["A project", "A meeting", "A vacation", "A contract"],
+                "options": [
+                  "A project",
+                  "A meeting",
+                  "A vacation",
+                  "A contract"
+                ],
                 "correctIndex": 0
               },
               {
                 "promptEn": "How does Paul feel?",
-                "options": ["Happy", "Sad", "Tired", "Sick"],
+                "options": [
+                  "Happy",
+                  "Sad",
+                  "Tired",
+                  "Sick"
+                ],
                 "correctIndex": 0
               }
             ]
           },
-          "tags": ["reading", "unit-once"]
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_07",
@@ -666,11 +1240,21 @@
           "type": "listen_and_select",
           "payload": {
             "ttsText": "Ich habe eine Besprechung.",
-            "options": ["I have a meeting.", "I have a break.", "I have an appointment.", "I have a contract."],
+            "options": [
+              "I have a meeting.",
+              "I have a break.",
+              "I have an appointment.",
+              "I have a contract."
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_023"]
+            "vocabRefs": [
+              "unit10_vocab_023"
+            ]
           },
-          "tags": ["work", "listening"]
+          "tags": [
+            "work",
+            "listening"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_08",
@@ -681,11 +1265,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "According to the passage, is Paul krank (sick)?",
-            "options": ["No, he is not sick.", "Yes, he is sick.", "Not stated.", "He is on vacation."],
+            "options": [
+              "No, he is not sick.",
+              "Yes, he is sick.",
+              "Not stated.",
+              "He is on vacation."
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_036"]
+            "vocabRefs": [
+              "unit10_vocab_036"
+            ]
           },
-          "tags": ["reading", "comprehension"]
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_09",
@@ -696,10 +1290,17 @@
           "payload": {
             "sentenceDe": "Ich bin nicht ___.",
             "promptEn": "I am not sick.",
-            "correctAnswers": ["krank"],
-            "vocabRefs": ["unit10_vocab_036"]
+            "correctAnswers": [
+              "krank"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_036"
+            ]
           },
-          "tags": ["work", "retrieval"]
+          "tags": [
+            "work",
+            "retrieval"
+          ]
         },
         {
           "id": "unit10_lesson_04_ex_10",
@@ -710,10 +1311,18 @@
           "payload": {
             "sentenceDe": "Das Projekt ist ___.",
             "promptEn": "The project is finished.",
-            "correctAnswers": ["fertig"],
-            "vocabRefs": ["unit10_vocab_041", "unit10_vocab_022"]
+            "correctAnswers": [
+              "fertig"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_041",
+              "unit10_vocab_022"
+            ]
           },
-          "tags": ["work", "retrieval"]
+          "tags": [
+            "work",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -726,7 +1335,10 @@
       "learningObjective": "Produce several connected sentences describing a job and work obligations/abilities, and demonstrate mastery of all Unit 10 vocab and grammar to pass the unit gate.",
       "xpReward": 20,
       "unitQuizXp": 50,
-      "grammarRuleRefs": ["unit10_grammar_001", "unit10_grammar_002"],
+      "grammarRuleRefs": [
+        "unit10_grammar_001",
+        "unit10_grammar_002"
+      ],
       "exercises": [
         {
           "id": "unit10_lesson_05_ex_01",
@@ -737,11 +1349,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which word means \"doctor\" (female)?",
-            "options": ["die Ärztin", "die Anwältin", "die Köchin", "die Polizistin"],
+            "options": [
+              "die Ärztin",
+              "die Anwältin",
+              "die Köchin",
+              "die Polizistin"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_004"]
+            "vocabRefs": [
+              "unit10_vocab_004"
+            ]
           },
-          "tags": ["mixed-review", "professions"]
+          "tags": [
+            "mixed-review",
+            "professions"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_02",
@@ -752,11 +1374,21 @@
           "payload": {
             "promptDe": null,
             "promptEn": "Which form of \"können\" goes with \"ich\"?",
-            "options": ["kann", "kannst", "können", "könnt"],
+            "options": [
+              "kann",
+              "kannst",
+              "können",
+              "könnt"
+            ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_028"]
+            "vocabRefs": [
+              "unit10_vocab_028"
+            ]
           },
-          "tags": ["mixed-review", "koennen"]
+          "tags": [
+            "mixed-review",
+            "koennen"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_03",
@@ -766,14 +1398,37 @@
           "type": "match_pairs",
           "payload": {
             "pairs": [
-              { "left": "der Lehrer", "right": "teacher (male)", "vocabRef": "unit10_vocab_001" },
-              { "left": "das Büro", "right": "office", "vocabRef": "unit10_vocab_016" },
-              { "left": "müssen", "right": "must / have to", "vocabRef": "unit10_vocab_015" },
-              { "left": "die Pause", "right": "break", "vocabRef": "unit10_vocab_029" },
-              { "left": "der Urlaub", "right": "vacation", "vocabRef": "unit10_vocab_035" }
+              {
+                "left": "der Lehrer",
+                "right": "teacher (male)",
+                "vocabRef": "unit10_vocab_001"
+              },
+              {
+                "left": "das Büro",
+                "right": "office",
+                "vocabRef": "unit10_vocab_016"
+              },
+              {
+                "left": "müssen",
+                "right": "must / have to",
+                "vocabRef": "unit10_vocab_015"
+              },
+              {
+                "left": "die Pause",
+                "right": "break",
+                "vocabRef": "unit10_vocab_029"
+              },
+              {
+                "left": "der Urlaub",
+                "right": "vacation",
+                "vocabRef": "unit10_vocab_035"
+              }
             ]
           },
-          "tags": ["mixed-review", "consolidation"]
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_04",
@@ -783,11 +1438,26 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I am a teacher (female).",
-            "tokens": ["bin", "Ich", "Lehrerin", "."],
-            "correctOrder": [1, 0, 2, 3],
-            "vocabRefs": ["unit10_vocab_002"]
+            "tokens": [
+              "bin",
+              "Ich",
+              "Lehrerin",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit10_vocab_002"
+            ]
           },
-          "tags": ["production", "professions"],
+          "tags": [
+            "production",
+            "professions"
+          ],
           "notes": "Professions drop the article after 'sein' (Ich bin Lehrerin, not Ich bin eine Lehrerin) — flagged in the spec as a deliberate exception to the Unit 3 'always learn a noun with its article' habit."
         },
         {
@@ -798,11 +1468,30 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I have to get up early.",
-            "tokens": ["muss", "Ich", "früh", "aufstehen", "."],
-            "correctOrder": [1, 0, 2, 3, 4],
-            "vocabRefs": ["unit10_vocab_015", "unit10_vocab_026", "unit06_vocab_015"]
+            "tokens": [
+              "muss",
+              "Ich",
+              "früh",
+              "aufstehen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015",
+              "unit10_vocab_026",
+              "unit06_vocab_015"
+            ]
           },
-          "tags": ["production", "muessen"]
+          "tags": [
+            "production",
+            "muessen"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_06",
@@ -812,11 +1501,31 @@
           "type": "tap_to_build",
           "payload": {
             "promptEn": "Build: I can speak German well.",
-            "tokens": ["kann", "Ich", "gut", "Deutsch", "sprechen", "."],
-            "correctOrder": [1, 0, 2, 3, 4, 5],
-            "vocabRefs": ["unit10_vocab_028", "unit02_vocab_037"]
+            "tokens": [
+              "kann",
+              "Ich",
+              "gut",
+              "Deutsch",
+              "sprechen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit10_vocab_028",
+              "unit02_vocab_037"
+            ]
           },
-          "tags": ["production", "koennen"]
+          "tags": [
+            "production",
+            "koennen"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_07",
@@ -833,9 +1542,15 @@
               "I am a lawyer and I have a meeting."
             ],
             "correctIndex": 0,
-            "vocabRefs": ["unit10_vocab_002", "unit10_vocab_015"]
+            "vocabRefs": [
+              "unit10_vocab_002",
+              "unit10_vocab_015"
+            ]
           },
-          "tags": ["mixed-review", "listening"]
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_08",
@@ -845,10 +1560,16 @@
           "type": "listen_and_type",
           "payload": {
             "ttsText": "Ich muss arbeiten.",
-            "correctAnswers": ["Ich muss arbeiten", "Ich muss arbeiten."],
+            "correctAnswers": [
+              "Ich muss arbeiten",
+              "Ich muss arbeiten."
+            ],
             "allowSlowReplay": true
           },
-          "tags": ["dictation", "production"]
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_09",
@@ -858,10 +1579,16 @@
           "type": "listen_and_type",
           "payload": {
             "ttsText": "Ich kann gut kochen.",
-            "correctAnswers": ["Ich kann gut kochen", "Ich kann gut kochen."],
+            "correctAnswers": [
+              "Ich kann gut kochen",
+              "Ich kann gut kochen."
+            ],
             "allowSlowReplay": true
           },
-          "tags": ["dictation", "production"]
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_10",
@@ -872,10 +1599,17 @@
           "payload": {
             "sentenceDe": "Mein ___ ist nett.",
             "promptEn": "My boss (male) is nice.",
-            "correctAnswers": ["Chef"],
-            "vocabRefs": ["unit10_vocab_018"]
+            "correctAnswers": [
+              "Chef"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_018"
+            ]
           },
-          "tags": ["production", "retrieval"]
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         },
         {
           "id": "unit10_lesson_05_ex_11",
@@ -886,10 +1620,17 @@
           "payload": {
             "sentenceDe": "Ich habe einen ___.",
             "promptEn": "I have an appointment.",
-            "correctAnswers": ["Termin"],
-            "vocabRefs": ["unit10_vocab_030"]
+            "correctAnswers": [
+              "Termin"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_030"
+            ]
           },
-          "tags": ["production", "retrieval"]
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         }
       ]
     }
@@ -908,9 +1649,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "What does \"der Ingenieur\" mean?",
-          "options": ["engineer (male)", "doctor (male)", "lawyer (male)", "teacher (male)"],
+          "options": [
+            "engineer (male)",
+            "doctor (male)",
+            "lawyer (male)",
+            "teacher (male)"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit10_vocab_005"]
+          "vocabRefs": [
+            "unit10_vocab_005"
+          ]
         }
       },
       {
@@ -922,9 +1670,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "What does \"die Kellnerin\" mean?",
-          "options": ["waitress", "cook (female)", "teacher (female)", "boss (female)"],
+          "options": [
+            "waitress",
+            "cook (female)",
+            "teacher (female)",
+            "boss (female)"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit10_vocab_014"]
+          "vocabRefs": [
+            "unit10_vocab_014"
+          ]
         }
       },
       {
@@ -936,8 +1691,12 @@
         "payload": {
           "sentenceDe": "Ich ___ arbeiten.",
           "promptEn": "I have to work.",
-          "correctAnswers": ["muss"],
-          "vocabRefs": ["unit10_vocab_015"]
+          "correctAnswers": [
+            "muss"
+          ],
+          "vocabRefs": [
+            "unit10_vocab_015"
+          ]
         }
       },
       {
@@ -949,9 +1708,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which form of \"müssen\" goes with \"ihr\"?",
-          "options": ["müsst", "müssen", "muss", "musst"],
+          "options": [
+            "müsst",
+            "müssen",
+            "muss",
+            "musst"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit10_vocab_015"]
+          "vocabRefs": [
+            "unit10_vocab_015"
+          ]
         }
       },
       {
@@ -962,9 +1728,25 @@
         "remediationSourceLessonId": "unit10_lesson_02",
         "payload": {
           "promptEn": "Build: You have to get up early.",
-          "tokens": ["musst", "Du", "früh", "aufstehen", "."],
-          "correctOrder": [1, 0, 2, 3, 4],
-          "vocabRefs": ["unit10_vocab_015", "unit10_vocab_026", "unit06_vocab_015"]
+          "tokens": [
+            "musst",
+            "Du",
+            "früh",
+            "aufstehen",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit10_vocab_015",
+            "unit10_vocab_026",
+            "unit06_vocab_015"
+          ]
         }
       },
       {
@@ -976,8 +1758,13 @@
         "payload": {
           "sentenceDe": "Ich kann gut ___.",
           "promptEn": "I can cook well.",
-          "correctAnswers": ["kochen"],
-          "vocabRefs": ["unit10_vocab_028", "unit02_vocab_030"]
+          "correctAnswers": [
+            "kochen"
+          ],
+          "vocabRefs": [
+            "unit10_vocab_028",
+            "unit02_vocab_030"
+          ]
         }
       },
       {
@@ -989,9 +1776,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which form of \"können\" goes with \"wir\"?",
-          "options": ["können", "kann", "kannst", "könnt"],
+          "options": [
+            "können",
+            "kann",
+            "kannst",
+            "könnt"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit10_vocab_028"]
+          "vocabRefs": [
+            "unit10_vocab_028"
+          ]
         }
       },
       {
@@ -1002,9 +1796,27 @@
         "remediationSourceLessonId": "unit10_lesson_03",
         "payload": {
           "promptEn": "Build: We can plan the task.",
-          "tokens": ["können", "Wir", "die", "Aufgabe", "planen", "."],
-          "correctOrder": [1, 0, 2, 3, 4, 5],
-          "vocabRefs": ["unit10_vocab_028", "unit10_vocab_031", "unit10_vocab_025"]
+          "tokens": [
+            "können",
+            "Wir",
+            "die",
+            "Aufgabe",
+            "planen",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "vocabRefs": [
+            "unit10_vocab_028",
+            "unit10_vocab_031",
+            "unit10_vocab_025"
+          ]
         }
       },
       {
@@ -1016,9 +1828,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "What does \"die Erfahrung\" mean?",
-          "options": ["experience", "contract", "salary", "vacation"],
+          "options": [
+            "experience",
+            "contract",
+            "salary",
+            "vacation"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit10_vocab_039"]
+          "vocabRefs": [
+            "unit10_vocab_039"
+          ]
         }
       },
       {
@@ -1029,9 +1848,16 @@
         "remediationSourceLessonId": "unit10_lesson_02",
         "payload": {
           "ttsText": "Ich brauche eine Pause.",
-          "options": ["I need a break.", "I need a vacation.", "I have a meeting.", "I have an appointment."],
+          "options": [
+            "I need a break.",
+            "I need a vacation.",
+            "I have a meeting.",
+            "I have an appointment."
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit10_vocab_029"]
+          "vocabRefs": [
+            "unit10_vocab_029"
+          ]
         }
       },
       {
@@ -1043,8 +1869,12 @@
         "payload": {
           "sentenceDe": "Das Projekt ist ___.",
           "promptEn": "The project is finished.",
-          "correctAnswers": ["fertig"],
-          "vocabRefs": ["unit10_vocab_041"]
+          "correctAnswers": [
+            "fertig"
+          ],
+          "vocabRefs": [
+            "unit10_vocab_041"
+          ]
         }
       },
       {
@@ -1056,9 +1886,16 @@
         "payload": {
           "promptDe": null,
           "promptEn": "Which form of \"haben\" goes with \"er\"?",
-          "options": ["hat", "habe", "hast", "haben"],
+          "options": [
+            "hat",
+            "habe",
+            "hast",
+            "haben"
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit04_vocab_013"]
+          "vocabRefs": [
+            "unit04_vocab_013"
+          ]
         }
       },
       {
@@ -1069,9 +1906,16 @@
         "remediationSourceLessonId": "unit05_lesson_01",
         "payload": {
           "ttsText": "Der Kühlschrank ist neu.",
-          "options": ["The refrigerator is new.", "The stove is new.", "The sofa is new.", "The shelf is new."],
+          "options": [
+            "The refrigerator is new.",
+            "The stove is new.",
+            "The sofa is new.",
+            "The shelf is new."
+          ],
           "correctIndex": 0,
-          "vocabRefs": ["unit05_vocab_020"]
+          "vocabRefs": [
+            "unit05_vocab_020"
+          ]
         }
       }
     ]

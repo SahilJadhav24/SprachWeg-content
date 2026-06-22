@@ -557,6 +557,29 @@
           "id": "unit06_lesson_02_ex_09",
           "lessonId": "unit06_lesson_02",
           "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "er kauft ein",
+            "options": [
+              "he shops",
+              "he gets up",
+              "he tidies up",
+              "he stops"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_018"
+            ]
+          },
+          "tags": [
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit06_lesson_02_ex_10",
+          "lessonId": "unit06_lesson_02",
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -575,9 +598,9 @@
           ]
         },
         {
-          "id": "unit06_lesson_02_ex_10",
+          "id": "unit06_lesson_02_ex_11",
           "lessonId": "unit06_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -819,6 +842,29 @@
           "id": "unit06_lesson_03_ex_08",
           "lessonId": "unit06_lesson_03",
           "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Stunde",
+            "options": [
+              "hour",
+              "minute",
+              "day",
+              "week"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_023"
+            ]
+          },
+          "tags": [
+            "time"
+          ]
+        },
+        {
+          "id": "unit06_lesson_03_ex_09",
+          "lessonId": "unit06_lesson_03",
+          "order": 9,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -838,9 +884,9 @@
           ]
         },
         {
-          "id": "unit06_lesson_03_ex_09",
+          "id": "unit06_lesson_03_ex_10",
           "lessonId": "unit06_lesson_03",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
