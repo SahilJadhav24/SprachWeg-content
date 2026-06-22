@@ -668,6 +668,30 @@
           "id": "unit04_lesson_02_ex_10",
           "lessonId": "unit04_lesson_02",
           "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Großmutter",
+            "options": [
+              "grandmother",
+              "grandfather",
+              "aunt",
+              "uncle"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_016"
+            ]
+          },
+          "tags": [
+            "haben",
+            "family"
+          ]
+        },
+        {
+          "id": "unit04_lesson_02_ex_11",
+          "lessonId": "unit04_lesson_02",
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -687,9 +711,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_02_ex_11",
+          "id": "unit04_lesson_02_ex_12",
           "lessonId": "unit04_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -959,6 +983,30 @@
           "id": "unit04_lesson_03_ex_09",
           "lessonId": "unit04_lesson_03",
           "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Verwandten",
+            "options": [
+              "relatives",
+              "boy",
+              "girl",
+              "how many"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_028"
+            ]
+          },
+          "tags": [
+            "possessives",
+            "family"
+          ]
+        },
+        {
+          "id": "unit04_lesson_03_ex_10",
+          "lessonId": "unit04_lesson_03",
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -977,9 +1025,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_03_ex_10",
+          "id": "unit04_lesson_03_ex_11",
           "lessonId": "unit04_lesson_03",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

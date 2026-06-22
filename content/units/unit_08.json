@@ -574,6 +574,29 @@
           "id": "unit08_lesson_02_ex_09",
           "lessonId": "unit08_lesson_02",
           "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Apotheke",
+            "options": [
+              "pharmacy",
+              "bank",
+              "post office",
+              "hotel"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_018"
+            ]
+          },
+          "tags": [
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_10",
+          "lessonId": "unit08_lesson_02",
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -593,9 +616,9 @@
           ]
         },
         {
-          "id": "unit08_lesson_02_ex_10",
+          "id": "unit08_lesson_02_ex_11",
           "lessonId": "unit08_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -873,6 +896,29 @@
           "id": "unit08_lesson_03_ex_09",
           "lessonId": "unit08_lesson_03",
           "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Kreuzung",
+            "options": [
+              "intersection",
+              "left",
+              "right",
+              "straight ahead"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_032"
+            ]
+          },
+          "tags": [
+            "directions"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_10",
+          "lessonId": "unit08_lesson_03",
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -892,9 +938,9 @@
           ]
         },
         {
-          "id": "unit08_lesson_03_ex_10",
+          "id": "unit08_lesson_03_ex_11",
           "lessonId": "unit08_lesson_03",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

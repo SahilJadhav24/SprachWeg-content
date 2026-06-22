@@ -499,6 +499,29 @@
           "id": "unit05_lesson_02_ex_08",
           "lessonId": "unit05_lesson_02",
           "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Lampe",
+            "options": [
+              "lamp",
+              "table",
+              "chair",
+              "picture"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_005"
+            ]
+          },
+          "tags": [
+            "accusative"
+          ]
+        },
+        {
+          "id": "unit05_lesson_02_ex_09",
+          "lessonId": "unit05_lesson_02",
+          "order": 9,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -517,9 +540,9 @@
           ]
         },
         {
-          "id": "unit05_lesson_02_ex_09",
+          "id": "unit05_lesson_02_ex_10",
           "lessonId": "unit05_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

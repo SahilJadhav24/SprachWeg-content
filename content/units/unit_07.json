@@ -704,6 +704,29 @@
           "id": "unit07_lesson_02_ex_10",
           "lessonId": "unit07_lesson_02",
           "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "das Brötchen",
+            "options": [
+              "bread roll",
+              "cup",
+              "glass",
+              "piece"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_019"
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_11",
+          "lessonId": "unit07_lesson_02",
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -723,9 +746,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_02_ex_11",
+          "id": "unit07_lesson_02_ex_12",
           "lessonId": "unit07_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -1007,6 +1030,29 @@
           "id": "unit07_lesson_03_ex_09",
           "lessonId": "unit07_lesson_03",
           "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Kartoffel",
+            "options": [
+              "potato",
+              "cookie",
+              "tomato",
+              "noodle / pasta"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_029"
+            ]
+          },
+          "tags": [
+            "food"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_10",
+          "lessonId": "unit07_lesson_03",
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -1026,9 +1072,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_03_ex_10",
+          "id": "unit07_lesson_03_ex_11",
           "lessonId": "unit07_lesson_03",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
