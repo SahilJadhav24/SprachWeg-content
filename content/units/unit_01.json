@@ -34,69 +34,276 @@
       "xpReward": 20,
       "exercises": [
         {
-          "id": "unit01_lesson_01_ex_01", "lessonId": "unit01_lesson_01", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Hallo\" mean?", "options": ["hello", "goodbye", "please", "thank you"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_001"] },
-          "tags": ["greetings"]
+          "id": "unit01_lesson_01_ex_01",
+          "lessonId": "unit01_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Hallo\" mean?",
+            "options": [
+              "hello",
+              "goodbye",
+              "please",
+              "thank you"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_001"
+            ]
+          },
+          "tags": [
+            "greetings"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_02", "lessonId": "unit01_lesson_01", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Guten Tag\" mean?", "options": ["good day / hello (formal)", "good night", "see you soon", "sorry"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_003"] },
-          "tags": ["greetings"]
+          "id": "unit01_lesson_01_ex_02",
+          "lessonId": "unit01_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Guten Tag\" mean?",
+            "options": [
+              "good day / hello (formal)",
+              "good night",
+              "see you soon",
+              "sorry"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_003"
+            ]
+          },
+          "tags": [
+            "greetings"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_03", "lessonId": "unit01_lesson_01", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "Hallo", "right": "hello", "vocabRef": "unit01_vocab_001" },
-            { "left": "Guten Tag", "right": "good day / hello (formal)", "vocabRef": "unit01_vocab_003" },
-            { "left": "Guten Morgen", "right": "good morning", "vocabRef": "unit01_vocab_002" },
-            { "left": "Tschüss", "right": "bye (informal)", "vocabRef": "unit01_vocab_005" },
-            { "left": "Auf Wiedersehen", "right": "goodbye (formal)", "vocabRef": "unit01_vocab_006" }
-          ] },
-          "tags": ["greetings"]
+          "id": "unit01_lesson_01_ex_03",
+          "lessonId": "unit01_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Hallo",
+                "right": "hello",
+                "vocabRef": "unit01_vocab_001"
+              },
+              {
+                "left": "Guten Tag",
+                "right": "good day / hello (formal)",
+                "vocabRef": "unit01_vocab_003"
+              },
+              {
+                "left": "Guten Morgen",
+                "right": "good morning",
+                "vocabRef": "unit01_vocab_002"
+              },
+              {
+                "left": "Tschüss",
+                "right": "bye (informal)",
+                "vocabRef": "unit01_vocab_005"
+              },
+              {
+                "left": "Auf Wiedersehen",
+                "right": "goodbye (formal)",
+                "vocabRef": "unit01_vocab_006"
+              }
+            ]
+          },
+          "tags": [
+            "greetings"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_04", "lessonId": "unit01_lesson_01", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "ja", "right": "yes", "vocabRef": "unit01_vocab_008" },
-            { "left": "nein", "right": "no", "vocabRef": "unit01_vocab_009" },
-            { "left": "danke", "right": "thank you", "vocabRef": "unit01_vocab_010" },
-            { "left": "bitte", "right": "please / you're welcome", "vocabRef": "unit01_vocab_011" },
-            { "left": "der Name", "right": "name", "vocabRef": "unit01_vocab_013" }
-          ] },
-          "tags": ["politeness"]
+          "id": "unit01_lesson_01_ex_04",
+          "lessonId": "unit01_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ja",
+                "right": "yes",
+                "vocabRef": "unit01_vocab_008"
+              },
+              {
+                "left": "nein",
+                "right": "no",
+                "vocabRef": "unit01_vocab_009"
+              },
+              {
+                "left": "danke",
+                "right": "thank you",
+                "vocabRef": "unit01_vocab_010"
+              },
+              {
+                "left": "bitte",
+                "right": "please / you're welcome",
+                "vocabRef": "unit01_vocab_011"
+              },
+              {
+                "left": "der Name",
+                "right": "name",
+                "vocabRef": "unit01_vocab_013"
+              }
+            ]
+          },
+          "tags": [
+            "politeness"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_05", "lessonId": "unit01_lesson_01", "order": 5, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "schön", "right": "beautiful / nice / great", "vocabRef": "unit01_vocab_057" },
-            { "left": "danke schön", "right": "thank you very much", "vocabRef": "unit01_vocab_010" }
-          ] },
-          "tags": ["politeness", "adjectives"]
+          "id": "unit01_lesson_01_ex_05",
+          "lessonId": "unit01_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "schön",
+                "right": "beautiful / nice / great",
+                "vocabRef": "unit01_vocab_057"
+              },
+              {
+                "left": "danke schön",
+                "right": "thank you very much",
+                "vocabRef": "unit01_vocab_010"
+              },
+              {
+                "left": "und",
+                "right": "and",
+                "vocabRef": "unit01_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "politeness",
+            "adjectives",
+            "conjunctions"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_06", "lessonId": "unit01_lesson_01", "order": 6, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"goodbye\" (formal)?", "options": ["Auf Wiedersehen", "Tschüss", "Hallo", "Danke"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_006"] },
-          "tags": ["greetings"]
+          "id": "unit01_lesson_01_ex_06",
+          "lessonId": "unit01_lesson_01",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"goodbye\" (formal)?",
+            "options": [
+              "Auf Wiedersehen",
+              "Tschüss",
+              "Hallo",
+              "Danke"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_006"
+            ]
+          },
+          "tags": [
+            "greetings"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_07", "lessonId": "unit01_lesson_01", "order": 7, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"please / you're welcome\"?", "options": ["bitte", "danke", "ja", "nein"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_011"] },
-          "tags": ["politeness"]
+          "id": "unit01_lesson_01_ex_07",
+          "lessonId": "unit01_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"please / you're welcome\"?",
+            "options": [
+              "bitte",
+              "danke",
+              "ja",
+              "nein"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_011"
+            ]
+          },
+          "tags": [
+            "politeness"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_08", "lessonId": "unit01_lesson_01", "order": 8, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Guten Morgen", "options": ["good morning", "good evening", "goodbye", "thank you"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_002"] },
-          "tags": ["greetings", "listening"]
+          "id": "unit01_lesson_01_ex_08",
+          "lessonId": "unit01_lesson_01",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Guten Morgen",
+            "options": [
+              "good morning",
+              "good evening",
+              "goodbye",
+              "thank you"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_002"
+            ]
+          },
+          "tags": [
+            "greetings",
+            "listening"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_09", "lessonId": "unit01_lesson_01", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "___, wie geht's?", "promptEn": "Hello, how are you?", "correctAnswers": ["Hallo"], "vocabRefs": ["unit01_vocab_001"] },
-          "tags": ["greetings", "retrieval"]
+          "id": "unit01_lesson_01_ex_09",
+          "lessonId": "unit01_lesson_01",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___, wie geht's?",
+            "promptEn": "Hello, how are you?",
+            "correctAnswers": [
+              "Hallo"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_001"
+            ]
+          },
+          "tags": [
+            "greetings",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit01_lesson_01_ex_10", "lessonId": "unit01_lesson_01", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "___ schön!", "promptEn": "Thank you very much!", "correctAnswers": ["Danke"], "vocabRefs": ["unit01_vocab_010", "unit01_vocab_057"] },
-          "tags": ["politeness", "retrieval"]
+          "id": "unit01_lesson_01_ex_10",
+          "lessonId": "unit01_lesson_01",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ schön!",
+            "promptEn": "Thank you very much!",
+            "correctAnswers": [
+              "Danke"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_010",
+              "unit01_vocab_057"
+            ]
+          },
+          "tags": [
+            "politeness",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -108,53 +315,248 @@
       "type": "Grammar A",
       "learningObjective": "Conjugate sein across all persons and pair each form with the correct personal pronoun in simple statements.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit01_grammar_001", "unit01_grammar_003"],
+      "grammarRuleRefs": [
+        "unit01_grammar_001",
+        "unit01_grammar_003"
+      ],
       "exercises": [
         {
-          "id": "unit01_lesson_02_ex_01", "lessonId": "unit01_lesson_02", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Tschüss\" mean?", "options": ["bye (informal)", "hello", "please", "good night"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_005"] },
-          "tags": ["greetings", "recall"]
+          "id": "unit01_lesson_02_ex_01",
+          "lessonId": "unit01_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Tschüss\" mean?",
+            "options": [
+              "bye (informal)",
+              "hello",
+              "please",
+              "good night"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_005"
+            ]
+          },
+          "tags": [
+            "greetings",
+            "recall"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_02", "lessonId": "unit01_lesson_02", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"I\"?", "options": ["ich", "du", "er", "wir"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_016"] },
-          "tags": ["pronouns"]
+          "id": "unit01_lesson_02_ex_02",
+          "lessonId": "unit01_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"I\"?",
+            "options": [
+              "ich",
+              "du",
+              "er",
+              "wir"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_016"
+            ]
+          },
+          "tags": [
+            "pronouns"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_03", "lessonId": "unit01_lesson_02", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "ich", "right": "bin", "vocabRef": "unit01_vocab_016" },
-            { "left": "du", "right": "bist", "vocabRef": "unit01_vocab_017" },
-            { "left": "er", "right": "ist", "vocabRef": "unit01_vocab_018" },
-            { "left": "wir", "right": "sind", "vocabRef": "unit01_vocab_021" },
-            { "left": "ihr", "right": "seid", "vocabRef": "unit01_vocab_022" }
-          ] },
-          "tags": ["sein", "pronouns"]
+          "id": "unit01_lesson_02_ex_03",
+          "lessonId": "unit01_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich",
+                "right": "bin",
+                "vocabRef": "unit01_vocab_016"
+              },
+              {
+                "left": "du",
+                "right": "bist",
+                "vocabRef": "unit01_vocab_017"
+              },
+              {
+                "left": "er",
+                "right": "ist",
+                "vocabRef": "unit01_vocab_018"
+              },
+              {
+                "left": "wir",
+                "right": "sind",
+                "vocabRef": "unit01_vocab_021"
+              },
+              {
+                "left": "ihr",
+                "right": "seid",
+                "vocabRef": "unit01_vocab_022"
+              }
+            ]
+          },
+          "tags": [
+            "sein",
+            "pronouns"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_04", "lessonId": "unit01_lesson_02", "order": 4, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"wir\"?", "options": ["sind", "bist", "ist", "seid"], "correctIndex": 0, "vocabRefs": [] },
-          "tags": ["sein"]
+          "id": "unit01_lesson_02_ex_04",
+          "lessonId": "unit01_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich",
+                "right": "I",
+                "vocabRef": "unit01_vocab_016"
+              },
+              {
+                "left": "hier",
+                "right": "here",
+                "vocabRef": "unit01_vocab_037"
+              },
+              {
+                "left": "gut",
+                "right": "good / well",
+                "vocabRef": "unit01_vocab_035"
+              }
+            ]
+          },
+          "tags": [
+            "sein",
+            "vocabulary",
+            "adjectives"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_05", "lessonId": "unit01_lesson_02", "order": 5, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I am tired.", "tokens": ["bin", "Ich", "müde"], "correctOrder": [1, 0, 2], "vocabRefs": ["unit01_vocab_016", "unit01_vocab_036"] },
-          "tags": ["sein", "word-order"]
+          "id": "unit01_lesson_02_ex_05",
+          "lessonId": "unit01_lesson_02",
+          "order": 5,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"sein\" goes with \"wir\"?",
+            "options": [
+              "sind",
+              "bist",
+              "ist",
+              "seid"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "sein"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_06", "lessonId": "unit01_lesson_02", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: You are nice.", "tokens": ["bist", "Du", "nett"], "correctOrder": [1, 0, 2], "vocabRefs": ["unit01_vocab_017", "unit01_vocab_034"] },
-          "tags": ["sein", "word-order"]
+          "id": "unit01_lesson_02_ex_06",
+          "lessonId": "unit01_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I am tired.",
+            "tokens": [
+              "bin",
+              "Ich",
+              "müde"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2
+            ],
+            "vocabRefs": [
+              "unit01_vocab_016",
+              "unit01_vocab_036"
+            ]
+          },
+          "tags": [
+            "sein",
+            "word-order"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_07", "lessonId": "unit01_lesson_02", "order": 7, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ Anna.", "promptEn": "I am Anna.", "correctAnswers": ["bin"], "vocabRefs": [] },
-          "tags": ["sein", "retrieval"]
+          "id": "unit01_lesson_02_ex_07",
+          "lessonId": "unit01_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You are nice.",
+            "tokens": [
+              "bist",
+              "Du",
+              "nett"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2
+            ],
+            "vocabRefs": [
+              "unit01_vocab_017",
+              "unit01_vocab_034"
+            ]
+          },
+          "tags": [
+            "sein",
+            "word-order"
+          ]
         },
         {
-          "id": "unit01_lesson_02_ex_08", "lessonId": "unit01_lesson_02", "order": 8, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Wir ___ hier.", "promptEn": "We are here.", "correctAnswers": ["sind"], "vocabRefs": ["unit01_vocab_037"] },
-          "tags": ["sein", "retrieval"]
+          "id": "unit01_lesson_02_ex_08",
+          "lessonId": "unit01_lesson_02",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Anna.",
+            "promptEn": "I am Anna.",
+            "correctAnswers": [
+              "bin"
+            ],
+            "vocabRefs": []
+          },
+          "tags": [
+            "sein",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit01_lesson_02_ex_09",
+          "lessonId": "unit01_lesson_02",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir ___ hier.",
+            "promptEn": "We are here.",
+            "correctAnswers": [
+              "sind"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_037"
+            ]
+          },
+          "tags": [
+            "sein",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -166,71 +568,307 @@
       "type": "Grammar B",
       "learningObjective": "Conjugate heißen, ask and answer \"What's your name?\" / \"Where are you from?\", and use yes/no question inversion.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit01_grammar_002", "unit01_grammar_003"],
+      "grammarRuleRefs": [
+        "unit01_grammar_002",
+        "unit01_grammar_003"
+      ],
       "exercises": [
         {
-          "id": "unit01_lesson_03_ex_01", "lessonId": "unit01_lesson_03", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"du\"?", "options": ["bist", "bin", "ist", "sind"], "correctIndex": 0, "vocabRefs": [] },
-          "tags": ["sein", "recall"]
+          "id": "unit01_lesson_03_ex_01",
+          "lessonId": "unit01_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"sein\" goes with \"du\"?",
+            "options": [
+              "bist",
+              "bin",
+              "ist",
+              "sind"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "sein",
+            "recall"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_02", "lessonId": "unit01_lesson_03", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"er\"?", "options": ["ist", "bin", "bist", "sind"], "correctIndex": 0, "vocabRefs": [] },
-          "tags": ["sein", "recall"]
+          "id": "unit01_lesson_03_ex_02",
+          "lessonId": "unit01_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"sein\" goes with \"er\"?",
+            "options": [
+              "ist",
+              "bin",
+              "bist",
+              "sind"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "sein",
+            "recall"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_03", "lessonId": "unit01_lesson_03", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "ich", "right": "heiße", "vocabRef": "unit01_vocab_016" },
-            { "left": "du", "right": "heißt", "vocabRef": "unit01_vocab_017" },
-            { "left": "er", "right": "heißt", "vocabRef": "unit01_vocab_018" },
-            { "left": "wir", "right": "heißen", "vocabRef": "unit01_vocab_021" },
-            { "left": "ihr", "right": "heißt", "vocabRef": "unit01_vocab_022" }
-          ] },
-          "tags": ["heissen", "pronouns"]
+          "id": "unit01_lesson_03_ex_03",
+          "lessonId": "unit01_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich",
+                "right": "heiße",
+                "vocabRef": "unit01_vocab_016"
+              },
+              {
+                "left": "du",
+                "right": "heißt",
+                "vocabRef": "unit01_vocab_017"
+              },
+              {
+                "left": "er",
+                "right": "heißt",
+                "vocabRef": "unit01_vocab_018"
+              },
+              {
+                "left": "wir",
+                "right": "heißen",
+                "vocabRef": "unit01_vocab_026"
+              },
+              {
+                "left": "ihr",
+                "right": "heißt",
+                "vocabRef": "unit01_vocab_022"
+              }
+            ]
+          },
+          "tags": [
+            "heissen",
+            "pronouns"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_04", "lessonId": "unit01_lesson_03", "order": 4, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"woher\" mean?", "options": ["where from", "how", "who", "what"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_030"] },
-          "tags": ["question-words"]
+          "id": "unit01_lesson_03_ex_04",
+          "lessonId": "unit01_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"woher\" mean?",
+            "options": [
+              "where from",
+              "how",
+              "who",
+              "what"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_030"
+            ]
+          },
+          "tags": [
+            "question-words"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_05", "lessonId": "unit01_lesson_03", "order": 5, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "Wie heißt du?", "right": "What's your name? (informal)", "vocabRef": "unit01_vocab_017" },
-            { "left": "Wie heißen Sie?", "right": "What's your name? (formal)", "vocabRef": "unit01_vocab_024" }
-          ] },
-          "tags": ["heissen", "formality", "du-vs-Sie"]
+          "id": "unit01_lesson_03_ex_05",
+          "lessonId": "unit01_lesson_03",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Wie heißt du?",
+                "right": "What's your name? (informal)",
+                "vocabRef": "unit01_vocab_017"
+              },
+              {
+                "left": "Wie heißen Sie?",
+                "right": "What's your name? (formal)",
+                "vocabRef": "unit01_vocab_024"
+              }
+            ]
+          },
+          "tags": [
+            "heissen",
+            "formality",
+            "du-vs-Sie"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_06", "lessonId": "unit01_lesson_03", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: What's your name?", "tokens": ["heißt", "Wie", "du", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit01_vocab_029", "unit01_vocab_017"] },
-          "tags": ["heissen", "word-order", "inversion"]
+          "id": "unit01_lesson_03_ex_06",
+          "lessonId": "unit01_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: What's your name?",
+            "tokens": [
+              "heißt",
+              "Wie",
+              "du",
+              "?"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit01_vocab_029",
+              "unit01_vocab_017"
+            ]
+          },
+          "tags": [
+            "heissen",
+            "word-order",
+            "inversion"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_07", "lessonId": "unit01_lesson_03", "order": 7, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: What's your name? (formal)", "tokens": ["heißen", "Wie", "Sie", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit01_vocab_029", "unit01_vocab_024"] },
-          "tags": ["heissen", "word-order", "inversion", "formality", "du-vs-Sie"]
+          "id": "unit01_lesson_03_ex_07",
+          "lessonId": "unit01_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: What's your name? (formal)",
+            "tokens": [
+              "heißen",
+              "Wie",
+              "Sie",
+              "?"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit01_vocab_029",
+              "unit01_vocab_024"
+            ]
+          },
+          "tags": [
+            "heissen",
+            "word-order",
+            "inversion",
+            "formality",
+            "du-vs-Sie"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_08", "lessonId": "unit01_lesson_03", "order": 8, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I come from India.", "tokens": ["komme", "Ich", "aus", "Indien"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit01_vocab_027", "unit01_vocab_028", "unit01_vocab_040"] },
-          "tags": ["kommen-aus", "word-order"]
+          "id": "unit01_lesson_03_ex_08",
+          "lessonId": "unit01_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I come from India.",
+            "tokens": [
+              "komme",
+              "Ich",
+              "aus",
+              "Indien"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit01_vocab_027",
+              "unit01_vocab_028",
+              "unit01_vocab_040"
+            ]
+          },
+          "tags": [
+            "kommen-aus",
+            "word-order"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_09", "lessonId": "unit01_lesson_03", "order": 9, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Wie heißt du?", "options": ["What's your name?", "Where are you from?", "How are you?", "Goodbye"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_029"] },
-          "tags": ["heissen", "listening"]
+          "id": "unit01_lesson_03_ex_09",
+          "lessonId": "unit01_lesson_03",
+          "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Wie heißt du?",
+            "options": [
+              "What's your name?",
+              "Where are you from?",
+              "How are you?",
+              "Goodbye"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_029"
+            ]
+          },
+          "tags": [
+            "heissen",
+            "listening"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_10", "lessonId": "unit01_lesson_03", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ Anna.", "promptEn": "My name is Anna.", "correctAnswers": ["heiße"], "vocabRefs": ["unit01_vocab_026"] },
-          "tags": ["heissen", "retrieval"]
+          "id": "unit01_lesson_03_ex_10",
+          "lessonId": "unit01_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Anna.",
+            "promptEn": "My name is Anna.",
+            "correctAnswers": [
+              "heiße"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_026"
+            ]
+          },
+          "tags": [
+            "heissen",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit01_lesson_03_ex_11", "lessonId": "unit01_lesson_03", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich komme ___ Indien.", "promptEn": "I come from India.", "correctAnswers": ["aus"], "vocabRefs": ["unit01_vocab_028"] },
-          "tags": ["kommen-aus", "retrieval"]
+          "id": "unit01_lesson_03_ex_11",
+          "lessonId": "unit01_lesson_03",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich komme ___ Indien.",
+            "promptEn": "I come from India.",
+            "correctAnswers": [
+              "aus"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_028"
+            ]
+          },
+          "tags": [
+            "kommen-aus",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -244,79 +882,302 @@
       "xpReward": 20,
       "exercises": [
         {
-          "id": "unit01_lesson_04_ex_01", "lessonId": "unit01_lesson_04", "order": 1, "phase": "Activate", "type": "listen_and_select",
-          "payload": { "ttsText": "Guten Tag!", "options": ["good day / hello (formal)", "goodbye", "thank you", "please"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_003"] },
-          "tags": ["greetings", "listening"]
+          "id": "unit01_lesson_04_ex_01",
+          "lessonId": "unit01_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Guten Tag!",
+            "options": [
+              "good day / hello (formal)",
+              "goodbye",
+              "thank you",
+              "please"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_003"
+            ]
+          },
+          "tags": [
+            "greetings",
+            "listening"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_02", "lessonId": "unit01_lesson_04", "order": 2, "phase": "Activate", "type": "listen_and_select",
-          "payload": { "ttsText": "Wie heißt du?", "options": ["What's your name?", "Where are you from?", "Good morning", "Thank you"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_029"] },
-          "tags": ["heissen", "listening"]
+          "id": "unit01_lesson_04_ex_02",
+          "lessonId": "unit01_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Wie heißt du?",
+            "options": [
+              "What's your name?",
+              "Where are you from?",
+              "Good morning",
+              "Thank you"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_029"
+            ]
+          },
+          "tags": [
+            "heissen",
+            "listening"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_03", "lessonId": "unit01_lesson_04", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "0", "right": "null", "vocabRef": "unit01_vocab_043" },
-            { "left": "1", "right": "eins", "vocabRef": "unit01_vocab_044" },
-            { "left": "2", "right": "zwei", "vocabRef": "unit01_vocab_045" },
-            { "left": "3", "right": "drei", "vocabRef": "unit01_vocab_046" },
-            { "left": "4", "right": "vier", "vocabRef": "unit01_vocab_047" }
-          ] },
-          "tags": ["numbers"]
+          "id": "unit01_lesson_04_ex_03",
+          "lessonId": "unit01_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "0",
+                "right": "null",
+                "vocabRef": "unit01_vocab_043"
+              },
+              {
+                "left": "1",
+                "right": "eins",
+                "vocabRef": "unit01_vocab_044"
+              },
+              {
+                "left": "2",
+                "right": "zwei",
+                "vocabRef": "unit01_vocab_045"
+              },
+              {
+                "left": "3",
+                "right": "drei",
+                "vocabRef": "unit01_vocab_046"
+              },
+              {
+                "left": "4",
+                "right": "vier",
+                "vocabRef": "unit01_vocab_047"
+              }
+            ]
+          },
+          "tags": [
+            "numbers"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_04", "lessonId": "unit01_lesson_04", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "5", "right": "fünf", "vocabRef": "unit01_vocab_048" },
-            { "left": "6", "right": "sechs", "vocabRef": "unit01_vocab_049" },
-            { "left": "7", "right": "sieben", "vocabRef": "unit01_vocab_050" },
-            { "left": "8", "right": "acht", "vocabRef": "unit01_vocab_051" },
-            { "left": "9", "right": "neun", "vocabRef": "unit01_vocab_052" }
-          ] },
-          "tags": ["numbers"]
+          "id": "unit01_lesson_04_ex_04",
+          "lessonId": "unit01_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "5",
+                "right": "fünf",
+                "vocabRef": "unit01_vocab_048"
+              },
+              {
+                "left": "6",
+                "right": "sechs",
+                "vocabRef": "unit01_vocab_049"
+              },
+              {
+                "left": "7",
+                "right": "sieben",
+                "vocabRef": "unit01_vocab_050"
+              },
+              {
+                "left": "8",
+                "right": "acht",
+                "vocabRef": "unit01_vocab_051"
+              },
+              {
+                "left": "9",
+                "right": "neun",
+                "vocabRef": "unit01_vocab_052"
+              }
+            ]
+          },
+          "tags": [
+            "numbers"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_05", "lessonId": "unit01_lesson_04", "order": 5, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "10", "right": "zehn", "vocabRef": "unit01_vocab_053" },
-            { "left": "11", "right": "elf", "vocabRef": "unit01_vocab_054" },
-            { "left": "12", "right": "zwölf", "vocabRef": "unit01_vocab_055" },
-            { "left": "20", "right": "zwanzig", "vocabRef": "unit01_vocab_056" }
-          ] },
-          "tags": ["numbers"]
+          "id": "unit01_lesson_04_ex_05",
+          "lessonId": "unit01_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "10",
+                "right": "zehn",
+                "vocabRef": "unit01_vocab_053"
+              },
+              {
+                "left": "11",
+                "right": "elf",
+                "vocabRef": "unit01_vocab_054"
+              },
+              {
+                "left": "12",
+                "right": "zwölf",
+                "vocabRef": "unit01_vocab_055"
+              },
+              {
+                "left": "20",
+                "right": "zwanzig",
+                "vocabRef": "unit01_vocab_056"
+              }
+            ]
+          },
+          "tags": [
+            "numbers"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_06", "lessonId": "unit01_lesson_04", "order": 6, "phase": "Practice", "type": "reading_comprehension",
+          "id": "unit01_lesson_04_ex_06",
+          "lessonId": "unit01_lesson_04",
+          "order": 6,
+          "phase": "Practice",
+          "type": "reading_comprehension",
           "payload": {
             "passageDe": "Hallo! Ich heiße Anna. Ich komme aus Indien. Und du? Wie heißt du? — Guten Tag, Anna. Ich heiße Tom. Ich komme aus Deutschland. Ich bin aus Berlin. — Schön! Bist du müde, Tom? — Nein, ich bin gut. Und wer ist das? — Das ist Frau Klein. Sie kommt aus Österreich. — Tschüss, Anna! — Auf Wiedersehen!",
             "wordCount": 55,
             "questions": [
-              { "promptEn": "Where is Tom from?", "options": ["Germany", "India", "Austria", "Switzerland"], "correctIndex": 0 },
-              { "promptEn": "Who is from Austria?", "options": ["Frau Klein", "Anna", "Tom", "Herr Müller"], "correctIndex": 0 },
-              { "promptEn": "Is Tom tired?", "options": ["No, he's fine", "Yes, very", "He doesn't say", "He's happy"], "correctIndex": 0 }
+              {
+                "promptEn": "Where is Tom from?",
+                "options": [
+                  "Germany",
+                  "India",
+                  "Austria",
+                  "Switzerland"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Who is from Austria?",
+                "options": [
+                  "Frau Klein",
+                  "Anna",
+                  "Tom",
+                  "Herr Müller"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Is Tom tired?",
+                "options": [
+                  "No, he's fine",
+                  "Yes, very",
+                  "He doesn't say",
+                  "He's happy"
+                ],
+                "correctIndex": 0
+              }
             ]
           },
-          "tags": ["reading", "unit-once"]
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_07", "lessonId": "unit01_lesson_04", "order": 7, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "zehn", "options": ["ten", "two", "seven", "twelve"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_053"] },
-          "tags": ["numbers", "listening"]
+          "id": "unit01_lesson_04_ex_07",
+          "lessonId": "unit01_lesson_04",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "zehn",
+            "options": [
+              "ten",
+              "two",
+              "seven",
+              "twelve"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_053"
+            ]
+          },
+          "tags": [
+            "numbers",
+            "listening"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_08", "lessonId": "unit01_lesson_04", "order": 8, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does Frau Klein say about her origin?", "options": ["She comes from Austria", "She comes from Germany", "She comes from India", "She doesn't say"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_041"] },
-          "tags": ["reading", "comprehension"]
+          "id": "unit01_lesson_04_ex_08",
+          "lessonId": "unit01_lesson_04",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does Frau Klein say about her origin?",
+            "options": [
+              "She comes from Austria",
+              "She comes from Germany",
+              "She comes from India",
+              "She doesn't say"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_041"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_09", "lessonId": "unit01_lesson_04", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Eins, ___, drei.", "promptEn": "One, two, three.", "correctAnswers": ["zwei"], "vocabRefs": ["unit01_vocab_045"] },
-          "tags": ["numbers", "retrieval"]
+          "id": "unit01_lesson_04_ex_09",
+          "lessonId": "unit01_lesson_04",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Eins, ___, drei.",
+            "promptEn": "One, two, three.",
+            "correctAnswers": [
+              "zwei"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_045"
+            ]
+          },
+          "tags": [
+            "numbers",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit01_lesson_04_ex_10", "lessonId": "unit01_lesson_04", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Sie ___ aus Österreich.", "promptEn": "She comes from Austria. (recall the dialogue line)", "correctAnswers": ["kommt"], "vocabRefs": ["unit01_vocab_027"] },
-          "tags": ["reading", "retrieval"]
+          "id": "unit01_lesson_04_ex_10",
+          "lessonId": "unit01_lesson_04",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Sie ___ aus Österreich.",
+            "promptEn": "She comes from Austria. (recall the dialogue line)",
+            "correctAnswers": [
+              "kommt"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_027"
+            ]
+          },
+          "tags": [
+            "reading",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -329,68 +1190,299 @@
       "learningObjective": "Produce a short self-introduction and demonstrate mastery of all Unit 1 vocab and grammar to pass the unit gate.",
       "xpReward": 20,
       "unitQuizXp": 50,
-      "grammarRuleRefs": ["unit01_grammar_001", "unit01_grammar_002", "unit01_grammar_003"],
+      "grammarRuleRefs": [
+        "unit01_grammar_001",
+        "unit01_grammar_002",
+        "unit01_grammar_003"
+      ],
       "exercises": [
         {
-          "id": "unit01_lesson_05_ex_01", "lessonId": "unit01_lesson_05", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"ihr\"?", "options": ["seid", "sind", "ist", "bist"], "correctIndex": 0, "vocabRefs": [] },
-          "tags": ["sein", "mixed-review"]
+          "id": "unit01_lesson_05_ex_01",
+          "lessonId": "unit01_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"sein\" goes with \"ihr\"?",
+            "options": [
+              "seid",
+              "sind",
+              "ist",
+              "bist"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "sein",
+            "mixed-review"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_02", "lessonId": "unit01_lesson_05", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"zwölf\" mean?", "options": ["twelve", "two", "seven", "ten"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_055"] },
-          "tags": ["numbers", "mixed-review"]
+          "id": "unit01_lesson_05_ex_02",
+          "lessonId": "unit01_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"zwölf\" mean?",
+            "options": [
+              "twelve",
+              "two",
+              "seven",
+              "ten"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_055"
+            ]
+          },
+          "tags": [
+            "numbers",
+            "mixed-review"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_03", "lessonId": "unit01_lesson_05", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "Hallo", "right": "hello", "vocabRef": "unit01_vocab_001" },
-            { "left": "ich", "right": "I", "vocabRef": "unit01_vocab_016" },
-            { "left": "heißen", "right": "to be called", "vocabRef": "unit01_vocab_026" },
-            { "left": "kommen", "right": "to come", "vocabRef": "unit01_vocab_027" },
-            { "left": "zehn", "right": "ten", "vocabRef": "unit01_vocab_053" }
-          ] },
-          "tags": ["mixed-review", "consolidation"]
+          "id": "unit01_lesson_05_ex_03",
+          "lessonId": "unit01_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Hallo",
+                "right": "hello",
+                "vocabRef": "unit01_vocab_001"
+              },
+              {
+                "left": "ich",
+                "right": "I",
+                "vocabRef": "unit01_vocab_016"
+              },
+              {
+                "left": "heißen",
+                "right": "to be called",
+                "vocabRef": "unit01_vocab_026"
+              },
+              {
+                "left": "kommen",
+                "right": "to come",
+                "vocabRef": "unit01_vocab_027"
+              },
+              {
+                "left": "zehn",
+                "right": "ten",
+                "vocabRef": "unit01_vocab_053"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_04", "lessonId": "unit01_lesson_05", "order": 4, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: Hello, my name is Anna.", "tokens": ["heiße", "Hallo,", "ich", "Anna", "."], "correctOrder": [1, 2, 0, 3, 4], "vocabRefs": ["unit01_vocab_001", "unit01_vocab_026"] },
-          "tags": ["production", "self-intro"]
+          "id": "unit01_lesson_05_ex_04",
+          "lessonId": "unit01_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Hello, my name is Anna.",
+            "tokens": [
+              "heiße",
+              "Hallo,",
+              "ich",
+              "Anna",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit01_vocab_001",
+              "unit01_vocab_026"
+            ]
+          },
+          "tags": [
+            "production",
+            "self-intro"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_05", "lessonId": "unit01_lesson_05", "order": 5, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I come from India.", "tokens": ["komme", "Ich", "aus", "Indien", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit01_vocab_027", "unit01_vocab_028", "unit01_vocab_040"] },
-          "tags": ["production", "self-intro"]
+          "id": "unit01_lesson_05_ex_05",
+          "lessonId": "unit01_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I come from India.",
+            "tokens": [
+              "komme",
+              "Ich",
+              "aus",
+              "Indien",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit01_vocab_027",
+              "unit01_vocab_028",
+              "unit01_vocab_040"
+            ]
+          },
+          "tags": [
+            "production",
+            "self-intro"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_06", "lessonId": "unit01_lesson_05", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I am tired.", "tokens": ["bin", "Ich", "müde", "."], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit01_vocab_016", "unit01_vocab_036"] },
-          "tags": ["production", "sein"]
+          "id": "unit01_lesson_05_ex_06",
+          "lessonId": "unit01_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I am tired.",
+            "tokens": [
+              "bin",
+              "Ich",
+              "müde",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit01_vocab_016",
+              "unit01_vocab_036"
+            ]
+          },
+          "tags": [
+            "production",
+            "sein"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_07", "lessonId": "unit01_lesson_05", "order": 7, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Ich heiße Tom. Ich komme aus Deutschland.", "options": ["Introducing name and country", "Asking for directions", "Saying goodbye", "Counting numbers"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_026", "unit01_vocab_027"] },
-          "tags": ["mixed-review", "listening"]
+          "id": "unit01_lesson_05_ex_07",
+          "lessonId": "unit01_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich heiße Tom. Ich komme aus Deutschland.",
+            "options": [
+              "Introducing name and country",
+              "Asking for directions",
+              "Saying goodbye",
+              "Counting numbers"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_026",
+              "unit01_vocab_027"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_08", "lessonId": "unit01_lesson_05", "order": 8, "phase": "Produce", "type": "listen_and_type",
-          "payload": { "ttsText": "Ich heiße Tom.", "correctAnswers": ["Ich heiße Tom", "Ich heiße Tom."], "allowSlowReplay": true },
-          "tags": ["dictation", "production"]
+          "id": "unit01_lesson_05_ex_08",
+          "lessonId": "unit01_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich heiße Tom.",
+            "correctAnswers": [
+              "Ich heiße Tom",
+              "Ich heiße Tom."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_09", "lessonId": "unit01_lesson_05", "order": 9, "phase": "Produce", "type": "listen_and_type",
-          "payload": { "ttsText": "Woher kommst du?", "correctAnswers": ["Woher kommst du", "Woher kommst du?"], "allowSlowReplay": true },
-          "tags": ["dictation", "production"]
+          "id": "unit01_lesson_05_ex_09",
+          "lessonId": "unit01_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Woher kommst du?",
+            "correctAnswers": [
+              "Woher kommst du",
+              "Woher kommst du?"
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_10", "lessonId": "unit01_lesson_05", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Hallo, ich ___ Anna.", "promptEn": "Hello, my name is Anna.", "correctAnswers": ["heiße"], "vocabRefs": ["unit01_vocab_026"] },
-          "tags": ["production", "retrieval"]
+          "id": "unit01_lesson_05_ex_10",
+          "lessonId": "unit01_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Hallo, ich ___ Anna.",
+            "promptEn": "Hello, my name is Anna.",
+            "correctAnswers": [
+              "heiße"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_026"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit01_lesson_05_ex_11", "lessonId": "unit01_lesson_05", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ aus Indien.", "promptEn": "I come from India.", "correctAnswers": ["komme"], "vocabRefs": ["unit01_vocab_027"] },
-          "tags": ["production", "retrieval"]
+          "id": "unit01_lesson_05_ex_11",
+          "lessonId": "unit01_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ aus Indien.",
+            "promptEn": "I come from India.",
+            "correctAnswers": [
+              "komme"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_027"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         }
       ]
     }
@@ -400,32 +1492,262 @@
     "unitId": "unit_01",
     "passThreshold": 0.7,
     "items": [
-      { "id": "unit01_quiz_ex_01", "order": 1, "type": "multiple_choice", "objectiveTag": "greetings_politeness",
-        "payload": { "promptDe": null, "promptEn": "What does \"Auf Wiedersehen\" mean?", "options": ["goodbye (formal)", "hello", "please", "thanks"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_006"] } },
-      { "id": "unit01_quiz_ex_02", "order": 2, "type": "multiple_choice", "objectiveTag": "greetings_politeness",
-        "payload": { "promptDe": null, "promptEn": "What does \"bitte\" mean?", "options": ["please / you're welcome", "goodbye", "yes", "no"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_011"] } },
-      { "id": "unit01_quiz_ex_03", "order": 3, "type": "fill_in_blank", "objectiveTag": "sein_conjugation",
-        "payload": { "sentenceDe": "Du ___ nett.", "promptEn": "You are nice.", "correctAnswers": ["bist"], "vocabRefs": [] } },
-      { "id": "unit01_quiz_ex_04", "order": 4, "type": "multiple_choice", "objectiveTag": "sein_conjugation",
-        "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"sie\" (they)?", "options": ["sind", "ist", "bin", "seid"], "correctIndex": 0, "vocabRefs": [] } },
-      { "id": "unit01_quiz_ex_05", "order": 5, "type": "fill_in_blank", "objectiveTag": "heissen_conjugation",
-        "payload": { "sentenceDe": "Er ___ Max.", "promptEn": "He's called Max.", "correctAnswers": ["heißt"], "vocabRefs": [] } },
-      { "id": "unit01_quiz_ex_06", "order": 6, "type": "tap_to_build", "objectiveTag": "heissen_conjugation",
-        "payload": { "promptEn": "Build: What's your name? (formal)", "tokens": ["heißen", "Wie", "Sie", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit01_vocab_024"] } },
-      { "id": "unit01_quiz_ex_07", "order": 7, "type": "multiple_choice", "objectiveTag": "pronoun_verb_agreement",
-        "payload": { "promptDe": null, "promptEn": "\"Ich ___ müde.\" Which form completes this?", "options": ["bin", "bist", "ist", "sind"], "correctIndex": 0, "vocabRefs": [] } },
-      { "id": "unit01_quiz_ex_08", "order": 8, "type": "fill_in_blank", "objectiveTag": "pronoun_verb_agreement",
-        "payload": { "sentenceDe": "Wir ___ hier.", "promptEn": "We are here.", "correctAnswers": ["sind"], "vocabRefs": ["unit01_vocab_037"] } },
-      { "id": "unit01_quiz_ex_09", "order": 9, "type": "tap_to_build", "objectiveTag": "wie_woher_questions",
-        "payload": { "promptEn": "Build: Where are you from?", "tokens": ["kommst", "Woher", "du", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit01_vocab_030"] } },
-      { "id": "unit01_quiz_ex_10", "order": 10, "type": "fill_in_blank", "objectiveTag": "wie_woher_questions",
-        "payload": { "sentenceDe": "Ich komme ___ Deutschland.", "promptEn": "I come from Germany.", "correctAnswers": ["aus"], "vocabRefs": ["unit01_vocab_028"] } },
-      { "id": "unit01_quiz_ex_11", "order": 11, "type": "listen_and_select", "objectiveTag": "numbers_0_20",
-        "payload": { "ttsText": "zwanzig", "options": ["twenty", "two", "seven", "twelve"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_056"] } },
-      { "id": "unit01_quiz_ex_12", "order": 12, "type": "multiple_choice", "objectiveTag": "numbers_0_20",
-        "payload": { "promptDe": null, "promptEn": "What does \"elf\" mean?", "options": ["eleven", "twelve", "one", "ten"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_054"] } },
-      { "id": "unit01_quiz_ex_13", "order": 13, "type": "multiple_choice", "objectiveTag": "du_sie_awareness",
-        "payload": { "promptDe": null, "promptEn": "You're meeting your new German teacher for the first time. Which is correct?", "options": ["Wie heißen Sie?", "Wie heißt du?", "Wie heißen wir?", "Wie heißt ihr?"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_024"] } }
+      {
+        "id": "unit01_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "greetings_politeness",
+        "remediationSourceLessonId": "unit01_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"Auf Wiedersehen\" mean?",
+          "options": [
+            "goodbye (formal)",
+            "hello",
+            "please",
+            "thanks"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_006"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "greetings_politeness",
+        "remediationSourceLessonId": "unit01_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"bitte\" mean?",
+          "options": [
+            "please / you're welcome",
+            "goodbye",
+            "yes",
+            "no"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_011"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "sein_conjugation",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "sentenceDe": "Du ___ nett.",
+          "promptEn": "You are nice.",
+          "correctAnswers": [
+            "bist"
+          ],
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "sein_conjugation",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"sein\" goes with \"sie\" (they)?",
+          "options": [
+            "sind",
+            "ist",
+            "bin",
+            "seid"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_05",
+        "order": 5,
+        "type": "fill_in_blank",
+        "objectiveTag": "heissen_conjugation",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "sentenceDe": "Er ___ Max.",
+          "promptEn": "He's called Max.",
+          "correctAnswers": [
+            "heißt"
+          ],
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_06",
+        "order": 6,
+        "type": "tap_to_build",
+        "objectiveTag": "heissen_conjugation",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "promptEn": "Build: What's your name? (formal)",
+          "tokens": [
+            "heißen",
+            "Wie",
+            "Sie",
+            "?"
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit01_vocab_024"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "pronoun_verb_agreement",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "\"Ich ___ müde.\" Which form completes this?",
+          "options": [
+            "bin",
+            "bist",
+            "ist",
+            "sind"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_08",
+        "order": 8,
+        "type": "fill_in_blank",
+        "objectiveTag": "pronoun_verb_agreement",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "sentenceDe": "Wir ___ hier.",
+          "promptEn": "We are here.",
+          "correctAnswers": [
+            "sind"
+          ],
+          "vocabRefs": [
+            "unit01_vocab_037"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_09",
+        "order": 9,
+        "type": "tap_to_build",
+        "objectiveTag": "wie_woher_questions",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "promptEn": "Build: Where are you from?",
+          "tokens": [
+            "kommst",
+            "Woher",
+            "du",
+            "?"
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit01_vocab_030"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_10",
+        "order": 10,
+        "type": "fill_in_blank",
+        "objectiveTag": "wie_woher_questions",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "sentenceDe": "Ich komme ___ Deutschland.",
+          "promptEn": "I come from Germany.",
+          "correctAnswers": [
+            "aus"
+          ],
+          "vocabRefs": [
+            "unit01_vocab_028"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_11",
+        "order": 11,
+        "type": "listen_and_select",
+        "objectiveTag": "numbers_0_20",
+        "remediationSourceLessonId": "unit01_lesson_04",
+        "payload": {
+          "ttsText": "zwanzig",
+          "options": [
+            "twenty",
+            "two",
+            "seven",
+            "twelve"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_056"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "objectiveTag": "numbers_0_20",
+        "remediationSourceLessonId": "unit01_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"elf\" mean?",
+          "options": [
+            "eleven",
+            "twelve",
+            "one",
+            "ten"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_054"
+          ]
+        }
+      },
+      {
+        "id": "unit01_quiz_ex_13",
+        "order": 13,
+        "type": "multiple_choice",
+        "objectiveTag": "du_sie_awareness",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "You're meeting your new German teacher for the first time. Which is correct?",
+          "options": [
+            "Wie heißen Sie?",
+            "Wie heißt du?",
+            "Wie heißen wir?",
+            "Wie heißt ihr?"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_024"
+          ]
+        }
+      }
     ]
   }
 }

@@ -1,0 +1,1964 @@
+{
+  "unit": {
+    "id": "unit_08",
+    "level": "A1",
+    "order": 8,
+    "title": "City & Transport",
+    "description": "Find your way around a city — ask where things are, give and follow directions, and talk about getting around by bus, train, or taxi. Learn the dative case as it shows up in in/an/auf + location, which finally explains every fixed phrase you've been using unanalyzed since Unit 1, and the imperative for giving directions and instructions. By the end you can ask \"Where is the train station?\" and follow the answer.",
+    "grammarFocus": [
+      "Dative case, scoped narrowly to location phrases with in/an/auf (the wo? question): der/das → dem (masc./neut.), die → der (fem.), including the contractions in + dem → im and an + dem → am — a closed, practical pattern for \"where is X,\" not the full German dative case",
+      "Imperative mood for giving directions/instructions: formal Sie-imperative (verb-first, Sie retained) fully drilled; informal du-imperative (bare verb stem) introduced for recognition only"
+    ],
+    "vocabFocus": [
+      "city places and landmarks",
+      "modes of transport",
+      "direction words",
+      "basic imperative-paired direction verbs (incl. separable verbs)",
+      "transport-ticket vocabulary"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit08_lesson_01",
+      "unitId": "unit_08",
+      "order": 1,
+      "title": "Vocabulary: Around the City",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall core city/transport-place nouns, as raw vocabulary, ahead of the dative-location and imperative grammar that lands in Lessons 2–3.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit08_lesson_01_ex_01",
+          "lessonId": "unit08_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Kaffee\" mean?",
+            "options": [
+              "coffee",
+              "tea",
+              "milk",
+              "juice"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_006"
+            ]
+          },
+          "tags": [
+            "unit07-recall",
+            "drinks"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_02",
+          "lessonId": "unit08_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Suppe\" mean?",
+            "options": [
+              "soup",
+              "bread",
+              "cheese",
+              "cake"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit07_vocab_011"
+            ]
+          },
+          "tags": [
+            "unit07-recall",
+            "food"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_03",
+          "lessonId": "unit08_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Stadt",
+                "right": "city / town",
+                "vocabRef": "unit08_vocab_001"
+              },
+              {
+                "left": "die Straße",
+                "right": "street",
+                "vocabRef": "unit08_vocab_002"
+              },
+              {
+                "left": "der Bahnhof",
+                "right": "train station",
+                "vocabRef": "unit08_vocab_003"
+              },
+              {
+                "left": "die Haltestelle",
+                "right": "(bus/tram) stop",
+                "vocabRef": "unit08_vocab_004"
+              },
+              {
+                "left": "der Bus",
+                "right": "bus",
+                "vocabRef": "unit08_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_04",
+          "lessonId": "unit08_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Zug",
+                "right": "train",
+                "vocabRef": "unit08_vocab_006"
+              },
+              {
+                "left": "die U-Bahn",
+                "right": "subway",
+                "vocabRef": "unit08_vocab_007"
+              },
+              {
+                "left": "das Taxi",
+                "right": "taxi",
+                "vocabRef": "unit08_vocab_008"
+              },
+              {
+                "left": "die Ampel",
+                "right": "traffic light",
+                "vocabRef": "unit08_vocab_009"
+              },
+              {
+                "left": "die Ecke",
+                "right": "corner",
+                "vocabRef": "unit08_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_05",
+          "lessonId": "unit08_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Brücke",
+                "right": "bridge",
+                "vocabRef": "unit08_vocab_011"
+              },
+              {
+                "left": "das Rathaus",
+                "right": "city hall",
+                "vocabRef": "unit08_vocab_012"
+              },
+              {
+                "left": "die Kirche",
+                "right": "church",
+                "vocabRef": "unit08_vocab_013"
+              },
+              {
+                "left": "der Supermarkt",
+                "right": "supermarket",
+                "vocabRef": "unit08_vocab_014"
+              }
+            ]
+          },
+          "tags": [
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_06",
+          "lessonId": "unit08_lesson_01",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"train station\"?",
+            "options": [
+              "der Bahnhof",
+              "der Bus",
+              "die Straße",
+              "die Brücke"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_003"
+            ]
+          },
+          "tags": [
+            "city",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_07",
+          "lessonId": "unit08_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"church\"?",
+            "options": [
+              "die Kirche",
+              "das Rathaus",
+              "der Supermarkt",
+              "die Ecke"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_013"
+            ]
+          },
+          "tags": [
+            "city",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_08",
+          "lessonId": "unit08_lesson_01",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Bus",
+            "options": [
+              "bus",
+              "train station",
+              "street",
+              "bridge"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_005"
+            ]
+          },
+          "tags": [
+            "transport",
+            "listening",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_09",
+          "lessonId": "unit08_lesson_01",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die ___ ist lang.",
+            "promptEn": "The street is long.",
+            "correctAnswers": [
+              "Straße"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_002",
+              "unit04_vocab_044"
+            ]
+          },
+          "tags": [
+            "city",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit08_lesson_01_ex_10",
+          "lessonId": "unit08_lesson_01",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Der ___ ist groß.",
+            "promptEn": "The supermarket is big.",
+            "correctAnswers": [
+              "Supermarkt"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_014",
+              "unit03_vocab_047"
+            ]
+          },
+          "tags": [
+            "city",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit08_lesson_02",
+      "unitId": "unit_08",
+      "order": 2,
+      "title": "Grammar A: Dativ location — in/an/auf",
+      "type": "Grammar A",
+      "learningObjective": "Use in/an/auf with the correct dative article form to say where something is, and recognize that the fixed phrases learned since Unit 1 follow this exact pattern.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit08_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit08_lesson_02_ex_01",
+          "lessonId": "unit08_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Is \"der Tisch\" der, die, or das?",
+            "options": [
+              "der",
+              "die",
+              "das",
+              "—"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_001"
+            ]
+          },
+          "tags": [
+            "unit03-recall",
+            "gender"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_02",
+          "lessonId": "unit08_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Is \"die Lampe\" der, die, or das?",
+            "options": [
+              "die",
+              "der",
+              "das",
+              "—"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_005"
+            ]
+          },
+          "tags": [
+            "unit03-recall",
+            "gender"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_03",
+          "lessonId": "unit08_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "in",
+                "right": "in",
+                "vocabRef": "unit08_vocab_015"
+              },
+              {
+                "left": "an",
+                "right": "at / on",
+                "vocabRef": "unit08_vocab_016"
+              },
+              {
+                "left": "auf",
+                "right": "on",
+                "vocabRef": "unit08_vocab_017"
+              },
+              {
+                "left": "hier",
+                "right": "here",
+                "vocabRef": "unit08_vocab_022"
+              },
+              {
+                "left": "dort",
+                "right": "there",
+                "vocabRef": "unit08_vocab_023"
+              }
+            ]
+          },
+          "tags": [
+            "dative-location"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_04",
+          "lessonId": "unit08_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Apotheke",
+                "right": "pharmacy",
+                "vocabRef": "unit08_vocab_018"
+              },
+              {
+                "left": "die Bank",
+                "right": "bank",
+                "vocabRef": "unit08_vocab_019"
+              },
+              {
+                "left": "die Post",
+                "right": "post office",
+                "vocabRef": "unit08_vocab_020"
+              },
+              {
+                "left": "das Hotel",
+                "right": "hotel",
+                "vocabRef": "unit08_vocab_021"
+              },
+              {
+                "left": "weit",
+                "right": "far",
+                "vocabRef": "unit08_vocab_024"
+              }
+            ]
+          },
+          "tags": [
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_05",
+          "lessonId": "unit08_lesson_02",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"nah\" mean?",
+            "options": [
+              "near / close",
+              "far",
+              "here",
+              "there"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_025"
+            ]
+          },
+          "tags": [
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_06",
+          "lessonId": "unit08_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: The bank is at the corner.",
+            "tokens": [
+              "ist",
+              "Die",
+              "Bank",
+              "an",
+              "der",
+              "Ecke",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              2,
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            "vocabRefs": [
+              "unit08_vocab_019",
+              "unit08_vocab_016",
+              "unit08_vocab_010"
+            ]
+          },
+          "tags": [
+            "dative-location",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_07",
+          "lessonId": "unit08_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I am in the supermarket.",
+            "tokens": [
+              "bin",
+              "Ich",
+              "im",
+              "Supermarkt",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit08_vocab_015",
+              "unit08_vocab_014"
+            ]
+          },
+          "tags": [
+            "dative-location",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_08",
+          "lessonId": "unit08_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which dative form goes with \"der Supermarkt\" after \"in\"?",
+            "options": [
+              "im",
+              "am",
+              "in der",
+              "an der"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_014",
+              "unit08_vocab_015"
+            ]
+          },
+          "tags": [
+            "dative-location",
+            "gender-agreement"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_09",
+          "lessonId": "unit08_lesson_02",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___ Supermarkt.",
+            "promptEn": "I am in the supermarket.",
+            "correctAnswers": [
+              "im"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_014",
+              "unit08_vocab_015"
+            ]
+          },
+          "tags": [
+            "dative-location",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit08_lesson_02_ex_10",
+          "lessonId": "unit08_lesson_02",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die Bank ist an ___ Ecke.",
+            "promptEn": "The bank is at the corner.",
+            "correctAnswers": [
+              "der"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_019",
+              "unit08_vocab_010"
+            ]
+          },
+          "tags": [
+            "dative-location",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit08_lesson_03",
+      "unitId": "unit_08",
+      "order": 3,
+      "title": "Grammar B: Imperative — giving directions",
+      "type": "Grammar B",
+      "learningObjective": "Form and use the formal (Sie) imperative to give directions and instructions, and recognize the informal (du) imperative.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit08_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit08_lesson_03_ex_01",
+          "lessonId": "unit08_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Complete: Ich stehe ___.",
+            "options": [
+              "auf",
+              "an",
+              "ab",
+              "aus"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "unit06-recall",
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_02",
+          "lessonId": "unit08_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Complete: Die Schule fängt ___.",
+            "options": [
+              "an",
+              "auf",
+              "ab",
+              "aus"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_016"
+            ]
+          },
+          "tags": [
+            "unit06-recall",
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_03",
+          "lessonId": "unit08_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Gehen Sie!",
+                "right": "Go!",
+                "vocabRef": "unit08_vocab_026"
+              },
+              {
+                "left": "Biegen Sie ab!",
+                "right": "Turn!",
+                "vocabRef": "unit08_vocab_027"
+              },
+              {
+                "left": "Warten Sie!",
+                "right": "Wait!",
+                "vocabRef": "unit08_vocab_033"
+              },
+              {
+                "left": "Fragen Sie!",
+                "right": "Ask!",
+                "vocabRef": "unit08_vocab_035"
+              },
+              {
+                "left": "Kommen Sie!",
+                "right": "Come!",
+                "vocabRef": "unit01_vocab_027"
+              }
+            ]
+          },
+          "tags": [
+            "imperative"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_04",
+          "lessonId": "unit08_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "links",
+                "right": "left",
+                "vocabRef": "unit08_vocab_028"
+              },
+              {
+                "left": "rechts",
+                "right": "right",
+                "vocabRef": "unit08_vocab_029"
+              },
+              {
+                "left": "geradeaus",
+                "right": "straight ahead",
+                "vocabRef": "unit08_vocab_030"
+              },
+              {
+                "left": "dann",
+                "right": "then",
+                "vocabRef": "unit08_vocab_031"
+              },
+              {
+                "left": "die Kreuzung",
+                "right": "intersection",
+                "vocabRef": "unit08_vocab_032"
+              }
+            ]
+          },
+          "tags": [
+            "directions"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_05",
+          "lessonId": "unit08_lesson_03",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Platz\" mean?",
+            "options": [
+              "square / plaza",
+              "park",
+              "street",
+              "corner"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_034"
+            ]
+          },
+          "tags": [
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_06",
+          "lessonId": "unit08_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Go straight ahead!",
+            "tokens": [
+              "Sie",
+              "Gehen",
+              "geradeaus",
+              "!"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit08_vocab_026",
+              "unit08_vocab_030"
+            ]
+          },
+          "tags": [
+            "imperative",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_07",
+          "lessonId": "unit08_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Turn right!",
+            "tokens": [
+              "Sie",
+              "Biegen",
+              "rechts",
+              "ab",
+              "!"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit08_vocab_027",
+              "unit08_vocab_029"
+            ]
+          },
+          "tags": [
+            "imperative",
+            "separable-verb",
+            "word-order"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_08",
+          "lessonId": "unit08_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which is the correct informal command for \"wait\"?",
+            "options": [
+              "Warte!",
+              "Wartest!",
+              "Warten!",
+              "Wartet!"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_033"
+            ]
+          },
+          "tags": [
+            "imperative",
+            "recognition-only"
+          ],
+          "notes": "Informal du-imperative — recognition-only this unit, per the GrammarRule's note. Not drilled to production."
+        },
+        {
+          "id": "unit08_lesson_03_ex_09",
+          "lessonId": "unit08_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ Sie geradeaus!",
+            "promptEn": "Go straight ahead!",
+            "correctAnswers": [
+              "Gehen"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_026",
+              "unit08_vocab_030"
+            ]
+          },
+          "tags": [
+            "imperative",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit08_lesson_03_ex_10",
+          "lessonId": "unit08_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ Sie links ab!",
+            "promptEn": "Turn left!",
+            "correctAnswers": [
+              "Biegen"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_027",
+              "unit08_vocab_028"
+            ]
+          },
+          "tags": [
+            "imperative",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit08_lesson_04",
+      "unitId": "unit_08",
+      "order": 4,
+      "title": "Skills: Finding the Way (Reading) + Transport Vocabulary",
+      "type": "Skills",
+      "learningObjective": "Recognize transport/ticket vocabulary and comprehend a short written/spoken description of someone navigating a city.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit08_lesson_04_ex_01",
+          "lessonId": "unit08_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "geradeaus",
+            "options": [
+              "straight ahead",
+              "left",
+              "right",
+              "then"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_030"
+            ]
+          },
+          "tags": [
+            "directions",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_02",
+          "lessonId": "unit08_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Gehen Sie links!",
+            "options": [
+              "Go left!",
+              "Go right!",
+              "Go straight!",
+              "Wait here!"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_026",
+              "unit08_vocab_028"
+            ]
+          },
+          "tags": [
+            "imperative",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_03",
+          "lessonId": "unit08_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Fahrkarte",
+                "right": "(transport) ticket",
+                "vocabRef": "unit08_vocab_036"
+              },
+              {
+                "left": "der Fahrplan",
+                "right": "timetable / schedule",
+                "vocabRef": "unit08_vocab_037"
+              },
+              {
+                "left": "einsteigen",
+                "right": "to get on / board",
+                "vocabRef": "unit08_vocab_038"
+              },
+              {
+                "left": "aussteigen",
+                "right": "to get off",
+                "vocabRef": "unit08_vocab_039"
+              },
+              {
+                "left": "umsteigen",
+                "right": "to change / transfer",
+                "vocabRef": "unit08_vocab_040"
+              }
+            ]
+          },
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_04",
+          "lessonId": "unit08_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Doppelzimmer",
+                "right": "double room",
+                "vocabRef": "unit08_vocab_043"
+              },
+              {
+                "left": "das Einzelzimmer",
+                "right": "single room",
+                "vocabRef": "unit08_vocab_044"
+              },
+              {
+                "left": "die Rezeption",
+                "right": "reception",
+                "vocabRef": "unit08_vocab_045"
+              },
+              {
+                "left": "der Koffer",
+                "right": "suitcase",
+                "vocabRef": "unit08_vocab_046"
+              },
+              {
+                "left": "das Gepäck",
+                "right": "luggage",
+                "vocabRef": "unit08_vocab_047"
+              }
+            ]
+          },
+          "tags": [
+            "hotel",
+            "travel"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_05",
+          "lessonId": "unit08_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Flugzeug",
+                "right": "airplane",
+                "vocabRef": "unit08_vocab_048"
+              },
+              {
+                "left": "das Ticket",
+                "right": "ticket",
+                "vocabRef": "unit08_vocab_049"
+              },
+              {
+                "left": "der Abflug",
+                "right": "departure",
+                "vocabRef": "unit08_vocab_050"
+              },
+              {
+                "left": "abfliegen",
+                "right": "to depart (by plane)",
+                "vocabRef": "unit08_vocab_051"
+              },
+              {
+                "left": "das Reisebüro",
+                "right": "travel agency",
+                "vocabRef": "unit08_vocab_052"
+              }
+            ]
+          },
+          "tags": [
+            "travel",
+            "air-travel"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_06",
+          "lessonId": "unit08_lesson_04",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Bahnsteig",
+                "right": "platform",
+                "vocabRef": "unit08_vocab_053"
+              },
+              {
+                "left": "das Gleis",
+                "right": "track",
+                "vocabRef": "unit08_vocab_054"
+              },
+              {
+                "left": "der Schalter",
+                "right": "counter",
+                "vocabRef": "unit08_vocab_055"
+              },
+              {
+                "left": "die Autobahn",
+                "right": "highway",
+                "vocabRef": "unit08_vocab_056"
+              }
+            ]
+          },
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_07",
+          "lessonId": "unit08_lesson_04",
+          "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die S-Bahn",
+                "right": "suburban train",
+                "vocabRef": "unit08_vocab_057"
+              },
+              {
+                "left": "die Straßenbahn",
+                "right": "tram",
+                "vocabRef": "unit08_vocab_058"
+              }
+            ]
+          },
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_08",
+          "lessonId": "unit08_lesson_04",
+          "order": 8,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Flughafen\" mean?",
+            "options": [
+              "airport",
+              "train station",
+              "bus stop",
+              "bridge"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_041"
+            ]
+          },
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_09",
+          "lessonId": "unit08_lesson_04",
+          "order": 9,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"ankommen\" mean?",
+            "options": [
+              "to arrive",
+              "to depart",
+              "to wait",
+              "to board"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_042"
+            ]
+          },
+          "tags": [
+            "transport"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_10",
+          "lessonId": "unit08_lesson_04",
+          "order": 10,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Anna. Ich bin in der Stadt. Wo ist der Bahnhof, bitte? Der Bahnhof ist an der Ecke. Ich gehe geradeaus und dann links. Ich bin am Bahnhof. Ich habe eine Fahrkarte. Der Zug kommt. Ich steige ein. Der Zug ist gut!",
+            "wordCount": 44,
+            "questions": [
+              {
+                "promptEn": "Where is Anna?",
+                "options": [
+                  "In the city",
+                  "At home",
+                  "At school",
+                  "In the shop"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Where is the train station?",
+                "options": [
+                  "At the corner",
+                  "Far away",
+                  "Next to the bank",
+                  "Behind the church"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does Anna have?",
+                "options": [
+                  "A ticket",
+                  "A timetable",
+                  "Money",
+                  "A bag"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does she do when the train comes?",
+                "options": [
+                  "She gets on",
+                  "She gets off",
+                  "She waits",
+                  "She runs"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_11",
+          "lessonId": "unit08_lesson_04",
+          "order": 11,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich steige ein.",
+            "options": [
+              "I get on.",
+              "I get off.",
+              "I transfer.",
+              "I arrive."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_038"
+            ]
+          },
+          "tags": [
+            "transport",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_12",
+          "lessonId": "unit08_lesson_04",
+          "order": 12,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, where is the train station?",
+            "options": [
+              "At the corner",
+              "Far away",
+              "At the airport",
+              "Near the bank"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_003",
+              "unit08_vocab_010"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_13",
+          "lessonId": "unit08_lesson_04",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ in den Zug.",
+            "promptEn": "I get on the train.",
+            "correctAnswers": [
+              "steige ein"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_038",
+              "unit08_vocab_006"
+            ]
+          },
+          "tags": [
+            "transport",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit08_lesson_04_ex_14",
+          "lessonId": "unit08_lesson_04",
+          "order": 14,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Der Zug ___ an.",
+            "promptEn": "The train arrives.",
+            "correctAnswers": [
+              "kommt"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_042",
+              "unit08_vocab_006"
+            ]
+          },
+          "tags": [
+            "transport",
+            "retrieval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit08_lesson_05",
+      "unitId": "unit_08",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences asking for and giving directions, and demonstrate mastery of all Unit 8 vocab and grammar to pass the unit gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit08_grammar_001",
+        "unit08_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit08_lesson_05_ex_01",
+          "lessonId": "unit08_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"corner\"?",
+            "options": [
+              "die Ecke",
+              "die Brücke",
+              "die Kreuzung",
+              "der Platz"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_010"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "city"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_02",
+          "lessonId": "unit08_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which preposition means \"on\" (a horizontal surface)?",
+            "options": [
+              "auf",
+              "an",
+              "in",
+              "dann"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_017"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "dative-location"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_03",
+          "lessonId": "unit08_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Stadt",
+                "right": "city",
+                "vocabRef": "unit08_vocab_001"
+              },
+              {
+                "left": "an",
+                "right": "at / on",
+                "vocabRef": "unit08_vocab_016"
+              },
+              {
+                "left": "gehen",
+                "right": "to go",
+                "vocabRef": "unit08_vocab_026"
+              },
+              {
+                "left": "die Fahrkarte",
+                "right": "ticket",
+                "vocabRef": "unit08_vocab_036"
+              },
+              {
+                "left": "geradeaus",
+                "right": "straight ahead",
+                "vocabRef": "unit08_vocab_030"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_04",
+          "lessonId": "unit08_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: The train station is at the corner.",
+            "tokens": [
+              "ist",
+              "Der",
+              "Bahnhof",
+              "an",
+              "der",
+              "Ecke",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              2,
+              0,
+              3,
+              4,
+              5,
+              6
+            ],
+            "vocabRefs": [
+              "unit08_vocab_003",
+              "unit08_vocab_016",
+              "unit08_vocab_010"
+            ]
+          },
+          "tags": [
+            "production",
+            "dative-location"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_05",
+          "lessonId": "unit08_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Go straight ahead.",
+            "tokens": [
+              "Sie",
+              "Gehen",
+              "geradeaus",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit08_vocab_026",
+              "unit08_vocab_030"
+            ]
+          },
+          "tags": [
+            "production",
+            "imperative"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_06",
+          "lessonId": "unit08_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I get on the bus.",
+            "tokens": [
+              "steige",
+              "Ich",
+              "in",
+              "den",
+              "Bus",
+              "ein",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "vocabRefs": [
+              "unit08_vocab_038",
+              "unit08_vocab_005"
+            ]
+          },
+          "tags": [
+            "production",
+            "separable-verb",
+            "fixed-phrase-accusative-direction"
+          ],
+          "notes": "\"in den Bus\" uses accusative for the direction-of-motion sense of 'in' (a Wechselpräposition rule outside this unit's narrowly-scoped dative-location GrammarRule). Treated as a fixed productive collocation with 'einsteigen', not cold-taught case grammar — flagged as a judgment call, consistent with the locked unit-08 spec's own Lesson 5 example sentence."
+        },
+        {
+          "id": "unit08_lesson_05_ex_07",
+          "lessonId": "unit08_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich bin am Bahnhof.",
+            "options": [
+              "I am at the train station.",
+              "I am at the bank.",
+              "I am in the city.",
+              "I am at the airport."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit08_vocab_003",
+              "unit08_vocab_016"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_08",
+          "lessonId": "unit08_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Gehen Sie geradeaus.",
+            "correctAnswers": [
+              "Gehen Sie geradeaus",
+              "Gehen Sie geradeaus."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_09",
+          "lessonId": "unit08_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Die Bank ist an der Ecke.",
+            "correctAnswers": [
+              "Die Bank ist an der Ecke",
+              "Die Bank ist an der Ecke."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_10",
+          "lessonId": "unit08_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___ Supermarkt.",
+            "promptEn": "I am in the supermarket.",
+            "correctAnswers": [
+              "im"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_014",
+              "unit08_vocab_015"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit08_lesson_05_ex_11",
+          "lessonId": "unit08_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ Sie rechts ab!",
+            "promptEn": "Turn right!",
+            "correctAnswers": [
+              "Biegen"
+            ],
+            "vocabRefs": [
+              "unit08_vocab_027",
+              "unit08_vocab_029"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit08_quiz",
+    "unitId": "unit_08",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit08_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "city_vocab",
+        "remediationSourceLessonId": "unit08_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"der Bahnhof\" mean?",
+          "options": [
+            "train station",
+            "bus stop",
+            "airport",
+            "bridge"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit08_vocab_003"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "city_vocab",
+        "remediationSourceLessonId": "unit08_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"die Kirche\" mean?",
+          "options": [
+            "church",
+            "bank",
+            "post office",
+            "hotel"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit08_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "dative_location",
+        "remediationSourceLessonId": "unit08_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich bin ___ Supermarkt.",
+          "promptEn": "I am in the supermarket.",
+          "correctAnswers": [
+            "im"
+          ],
+          "vocabRefs": [
+            "unit08_vocab_014",
+            "unit08_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "dative_location",
+        "remediationSourceLessonId": "unit08_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form goes with \"die Ecke\" after \"an\"?",
+          "options": [
+            "der",
+            "dem",
+            "die",
+            "das"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit08_vocab_010",
+            "unit08_vocab_016"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_05",
+        "order": 5,
+        "type": "tap_to_build",
+        "objectiveTag": "dative_location",
+        "remediationSourceLessonId": "unit08_lesson_02",
+        "payload": {
+          "promptEn": "Build: The bank is at the corner.",
+          "tokens": [
+            "ist",
+            "Die",
+            "Bank",
+            "an",
+            "der",
+            "Ecke",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            2,
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "vocabRefs": [
+            "unit08_vocab_019",
+            "unit08_vocab_016",
+            "unit08_vocab_010"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "dative_location",
+        "remediationSourceLessonId": "unit08_lesson_02",
+        "payload": {
+          "sentenceDe": "Wir sind ___ Bahnhof.",
+          "promptEn": "We are at the train station.",
+          "correctAnswers": [
+            "am"
+          ],
+          "vocabRefs": [
+            "unit08_vocab_003",
+            "unit08_vocab_016"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "imperative_formal",
+        "remediationSourceLessonId": "unit08_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which is the correct formal command for \"go straight ahead\"?",
+          "options": [
+            "Gehen Sie geradeaus!",
+            "Geht geradeaus!",
+            "Gehst du geradeaus!",
+            "Gehen geradeaus!"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit08_vocab_026",
+            "unit08_vocab_030"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_08",
+        "order": 8,
+        "type": "tap_to_build",
+        "objectiveTag": "imperative_formal",
+        "remediationSourceLessonId": "unit08_lesson_03",
+        "payload": {
+          "promptEn": "Build: Turn right!",
+          "tokens": [
+            "Sie",
+            "Biegen",
+            "rechts",
+            "ab",
+            "!"
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit08_vocab_027",
+            "unit08_vocab_029"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_09",
+        "order": 9,
+        "type": "fill_in_blank",
+        "objectiveTag": "imperative_formal",
+        "remediationSourceLessonId": "unit08_lesson_03",
+        "payload": {
+          "sentenceDe": "___ Sie hier!",
+          "promptEn": "Wait here!",
+          "correctAnswers": [
+            "Warten"
+          ],
+          "vocabRefs": [
+            "unit08_vocab_033",
+            "unit08_vocab_022"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_10",
+        "order": 10,
+        "type": "multiple_choice",
+        "objectiveTag": "imperative_informal_recognition",
+        "remediationSourceLessonId": "unit08_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which is the correct informal command for \"go\"?",
+          "options": [
+            "Geh!",
+            "Gehst!",
+            "Gehen!",
+            "Geht!"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit08_vocab_026"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_11",
+        "order": 11,
+        "type": "listen_and_select",
+        "objectiveTag": "transport_vocab",
+        "remediationSourceLessonId": "unit08_lesson_04",
+        "payload": {
+          "ttsText": "Ich steige um.",
+          "options": [
+            "I transfer.",
+            "I get on.",
+            "I get off.",
+            "I arrive."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit08_vocab_040"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_7_interleave",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"haben\" goes with \"wir\"?",
+          "options": [
+            "haben",
+            "habe",
+            "hast",
+            "hat"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit08_quiz_ex_13",
+        "order": 13,
+        "type": "listen_and_select",
+        "objectiveTag": "unit1_7_interleave",
+        "remediationSourceLessonId": "unit07_lesson_02",
+        "payload": {
+          "ttsText": "Ich möchte einen Kaffee.",
+          "options": [
+            "I would like a coffee.",
+            "I like coffee.",
+            "I have a coffee.",
+            "I need a coffee."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit07_vocab_015",
+            "unit07_vocab_006"
+          ]
+        }
+      }
+    ]
+  }
+}

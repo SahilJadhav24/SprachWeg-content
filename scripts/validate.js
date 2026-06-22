@@ -278,10 +278,64 @@ function validateUnitFile(relPath, vocabIds, grammarIds) {
 }
 
 // ---------------------------------------------------------------------------
+// Cross-unit i+1 / forward-reference check (SW-BUG-011)
+//
+// Walks every exercise + unitQuiz item across all units in true curriculum
+// order (unit.order, then lesson.order, then exercise.order; each unit's
+// unitQuiz appended after its own Lesson 5) and flags any vocabRef whose
+// FIRST-EVER appearance in that stream is a Produce-phase exercise or a
+// unitQuiz item — i.e. a word tested for recall/cold-quizzed before any
+// Activate/Present/Practice exposure exists for it anywhere. Items flagged
+// `fixedPhrase: true` (lesson-rules.md §5 convention) are exempt — that's a
+// deliberate authoring call, not a gap.
+// ---------------------------------------------------------------------------
+
+function checkForwardReferences(units, vocabItemsById) {
+  const sorted = [...units].sort((a, b) => (a.data.unit.order || 0) - (b.data.unit.order || 0));
+  const firstSeen = new Map(); // vocabId -> { ctx, isCold }
+
+  function record(vid, ctx, isTeachingPhase) {
+    if (firstSeen.has(vid)) return;
+    firstSeen.set(vid, { ctx, isCold: !isTeachingPhase });
+  }
+
+  function vocabRefsOf(payload) {
+    if (!payload) return [];
+    if (Array.isArray(payload.vocabRefs)) return payload.vocabRefs;
+    if (Array.isArray(payload.pairs)) return payload.pairs.map(p => p.vocabRef).filter(Boolean);
+    return [];
+  }
+
+  sorted.forEach(({ relPath, data }) => {
+    const lessons = [...(data.lessons || [])].sort((a, b) => a.order - b.order);
+    lessons.forEach(lesson => {
+      const exercises = [...(lesson.exercises || [])].sort((a, b) => a.order - b.order);
+      exercises.forEach(ex => {
+        const isTeachingPhase = ex.phase === 'Activate' || ex.phase === 'Present' || ex.phase === 'Practice';
+        vocabRefsOf(ex.payload).forEach(vid => record(vid, `${relPath} ${ex.id} (phase ${ex.phase})`, isTeachingPhase));
+      });
+    });
+    if (data.unitQuiz && Array.isArray(data.unitQuiz.items)) {
+      const items = [...data.unitQuiz.items].sort((a, b) => a.order - b.order);
+      items.forEach(item => {
+        vocabRefsOf(item.payload).forEach(vid => record(vid, `${relPath} unitQuiz ${item.id}`, false));
+      });
+    }
+  });
+
+  firstSeen.forEach(({ ctx, isCold }, vid) => {
+    if (!isCold) return;
+    const vocabItem = vocabItemsById.get(vid);
+    if (vocabItem && vocabItem.fixedPhrase === true) return;
+    fail(`forward-reference: vocabRef "${vid}" first appears at ${ctx} — no prior Activate/Present/Practice exposure anywhere in the curriculum (tag the VocabularyItem fixedPhrase:true if this is deliberate, per lesson-rules.md §5)`);
+  });
+}
+
+// ---------------------------------------------------------------------------
 // Vocabulary / grammar file validation
 // ---------------------------------------------------------------------------
 
-function validateVocabFile(relPath) {
+function validateVocabFile(relPath, vocabItemsById) {
   const data = readJson(relPath);
   if (!data) return new Set();
   const ids = new Set();
@@ -294,6 +348,7 @@ function validateVocabFile(relPath) {
     if (!/^unit\d{2}_vocab_\d{3}$/.test(item.id || '')) fail(`${ctx}: id does not match unitNN_vocab_NNN`);
     if (ids.has(item.id)) fail(`${ctx}: duplicate vocab id`);
     ids.add(item.id);
+    if (vocabItemsById) vocabItemsById.set(item.id, item);
   });
   return ids;
 }
@@ -350,8 +405,9 @@ function main() {
     : [];
 
   let vocabIds = new Set();
+  const vocabItemsById = new Map();
   vocabFiles.forEach(f => {
-    const ids = validateVocabFile(`content/vocabulary/${f}`);
+    const ids = validateVocabFile(`content/vocabulary/${f}`, vocabItemsById);
     ids.forEach(id => vocabIds.add(id));
   });
 
@@ -361,7 +417,15 @@ function main() {
     ids.forEach(id => grammarIds.add(id));
   });
 
-  unitFiles.forEach(f => validateUnitFile(`content/units/${f}`, vocabIds, grammarIds));
+  const units = [];
+  unitFiles.forEach(f => {
+    const relPath = `content/units/${f}`;
+    validateUnitFile(relPath, vocabIds, grammarIds);
+    const data = readJson(relPath);
+    if (data && data.unit && Array.isArray(data.lessons)) units.push({ relPath, data });
+  });
+
+  checkForwardReferences(units, vocabItemsById);
 
   validateVersionFile();
 

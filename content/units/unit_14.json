@@ -1,0 +1,2138 @@
+{
+  "unit": {
+    "id": "unit_14",
+    "level": "A1",
+    "order": 14,
+    "title": "Final Essentials",
+    "description": "Close out the remaining high-frequency gaps against the official Goethe A1 Wortliste: travel and communication vocabulary, reflexive verbs (a genuinely new but simple grammar point), three more determiner stems and two connectors/prepositions, and work/personal-identity vocabulary for forms and conversation.",
+    "grammarFocus": [
+      "Reflexive verbs and pronouns (mich, dich, sich, uns, euch) — fully drilled to production, reusing Unit 9's accusative pronoun table",
+      "Determiner stems (letzt-, nächst-, meist-) — receptive recognition only, extending Unit 13's determiner-stem pattern",
+      "denn as a 4th coordinating conjunction (production); zwischen, daneben as two more prepositions"
+    ],
+    "vocabFocus": [
+      "travel and communication vocabulary",
+      "separable 'mit-' verbs and other high-frequency everyday verbs",
+      "reflexive verbs",
+      "work and profession vocabulary",
+      "personal-identity and forms vocabulary"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit14_lesson_01",
+      "unitId": "unit_14",
+      "order": 1,
+      "title": "Vocabulary: Getting Around & Staying in Touch",
+      "type": "Vocabulary",
+      "learningObjective": "Recognize and recall everyday travel, communication, and high-frequency verb vocabulary that didn't fit any earlier unit's theme.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit14_lesson_01_ex_01",
+          "lessonId": "unit14_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"schnell\" mean?",
+            "options": [
+              "fast",
+              "slow",
+              "important",
+              "correct"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_042"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_02",
+          "lessonId": "unit14_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"jetzt\" mean?",
+            "options": [
+              "now",
+              "later",
+              "already",
+              "still"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_053"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_03",
+          "lessonId": "unit14_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "abfahren",
+                "right": "to depart",
+                "vocabRef": "unit14_vocab_001"
+              },
+              {
+                "left": "die Abfahrt",
+                "right": "the departure",
+                "vocabRef": "unit14_vocab_002"
+              },
+              {
+                "left": "die Ankunft",
+                "right": "the arrival",
+                "vocabRef": "unit14_vocab_003"
+              },
+              {
+                "left": "der Automat",
+                "right": "the (vending/ticket) machine",
+                "vocabRef": "unit14_vocab_004"
+              },
+              {
+                "left": "der Aufzug",
+                "right": "the elevator",
+                "vocabRef": "unit14_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "travel"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_04",
+          "lessonId": "unit14_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Ausgang",
+                "right": "the exit",
+                "vocabRef": "unit14_vocab_006"
+              },
+              {
+                "left": "der Eingang",
+                "right": "the entrance",
+                "vocabRef": "unit14_vocab_007"
+              },
+              {
+                "left": "die Auskunft",
+                "right": "information (desk)",
+                "vocabRef": "unit14_vocab_008"
+              },
+              {
+                "left": "der Ausweis",
+                "right": "the ID card",
+                "vocabRef": "unit14_vocab_009"
+              },
+              {
+                "left": "übernachten",
+                "right": "to stay overnight",
+                "vocabRef": "unit14_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "travel"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_05",
+          "lessonId": "unit14_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "anrufen",
+                "right": "to call (phone)",
+                "vocabRef": "unit14_vocab_012"
+              },
+              {
+                "left": "der Anruf",
+                "right": "the phone call",
+                "vocabRef": "unit14_vocab_013"
+              },
+              {
+                "left": "antworten",
+                "right": "to answer",
+                "vocabRef": "unit14_vocab_014"
+              },
+              {
+                "left": "die Adresse",
+                "right": "the address",
+                "vocabRef": "unit14_vocab_015"
+              },
+              {
+                "left": "die Nummer",
+                "right": "the number",
+                "vocabRef": "unit14_vocab_016"
+              }
+            ]
+          },
+          "tags": [
+            "communication"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_06",
+          "lessonId": "unit14_lesson_01",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "schicken",
+                "right": "to send",
+                "vocabRef": "unit14_vocab_017"
+              },
+              {
+                "left": "telefonieren",
+                "right": "to talk on the phone",
+                "vocabRef": "unit14_vocab_018"
+              },
+              {
+                "left": "mitbringen",
+                "right": "to bring along",
+                "vocabRef": "unit14_vocab_019"
+              },
+              {
+                "left": "mitkommen",
+                "right": "to come along",
+                "vocabRef": "unit14_vocab_020"
+              },
+              {
+                "left": "mitnehmen",
+                "right": "to take along",
+                "vocabRef": "unit14_vocab_021"
+              }
+            ]
+          },
+          "tags": [
+            "communication",
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_07",
+          "lessonId": "unit14_lesson_01",
+          "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "kennenlernen",
+                "right": "to get to know / meet",
+                "vocabRef": "unit14_vocab_022"
+              },
+              {
+                "left": "umziehen",
+                "right": "to move (house)",
+                "vocabRef": "unit14_vocab_023"
+              },
+              {
+                "left": "tun",
+                "right": "to do",
+                "vocabRef": "unit14_vocab_024"
+              },
+              {
+                "left": "lachen",
+                "right": "to laugh",
+                "vocabRef": "unit14_vocab_025"
+              },
+              {
+                "left": "weiter",
+                "right": "further / on",
+                "vocabRef": "unit14_vocab_026"
+              }
+            ]
+          },
+          "tags": [
+            "everyday-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_08",
+          "lessonId": "unit14_lesson_01",
+          "order": 8,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"willkommen\" mean?",
+            "options": [
+              "welcome",
+              "goodbye",
+              "please",
+              "thanks"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_011"
+            ]
+          },
+          "tags": [
+            "everyday-words"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_09",
+          "lessonId": "unit14_lesson_01",
+          "order": 9,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"mehr\" mean?",
+            "options": [
+              "more",
+              "less",
+              "only",
+              "again"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_027"
+            ]
+          },
+          "tags": [
+            "everyday-words"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_10",
+          "lessonId": "unit14_lesson_01",
+          "order": 10,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"nur\" mean?",
+            "options": [
+              "only",
+              "more",
+              "never",
+              "always"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_028"
+            ]
+          },
+          "tags": [
+            "everyday-words"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_11",
+          "lessonId": "unit14_lesson_01",
+          "order": 11,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"suchen\" mean?",
+            "options": [
+              "to look for / search",
+              "to find",
+              "to send",
+              "to bring along"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_029"
+            ]
+          },
+          "tags": [
+            "everyday-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_12",
+          "lessonId": "unit14_lesson_01",
+          "order": 12,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"to call (on the phone)\"?",
+            "options": [
+              "anrufen",
+              "antworten",
+              "schicken",
+              "telefonieren"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_012"
+            ]
+          },
+          "tags": [
+            "communication"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_13",
+          "lessonId": "unit14_lesson_01",
+          "order": 13,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"address\"?",
+            "options": [
+              "die Nummer",
+              "die Adresse",
+              "der Ausweis",
+              "die Auskunft"
+            ],
+            "correctIndex": 1,
+            "vocabRefs": [
+              "unit14_vocab_015"
+            ]
+          },
+          "tags": [
+            "communication"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_14",
+          "lessonId": "unit14_lesson_01",
+          "order": 14,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"to bring along\"?",
+            "options": [
+              "mitnehmen",
+              "mitkommen",
+              "mitbringen",
+              "umziehen"
+            ],
+            "correctIndex": 2,
+            "vocabRefs": [
+              "unit14_vocab_019"
+            ]
+          },
+          "tags": [
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_15",
+          "lessonId": "unit14_lesson_01",
+          "order": 15,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Adresse",
+            "options": [
+              "the address",
+              "the number",
+              "the ID card",
+              "information"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_015"
+            ]
+          },
+          "tags": [
+            "communication"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_16",
+          "lessonId": "unit14_lesson_01",
+          "order": 16,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Ausweis",
+            "options": [
+              "the elevator",
+              "the exit",
+              "the ID card",
+              "the entrance"
+            ],
+            "correctIndex": 2,
+            "vocabRefs": [
+              "unit14_vocab_009"
+            ]
+          },
+          "tags": [
+            "travel"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_17",
+          "lessonId": "unit14_lesson_01",
+          "order": 17,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wie ist deine ___?",
+            "promptEn": "What's your address?",
+            "correctAnswers": [
+              "Adresse",
+              "adresse"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_015"
+            ]
+          },
+          "tags": [
+            "communication"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_18",
+          "lessonId": "unit14_lesson_01",
+          "order": 18,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich rufe meinen Freund ___.",
+            "promptEn": "I'm calling my friend.",
+            "correctAnswers": [
+              "an"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_012"
+            ]
+          },
+          "tags": [
+            "separable-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_01_ex_19",
+          "lessonId": "unit14_lesson_01",
+          "order": 19,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wann ist die ___ des Zuges?",
+            "promptEn": "When is the train's departure?",
+            "correctAnswers": [
+              "Abfahrt",
+              "abfahrt"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_002"
+            ]
+          },
+          "tags": [
+            "travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit14_lesson_02",
+      "unitId": "unit_14",
+      "order": 2,
+      "title": "Grammar A: Reflexive Verbs",
+      "type": "Grammar A",
+      "learningObjective": "Recognize and produce reflexive pronouns (mich, dich, sich, uns, euch) with common reflexive verbs.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit14_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit14_lesson_02_ex_01",
+          "lessonId": "unit14_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"anziehen\" mean?",
+            "options": [
+              "to put on / wear",
+              "to take off",
+              "to wash",
+              "to register"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit09_vocab_034"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_02",
+          "lessonId": "unit14_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"kein\" mean?",
+            "options": [
+              "no / not a",
+              "every",
+              "the",
+              "this"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit09_vocab_020"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_03",
+          "lessonId": "unit14_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sich\" mean in \"Er freut sich\"?",
+            "options": [
+              "himself / oneself",
+              "him",
+              "his",
+              "he"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_030"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_04",
+          "lessonId": "unit14_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "sich anmelden",
+                "right": "to register (oneself)",
+                "vocabRef": "unit14_vocab_031"
+              },
+              {
+                "left": "sich ausziehen",
+                "right": "to undress (oneself)",
+                "vocabRef": "unit14_vocab_032"
+              },
+              {
+                "left": "sich freuen",
+                "right": "to be happy / glad",
+                "vocabRef": "unit14_vocab_033"
+              },
+              {
+                "left": "sich kümmern",
+                "right": "to take care (of)",
+                "vocabRef": "unit14_vocab_034"
+              },
+              {
+                "left": "sich treffen",
+                "right": "to meet (each other)",
+                "vocabRef": "unit14_vocab_035"
+              }
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_05",
+          "lessonId": "unit14_lesson_02",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sich vorstellen\" mean?",
+            "options": [
+              "to introduce oneself",
+              "to wash oneself",
+              "to take care of",
+              "to meet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_036"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_06",
+          "lessonId": "unit14_lesson_02",
+          "order": 6,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sich waschen\" mean?",
+            "options": [
+              "to wash oneself",
+              "to get dressed",
+              "to laugh",
+              "to send"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_037"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_07",
+          "lessonId": "unit14_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I'm very happy.",
+            "tokens": [
+              "Ich",
+              "freue",
+              "mich",
+              "sehr",
+              "."
+            ],
+            "correctOrder": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit14_vocab_033"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_08",
+          "lessonId": "unit14_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: We're meeting at the train station.",
+            "tokens": [
+              "Wir",
+              "treffen",
+              "uns",
+              "am",
+              "Bahnhof",
+              "."
+            ],
+            "correctOrder": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit14_vocab_035"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_09",
+          "lessonId": "unit14_lesson_02",
+          "order": 9,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: May I introduce myself?",
+            "tokens": [
+              "Darf",
+              "ich",
+              "mich",
+              "vorstellen",
+              "?"
+            ],
+            "correctOrder": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit14_vocab_036"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_10",
+          "lessonId": "unit14_lesson_02",
+          "order": 10,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"to take care of\"?",
+            "options": [
+              "sich kümmern",
+              "sich freuen",
+              "sich treffen",
+              "sich waschen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_034"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_11",
+          "lessonId": "unit14_lesson_02",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich wasche ___ jeden Morgen.",
+            "promptEn": "I wash myself every morning.",
+            "correctAnswers": [
+              "mich"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_037"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_12",
+          "lessonId": "unit14_lesson_02",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Er freut ___ sehr.",
+            "promptEn": "He is very happy.",
+            "correctAnswers": [
+              "sich"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_033"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_02_ex_13",
+          "lessonId": "unit14_lesson_02",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir treffen ___ am Bahnhof.",
+            "promptEn": "We're meeting at the train station.",
+            "correctAnswers": [
+              "uns"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_035"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit14_lesson_03",
+      "unitId": "unit_14",
+      "order": 3,
+      "title": "Grammar B: Finishing Touches — Determiners & Connectors",
+      "type": "Grammar B",
+      "learningObjective": "Recognize three more determiner stems (letzt-, nächst-, meist-) and produce the connector denn and two more prepositions (zwischen, daneben).",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit14_grammar_002"
+      ],
+      "exercises": [
+        {
+          "id": "unit14_lesson_03_ex_01",
+          "lessonId": "unit14_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"welche\" mean (recognition only)?",
+            "options": [
+              "which",
+              "every / each",
+              "this",
+              "all"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_037"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_02",
+          "lessonId": "unit14_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"jeder\" mean (recognition only)?",
+            "options": [
+              "every / each",
+              "which",
+              "this",
+              "other"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit13_vocab_038"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_03",
+          "lessonId": "unit14_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "letzte",
+                "right": "last",
+                "vocabRef": "unit14_vocab_038"
+              },
+              {
+                "left": "nächste",
+                "right": "next",
+                "vocabRef": "unit14_vocab_039"
+              },
+              {
+                "left": "die meisten",
+                "right": "most",
+                "vocabRef": "unit14_vocab_040"
+              },
+              {
+                "left": "denn",
+                "right": "because / for",
+                "vocabRef": "unit14_vocab_041"
+              },
+              {
+                "left": "zwischen",
+                "right": "between",
+                "vocabRef": "unit14_vocab_042"
+              }
+            ]
+          },
+          "tags": [
+            "determiners",
+            "connectors"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_04",
+          "lessonId": "unit14_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"daneben\" mean?",
+            "options": [
+              "next to it",
+              "far away",
+              "in front",
+              "behind"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_043"
+            ]
+          },
+          "tags": [
+            "prepositions"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_05",
+          "lessonId": "unit14_lesson_03",
+          "order": 5,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"because / for\"?",
+            "options": [
+              "denn",
+              "und",
+              "oder",
+              "aber"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_041"
+            ]
+          },
+          "tags": [
+            "connectors"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_06",
+          "lessonId": "unit14_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "zwischen",
+            "options": [
+              "between",
+              "next to it",
+              "last",
+              "next"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_042"
+            ]
+          },
+          "tags": [
+            "prepositions"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_07",
+          "lessonId": "unit14_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die meisten Leute\" mean?",
+            "options": [
+              "most people",
+              "the last people",
+              "the next people",
+              "people between"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_040"
+            ]
+          },
+          "tags": [
+            "determiners"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_08",
+          "lessonId": "unit14_lesson_03",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bleibe zu Hause, ___ ich bin krank.",
+            "promptEn": "I'm staying home because I'm sick.",
+            "correctAnswers": [
+              "denn"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_041"
+            ]
+          },
+          "tags": [
+            "connectors"
+          ]
+        },
+        {
+          "id": "unit14_lesson_03_ex_09",
+          "lessonId": "unit14_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die Bäckerei ist ___.",
+            "promptEn": "The bakery is next to it.",
+            "correctAnswers": [
+              "daneben"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_043"
+            ]
+          },
+          "tags": [
+            "prepositions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit14_lesson_04",
+      "unitId": "unit_14",
+      "order": 4,
+      "title": "Skills: Work, Identity & Forms",
+      "type": "Skills",
+      "learningObjective": "Recognize work, personal-identity, and forms vocabulary, and comprehend a short passage tying the unit's content together.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit14_lesson_04_ex_01",
+          "lessonId": "unit14_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Adresse",
+            "options": [
+              "the address",
+              "the number",
+              "the elevator",
+              "the exit"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_015"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_02",
+          "lessonId": "unit14_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "sich treffen",
+            "options": [
+              "to meet (each other)",
+              "to wash oneself",
+              "to register",
+              "to introduce oneself"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_035"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_03",
+          "lessonId": "unit14_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Beruf",
+                "right": "profession / job",
+                "vocabRef": "unit14_vocab_044"
+              },
+              {
+                "left": "der Job",
+                "right": "job",
+                "vocabRef": "unit14_vocab_045"
+              },
+              {
+                "left": "der Arbeitsplatz",
+                "right": "workplace",
+                "vocabRef": "unit14_vocab_046"
+              },
+              {
+                "left": "arbeitslos",
+                "right": "unemployed",
+                "vocabRef": "unit14_vocab_047"
+              },
+              {
+                "left": "das Praktikum",
+                "right": "internship",
+                "vocabRef": "unit14_vocab_048"
+              }
+            ]
+          },
+          "tags": [
+            "work"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_04",
+          "lessonId": "unit14_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "selbstständig",
+                "right": "self-employed",
+                "vocabRef": "unit14_vocab_049"
+              },
+              {
+                "left": "der Familienname",
+                "right": "family name / surname",
+                "vocabRef": "unit14_vocab_050"
+              },
+              {
+                "left": "der Familienstand",
+                "right": "marital status",
+                "vocabRef": "unit14_vocab_051"
+              },
+              {
+                "left": "der Vorname",
+                "right": "first name",
+                "vocabRef": "unit14_vocab_052"
+              },
+              {
+                "left": "geboren",
+                "right": "born",
+                "vocabRef": "unit14_vocab_053"
+              }
+            ]
+          },
+          "tags": [
+            "identity",
+            "forms"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_05",
+          "lessonId": "unit14_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"männlich\" mean?",
+            "options": [
+              "male",
+              "female",
+              "adult",
+              "teenager"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_054"
+            ]
+          },
+          "tags": [
+            "identity"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_06",
+          "lessonId": "unit14_lesson_04",
+          "order": 6,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"weiblich\" mean?",
+            "options": [
+              "female",
+              "male",
+              "born",
+              "young"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_055"
+            ]
+          },
+          "tags": [
+            "identity"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_07",
+          "lessonId": "unit14_lesson_04",
+          "order": 7,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Erwachsene\" mean?",
+            "options": [
+              "the adult",
+              "the teenager",
+              "the job",
+              "the profession"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_056"
+            ]
+          },
+          "tags": [
+            "identity"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_08",
+          "lessonId": "unit14_lesson_04",
+          "order": 8,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Jugendliche\" mean?",
+            "options": [
+              "the teenager",
+              "the adult",
+              "the internship",
+              "the workplace"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_057"
+            ]
+          },
+          "tags": [
+            "identity"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_09",
+          "lessonId": "unit14_lesson_04",
+          "order": 9,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Postleitzahl\" mean?",
+            "options": [
+              "the postal code",
+              "the first name",
+              "the family name",
+              "the marital status"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_058"
+            ]
+          },
+          "tags": [
+            "forms"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_10",
+          "lessonId": "unit14_lesson_04",
+          "order": 10,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Maria. Mein Beruf ist Lehrerin, aber jetzt bin ich arbeitslos. Ich möchte einen neuen Job. Im Formular sind mein Vorname, mein Familienname, meine Adresse und meine Postleitzahl. Ich bin ledig und bin in Indien geboren. Nächste Woche mache ich ein Praktikum bei einer Firma in Berlin. Ich freue mich sehr! Vielleicht kann ich später selbstständig arbeiten.",
+            "wordCount": 59,
+            "questions": [
+              {
+                "promptEn": "What is Maria's current employment status?",
+                "options": [
+                  "unemployed",
+                  "self-employed",
+                  "a teacher",
+                  "a student"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does Maria want?",
+                "options": [
+                  "a new job",
+                  "a new home",
+                  "a new address",
+                  "a vacation"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Where was Maria born?",
+                "options": [
+                  "India",
+                  "Germany",
+                  "Brazil",
+                  "Switzerland"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What is she doing next week?",
+                "options": [
+                  "an internship",
+                  "a phone call",
+                  "moving house",
+                  "registering"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_11",
+          "lessonId": "unit14_lesson_04",
+          "order": 11,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Beruf",
+            "options": [
+              "the profession",
+              "the job",
+              "the workplace",
+              "the internship"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_044"
+            ]
+          },
+          "tags": [
+            "work"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_12",
+          "lessonId": "unit14_lesson_04",
+          "order": 12,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"unemployed\"?",
+            "options": [
+              "arbeitslos",
+              "selbstständig",
+              "geboren",
+              "männlich"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_047"
+            ]
+          },
+          "tags": [
+            "work"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_13",
+          "lessonId": "unit14_lesson_04",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Was ist Ihr ___?",
+            "promptEn": "What's your profession?",
+            "correctAnswers": [
+              "Beruf",
+              "beruf"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_044"
+            ]
+          },
+          "tags": [
+            "work"
+          ]
+        },
+        {
+          "id": "unit14_lesson_04_ex_14",
+          "lessonId": "unit14_lesson_04",
+          "order": 14,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin in Indien ___.",
+            "promptEn": "I was born in India.",
+            "correctAnswers": [
+              "geboren"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_053"
+            ]
+          },
+          "tags": [
+            "identity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit14_lesson_05",
+      "unitId": "unit_14",
+      "order": 5,
+      "title": "Production + Review (Unit Quiz / Gate)",
+      "type": "Production + Review",
+      "learningObjective": "Produce reflexive sentences and work/identity vocabulary, and demonstrate overall mastery to pass the gate.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "exercises": [
+        {
+          "id": "unit14_lesson_05_ex_01",
+          "lessonId": "unit14_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Beruf\" mean?",
+            "options": [
+              "profession / job",
+              "job",
+              "workplace",
+              "internship"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_044"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_02",
+          "lessonId": "unit14_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sich freuen\" mean?",
+            "options": [
+              "to be happy / glad",
+              "to wash oneself",
+              "to register",
+              "to meet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_033"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_03",
+          "lessonId": "unit14_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "abfahren",
+                "right": "to depart",
+                "vocabRef": "unit14_vocab_001"
+              },
+              {
+                "left": "sich treffen",
+                "right": "to meet (each other)",
+                "vocabRef": "unit14_vocab_035"
+              },
+              {
+                "left": "denn",
+                "right": "because / for",
+                "vocabRef": "unit14_vocab_041"
+              },
+              {
+                "left": "der Job",
+                "right": "job",
+                "vocabRef": "unit14_vocab_045"
+              },
+              {
+                "left": "geboren",
+                "right": "born",
+                "vocabRef": "unit14_vocab_053"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_04",
+          "lessonId": "unit14_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I'm calling my friend.",
+            "tokens": [
+              "Ich",
+              "rufe",
+              "meinen",
+              "Freund",
+              "an",
+              "."
+            ],
+            "correctOrder": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit14_vocab_012"
+            ]
+          },
+          "tags": [
+            "communication"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_05",
+          "lessonId": "unit14_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: We're meeting at the train station.",
+            "tokens": [
+              "Wir",
+              "treffen",
+              "uns",
+              "am",
+              "Bahnhof",
+              "."
+            ],
+            "correctOrder": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit14_vocab_035"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_06",
+          "lessonId": "unit14_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: What's your profession?",
+            "tokens": [
+              "Was",
+              "ist",
+              "Ihr",
+              "Beruf",
+              "?"
+            ],
+            "correctOrder": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit14_vocab_044"
+            ]
+          },
+          "tags": [
+            "work"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_07",
+          "lessonId": "unit14_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Postleitzahl",
+            "options": [
+              "the postal code",
+              "the address",
+              "the first name",
+              "the family name"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit14_vocab_058"
+            ]
+          },
+          "tags": [
+            "forms"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_08",
+          "lessonId": "unit14_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich freue mich sehr.",
+            "correctAnswers": [
+              "Ich freue mich sehr.",
+              "ich freue mich sehr"
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_09",
+          "lessonId": "unit14_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Was ist Ihr Beruf?",
+            "correctAnswers": [
+              "Was ist Ihr Beruf?",
+              "was ist ihr beruf"
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "work"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_10",
+          "lessonId": "unit14_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir ___ uns am Bahnhof.",
+            "promptEn": "We're meeting at the train station.",
+            "correctAnswers": [
+              "treffen"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_035"
+            ]
+          },
+          "tags": [
+            "reflexive-verbs"
+          ]
+        },
+        {
+          "id": "unit14_lesson_05_ex_11",
+          "lessonId": "unit14_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin in Indien ___.",
+            "promptEn": "I was born in India.",
+            "correctAnswers": [
+              "geboren"
+            ],
+            "vocabRefs": [
+              "unit14_vocab_053"
+            ]
+          },
+          "tags": [
+            "identity"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit14_quiz",
+    "unitId": "unit_14",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit14_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"to depart\"?",
+          "options": [
+            "abfahren",
+            "antworten",
+            "ankommen",
+            "übernachten"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_001"
+          ]
+        },
+        "objectiveTag": "travel_communication",
+        "remediationSourceLessonId": "unit14_lesson_01"
+      },
+      {
+        "id": "unit14_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"to call (on the phone)\"?",
+          "options": [
+            "anrufen",
+            "schicken",
+            "antworten",
+            "telefonieren"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_012"
+          ]
+        },
+        "objectiveTag": "travel_communication",
+        "remediationSourceLessonId": "unit14_lesson_01"
+      },
+      {
+        "id": "unit14_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "payload": {
+          "sentenceDe": "Wie ist deine ___?",
+          "promptEn": "What's your address?",
+          "correctAnswers": [
+            "Adresse",
+            "adresse"
+          ],
+          "vocabRefs": [
+            "unit14_vocab_015"
+          ]
+        },
+        "objectiveTag": "travel_communication",
+        "remediationSourceLessonId": "unit14_lesson_01"
+      },
+      {
+        "id": "unit14_quiz_ex_04",
+        "order": 4,
+        "type": "tap_to_build",
+        "payload": {
+          "promptEn": "Build: Can you bring the cake along?",
+          "tokens": [
+            "Kannst",
+            "du",
+            "den",
+            "Kuchen",
+            "mitbringen",
+            "?"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "vocabRefs": [
+            "unit14_vocab_019"
+          ]
+        },
+        "objectiveTag": "travel_communication",
+        "remediationSourceLessonId": "unit14_lesson_01"
+      },
+      {
+        "id": "unit14_quiz_ex_05",
+        "order": 5,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"sich freuen\" mean?",
+          "options": [
+            "to be happy / glad",
+            "to wash oneself",
+            "to register",
+            "to meet"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_033"
+          ]
+        },
+        "objectiveTag": "reflexive_verbs",
+        "remediationSourceLessonId": "unit14_lesson_02"
+      },
+      {
+        "id": "unit14_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "payload": {
+          "sentenceDe": "Ich wasche ___ jeden Morgen.",
+          "promptEn": "I wash myself every morning.",
+          "correctAnswers": [
+            "mich"
+          ],
+          "vocabRefs": [
+            "unit14_vocab_037"
+          ]
+        },
+        "objectiveTag": "reflexive_verbs",
+        "remediationSourceLessonId": "unit14_lesson_02"
+      },
+      {
+        "id": "unit14_quiz_ex_07",
+        "order": 7,
+        "type": "tap_to_build",
+        "payload": {
+          "promptEn": "Build: We're meeting at the train station.",
+          "tokens": [
+            "Wir",
+            "treffen",
+            "uns",
+            "am",
+            "Bahnhof",
+            "."
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "vocabRefs": [
+            "unit14_vocab_035"
+          ]
+        },
+        "objectiveTag": "reflexive_verbs",
+        "remediationSourceLessonId": "unit14_lesson_02"
+      },
+      {
+        "id": "unit14_quiz_ex_08",
+        "order": 8,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"to take care of\"?",
+          "options": [
+            "sich kümmern",
+            "sich freuen",
+            "sich treffen",
+            "sich waschen"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_034"
+          ]
+        },
+        "objectiveTag": "reflexive_verbs",
+        "remediationSourceLessonId": "unit14_lesson_02"
+      },
+      {
+        "id": "unit14_quiz_ex_09",
+        "order": 9,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"denn\" mean in \"Ich bleibe zu Hause, denn ich bin krank\"?",
+          "options": [
+            "because / for",
+            "but",
+            "and",
+            "or"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_041"
+          ]
+        },
+        "objectiveTag": "determiners_connectors",
+        "remediationSourceLessonId": "unit14_lesson_03"
+      },
+      {
+        "id": "unit14_quiz_ex_10",
+        "order": 10,
+        "type": "listen_and_select",
+        "payload": {
+          "ttsText": "zwischen",
+          "options": [
+            "between",
+            "next to it",
+            "last",
+            "next"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_042"
+          ]
+        },
+        "objectiveTag": "determiners_connectors",
+        "remediationSourceLessonId": "unit14_lesson_03"
+      },
+      {
+        "id": "unit14_quiz_ex_11",
+        "order": 11,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"die meisten Leute\" mean?",
+          "options": [
+            "most people",
+            "the last people",
+            "the next people",
+            "people between"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_040"
+          ]
+        },
+        "objectiveTag": "determiners_connectors",
+        "remediationSourceLessonId": "unit14_lesson_03"
+      },
+      {
+        "id": "unit14_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"profession\"?",
+          "options": [
+            "der Beruf",
+            "der Job",
+            "der Arbeitsplatz",
+            "das Praktikum"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_044"
+          ]
+        },
+        "objectiveTag": "work_identity",
+        "remediationSourceLessonId": "unit14_lesson_04"
+      },
+      {
+        "id": "unit14_quiz_ex_13",
+        "order": 13,
+        "type": "fill_in_blank",
+        "payload": {
+          "sentenceDe": "Ich bin in Indien ___.",
+          "promptEn": "I was born in India.",
+          "correctAnswers": [
+            "geboren"
+          ],
+          "vocabRefs": [
+            "unit14_vocab_053"
+          ]
+        },
+        "objectiveTag": "work_identity",
+        "remediationSourceLessonId": "unit14_lesson_04"
+      },
+      {
+        "id": "unit14_quiz_ex_14",
+        "order": 14,
+        "type": "multiple_choice",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"unemployed\"?",
+          "options": [
+            "arbeitslos",
+            "selbstständig",
+            "geboren",
+            "männlich"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit14_vocab_047"
+          ]
+        },
+        "objectiveTag": "work_identity",
+        "remediationSourceLessonId": "unit14_lesson_04"
+      }
+    ]
+  }
+}

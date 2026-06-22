@@ -1,0 +1,1709 @@
+{
+  "unit": {
+    "id": "unit_12",
+    "level": "A1",
+    "order": 12,
+    "title": "Exam Prep",
+    "description": "Consolidate everything from Units 1–11 — every grammar point, hundreds of vocabulary words, all four lesson types — and practice it in mock Goethe-A1-exam-style tasks: a Hören-style listening set, a Lesen-style reading passage, and Schreiben-style typed production. This is the last unit before a learner is A1-complete. No new grammar or vocabulary is introduced; the entire unit is retrieval practice on Units 1–11, deliberately interleaved rather than organized unit-by-unit.",
+    "grammarFocus": [
+      "Mixed review of all A1 grammar (Units 1-11)",
+      "sprechen — completed present-tense conjugation (consolidation, not new teaching)"
+    ],
+    "vocabFocus": [
+      "None new — recombines vocabulary across Units 1-11"
+    ],
+    "totalLessons": 5
+  },
+  "lessons": [
+    {
+      "id": "unit12_lesson_01",
+      "unitId": "unit_12",
+      "order": 1,
+      "title": "Review: Foundations (Units 1–3)",
+      "type": "Vocabulary",
+      "learningObjective": "Recall sein/heißen, personal pronouns, regular-verb conjugation, w-questions, and noun gender/articles.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit12_lesson_01_ex_01",
+          "lessonId": "unit12_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Hund\" mean?",
+            "options": [
+              "dog",
+              "cat",
+              "car",
+              "book"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_018"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_02",
+          "lessonId": "unit12_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Schule\" mean?",
+            "options": [
+              "school",
+              "language",
+              "music",
+              "hobby"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_009"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_03",
+          "lessonId": "unit12_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich bin",
+                "right": "I am",
+                "vocabRef": "unit01_vocab_025"
+              },
+              {
+                "left": "du bist",
+                "right": "you are",
+                "vocabRef": "unit01_vocab_025"
+              },
+              {
+                "left": "er ist",
+                "right": "he is",
+                "vocabRef": "unit01_vocab_025"
+              },
+              {
+                "left": "wir sind",
+                "right": "we are",
+                "vocabRef": "unit01_vocab_025"
+              },
+              {
+                "left": "ihr seid",
+                "right": "you (pl.) are",
+                "vocabRef": "unit01_vocab_025"
+              }
+            ]
+          },
+          "tags": [
+            "sein",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_04",
+          "lessonId": "unit12_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Hund",
+                "right": "dog",
+                "vocabRef": "unit03_vocab_018"
+              },
+              {
+                "left": "die Katze",
+                "right": "cat",
+                "vocabRef": "unit03_vocab_019"
+              },
+              {
+                "left": "das Auto",
+                "right": "car",
+                "vocabRef": "unit03_vocab_022"
+              },
+              {
+                "left": "ein Buch",
+                "right": "a book",
+                "vocabRef": "unit02_vocab_005"
+              },
+              {
+                "left": "eine Schule",
+                "right": "a school",
+                "vocabRef": "unit02_vocab_009"
+              }
+            ]
+          },
+          "tags": [
+            "gender-article",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_05",
+          "lessonId": "unit12_lesson_01",
+          "order": 5,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"why\"?",
+            "options": [
+              "warum",
+              "wann",
+              "wo",
+              "wer"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_027"
+            ]
+          },
+          "tags": [
+            "question-words",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_06",
+          "lessonId": "unit12_lesson_01",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"where\"?",
+            "options": [
+              "wo",
+              "wie",
+              "wer",
+              "was"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_025"
+            ]
+          },
+          "tags": [
+            "question-words",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_07",
+          "lessonId": "unit12_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Wie heißt du?",
+            "options": [
+              "What's your name?",
+              "Where are you from?",
+              "How old are you?",
+              "Where do you live?"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_026"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_08",
+          "lessonId": "unit12_lesson_01",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Anna.",
+            "promptEn": "I'm called Anna.",
+            "correctAnswers": [
+              "heiße"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_026"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_01_ex_09",
+          "lessonId": "unit12_lesson_01",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Er ___ zwanzig Jahre alt.",
+            "promptEn": "He is twenty years old.",
+            "correctAnswers": [
+              "ist"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_025"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit12_lesson_02",
+      "unitId": "unit_12",
+      "order": 2,
+      "title": "Review: Family, Home & Daily Life (Units 4–6)",
+      "type": "Grammar A",
+      "learningObjective": "Recall possessives, haben, the accusative case, es gibt, separable verbs, and time expressions.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit12_lesson_02_ex_01",
+          "lessonId": "unit12_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Bruder\" mean?",
+            "options": [
+              "brother",
+              "sister",
+              "father",
+              "mother"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "family",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_02",
+          "lessonId": "unit12_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"das Wochenende\" mean?",
+            "options": [
+              "weekend",
+              "morning",
+              "evening",
+              "Monday"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit06_vocab_008"
+            ]
+          },
+          "tags": [
+            "time",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_03",
+          "lessonId": "unit12_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "mein Bruder",
+                "right": "my brother",
+                "vocabRef": "unit04_vocab_005"
+              },
+              {
+                "left": "meine Schwester",
+                "right": "my sister",
+                "vocabRef": "unit04_vocab_006"
+              },
+              {
+                "left": "dein Vater",
+                "right": "your father",
+                "vocabRef": "unit04_vocab_003"
+              },
+              {
+                "left": "meine Mutter",
+                "right": "my mother",
+                "vocabRef": "unit04_vocab_002"
+              },
+              {
+                "left": "mein Kind",
+                "right": "my child",
+                "vocabRef": "unit04_vocab_008"
+              }
+            ]
+          },
+          "tags": [
+            "possessives",
+            "family",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_04",
+          "lessonId": "unit12_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich stehe auf",
+                "right": "I get up",
+                "vocabRef": "unit06_vocab_015"
+              },
+              {
+                "left": "er steht auf",
+                "right": "he gets up",
+                "vocabRef": "unit06_vocab_015"
+              },
+              {
+                "left": "am Morgen",
+                "right": "in the morning",
+                "vocabRef": "unit06_vocab_009"
+              },
+              {
+                "left": "am Abend",
+                "right": "in the evening",
+                "vocabRef": "unit06_vocab_013"
+              },
+              {
+                "left": "das Wochenende",
+                "right": "the weekend",
+                "vocabRef": "unit06_vocab_008"
+              }
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "time",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_05",
+          "lessonId": "unit12_lesson_02",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I have a brother.",
+            "tokens": [
+              "habe",
+              "Ich",
+              "einen",
+              "Bruder",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "haben",
+            "accusative",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_06",
+          "lessonId": "unit12_lesson_02",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I get up at seven o'clock.",
+            "tokens": [
+              "stehe",
+              "Ich",
+              "um",
+              "sieben",
+              "Uhr",
+              "auf",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "vocabRefs": [
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "separable-verbs",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_07",
+          "lessonId": "unit12_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which accusative article goes with \"der Bruder\"?",
+            "options": [
+              "den",
+              "der",
+              "dem",
+              "die"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "accusative",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_08",
+          "lessonId": "unit12_lesson_02",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich habe ___ Schwester.",
+            "promptEn": "I have a sister.",
+            "correctAnswers": [
+              "eine"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_006"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_02_ex_09",
+          "lessonId": "unit12_lesson_02",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Es ___ ein Bett im Zimmer.",
+            "promptEn": "There is a bed in the room.",
+            "correctAnswers": [
+              "gibt"
+            ],
+            "vocabRefs": []
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit12_lesson_03",
+      "unitId": "unit_12",
+      "order": 3,
+      "title": "Review: Food, City, Shopping, Work & Leisure (Units 7–11) + sprechen, completed",
+      "type": "Grammar B",
+      "learningObjective": "Recall mögen/möchten, plural nouns, the dative in/an/auf pattern, kein/keine, accusative pronouns, müssen/können, werden, and gern/nicht gern — and see the complete present-tense conjugation of sprechen.",
+      "xpReward": 20,
+      "grammarRuleRefs": [
+        "unit12_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit12_lesson_03_ex_01",
+          "lessonId": "unit12_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"müssen\" goes with \"ich\"?",
+            "options": [
+              "muss",
+              "musst",
+              "müssen",
+              "müsst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
+          },
+          "tags": [
+            "modals",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_02",
+          "lessonId": "unit12_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"werden\" goes with \"du\"?",
+            "options": [
+              "wirst",
+              "werde",
+              "wird",
+              "werdet"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_020"
+            ]
+          },
+          "tags": [
+            "werden",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_03",
+          "lessonId": "unit12_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich spreche",
+                "right": "I speak",
+                "vocabRef": "unit02_vocab_037"
+              },
+              {
+                "left": "du sprichst",
+                "right": "you speak",
+                "vocabRef": "unit02_vocab_037"
+              },
+              {
+                "left": "er spricht",
+                "right": "he speaks",
+                "vocabRef": "unit02_vocab_037"
+              },
+              {
+                "left": "wir sprechen",
+                "right": "we speak",
+                "vocabRef": "unit02_vocab_037"
+              },
+              {
+                "left": "ihr sprecht",
+                "right": "you (pl.) speak",
+                "vocabRef": "unit02_vocab_037"
+              }
+            ]
+          },
+          "tags": [
+            "sprechen",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_04",
+          "lessonId": "unit12_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "lecker",
+                "right": "tasty",
+                "vocabRef": "unit07_vocab_032"
+              },
+              {
+                "left": "die Kreuzung",
+                "right": "intersection",
+                "vocabRef": "unit08_vocab_032"
+              },
+              {
+                "left": "kein Brot",
+                "right": "no bread",
+                "vocabRef": "unit09_vocab_020"
+              },
+              {
+                "left": "der Strand",
+                "right": "beach",
+                "vocabRef": "unit11_vocab_005"
+              },
+              {
+                "left": "gern",
+                "right": "gladly / to like doing",
+                "vocabRef": "unit11_vocab_024"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_05",
+          "lessonId": "unit12_lesson_03",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I can speak German.",
+            "tokens": [
+              "kann",
+              "Ich",
+              "Deutsch",
+              "sprechen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit10_vocab_028",
+              "unit02_vocab_037"
+            ]
+          },
+          "tags": [
+            "modals",
+            "sprechen",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_06",
+          "lessonId": "unit12_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I like playing football.",
+            "tokens": [
+              "spiele",
+              "Ich",
+              "gern",
+              "Fußball",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit11_vocab_024",
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "gern",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_07",
+          "lessonId": "unit12_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"sprechen\" goes with \"wir\"?",
+            "options": [
+              "sprechen",
+              "sprecht",
+              "spricht",
+              "sprichst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_037"
+            ]
+          },
+          "tags": [
+            "sprechen",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_08",
+          "lessonId": "unit12_lesson_03",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Du ___ gut Deutsch.",
+            "promptEn": "You speak German well.",
+            "correctAnswers": [
+              "sprichst"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_037"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "sprechen"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_09",
+          "lessonId": "unit12_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir ___ Englisch und Deutsch.",
+            "promptEn": "We speak English and German.",
+            "correctAnswers": [
+              "sprechen"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_037"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "sprechen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit12_lesson_04",
+      "unitId": "unit_12",
+      "order": 4,
+      "title": "Skills: Mock Goethe Tasks — Hören & Lesen",
+      "type": "Skills",
+      "learningObjective": "Practice listening comprehension and reading comprehension in a format mirroring the Goethe A1 exam's Hören and Lesen sections.",
+      "xpReward": 20,
+      "exercises": [
+        {
+          "id": "unit12_lesson_04_ex_01",
+          "lessonId": "unit12_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich bin Lehrerin.",
+            "options": [
+              "I am a teacher.",
+              "I am a doctor.",
+              "I am tired.",
+              "I am happy."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_002"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_02",
+          "lessonId": "unit12_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich muss früh aufstehen.",
+            "options": [
+              "I have to get up early.",
+              "I have to work late.",
+              "I can sleep in.",
+              "I am sick."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_015",
+              "unit06_vocab_015"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_03",
+          "lessonId": "unit12_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Katze",
+                "right": "cat",
+                "vocabRef": "unit03_vocab_019"
+              },
+              {
+                "left": "die Besprechung",
+                "right": "meeting",
+                "vocabRef": "unit10_vocab_023"
+              },
+              {
+                "left": "die Mannschaft",
+                "right": "team",
+                "vocabRef": "unit11_vocab_028"
+              },
+              {
+                "left": "kein Brot",
+                "right": "no bread",
+                "vocabRef": "unit09_vocab_020"
+              },
+              {
+                "left": "am Montag",
+                "right": "on Monday",
+                "vocabRef": "unit06_vocab_001"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_04",
+          "lessonId": "unit12_lesson_04",
+          "order": 4,
+          "phase": "Practice",
+          "type": "reading_comprehension",
+          "payload": {
+            "passageDe": "Hallo! Ich heiße Lisa. Ich bin dreißig Jahre alt und komme aus Indien. Ich wohne in Berlin. Ich bin Lehrerin. Ich habe einen Bruder und eine Schwester. Am Wochenende spiele ich gern Fußball, und ich lese auch gern. Ich muss früh aufstehen, aber ich kann am Abend fernsehen. Morgen werde ich einen Ausflug machen. Das Wetter ist sonnig. Ich bin sehr glücklich!",
+            "wordCount": 62,
+            "questions": [
+              {
+                "promptEn": "How old is Lisa, and where is she from?",
+                "options": [
+                  "Thirty, from India",
+                  "Twenty, from Germany",
+                  "Thirty, from Austria",
+                  "Forty, from India"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What is Lisa's job?",
+                "options": [
+                  "Teacher",
+                  "Doctor",
+                  "Engineer",
+                  "Cook"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What does Lisa do on the weekend?",
+                "options": [
+                  "Plays football and reads",
+                  "Watches TV all day",
+                  "Goes to work",
+                  "Travels abroad"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What will Lisa do tomorrow?",
+                "options": [
+                  "Go on an outing",
+                  "Stay home",
+                  "Work late",
+                  "Visit her brother"
+                ],
+                "correctIndex": 0
+              }
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension",
+            "unit-once"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_05",
+          "lessonId": "unit12_lesson_04",
+          "order": 5,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Das Wetter ist sonnig.",
+            "options": [
+              "The weather is sunny.",
+              "The weather is bad.",
+              "It is cold.",
+              "It is raining."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_033"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_06",
+          "lessonId": "unit12_lesson_04",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "According to the passage, what will Lisa do tomorrow?",
+            "options": [
+              "Go on an outing",
+              "Stay home",
+              "Work",
+              "Visit family"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit11_vocab_029"
+            ]
+          },
+          "tags": [
+            "comprehension",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_07",
+          "lessonId": "unit12_lesson_04",
+          "order": 7,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Das Wetter ist ___.",
+            "promptEn": "The weather is sunny.",
+            "correctAnswers": [
+              "sonnig"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_034"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_04_ex_08",
+          "lessonId": "unit12_lesson_04",
+          "order": 8,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Morgen werde ich einen ___ machen.",
+            "promptEn": "Tomorrow I will go on an outing.",
+            "correctAnswers": [
+              "Ausflug"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_029"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit12_lesson_05",
+      "unitId": "unit_12",
+      "order": 5,
+      "title": "Production + Review: Mock A1 Exam (Schreiben + Final Review)",
+      "type": "Production + Review",
+      "learningObjective": "Produce several connected sentences spanning multiple grammar points and vocabulary domains, and complete the course-spanning mock exam.",
+      "xpReward": 20,
+      "unitQuizXp": 50,
+      "grammarRuleRefs": [
+        "unit12_grammar_001"
+      ],
+      "exercises": [
+        {
+          "id": "unit12_lesson_05_ex_01",
+          "lessonId": "unit12_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"glücklich\" mean?",
+            "options": [
+              "happy",
+              "sad",
+              "tired",
+              "sunny"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_035"
+            ]
+          },
+          "tags": [
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_02",
+          "lessonId": "unit12_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"können\" goes with \"wir\"?",
+            "options": [
+              "können",
+              "kann",
+              "könnt",
+              "kannst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit10_vocab_028"
+            ]
+          },
+          "tags": [
+            "modals",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_03",
+          "lessonId": "unit12_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Freizeit",
+                "right": "free time",
+                "vocabRef": "unit11_vocab_001"
+              },
+              {
+                "left": "werden",
+                "right": "will",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "gern",
+                "right": "gladly",
+                "vocabRef": "unit11_vocab_024"
+              },
+              {
+                "left": "der Ausflug",
+                "right": "outing",
+                "vocabRef": "unit11_vocab_029"
+              },
+              {
+                "left": "das Wetter",
+                "right": "weather",
+                "vocabRef": "unit11_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_04",
+          "lessonId": "unit12_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I have a brother, and I like playing football.",
+            "tokens": [
+              "habe",
+              "Ich",
+              "einen",
+              "Bruder",
+              ",",
+              "und",
+              "ich",
+              "spiele",
+              "gern",
+              "Fußball",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "vocabRefs": [
+              "unit04_vocab_005",
+              "unit11_vocab_024"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "production"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_05",
+          "lessonId": "unit12_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I have to work, but I can watch TV in the evening.",
+            "tokens": [
+              "muss",
+              "Ich",
+              "arbeiten",
+              ",",
+              "aber",
+              "ich",
+              "kann",
+              "am",
+              "Abend",
+              "fernsehen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015",
+              "unit10_vocab_028",
+              "unit06_vocab_020"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "production"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_06",
+          "lessonId": "unit12_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Tomorrow I will go on an outing.",
+            "tokens": [
+              "werde",
+              "Morgen",
+              "ich",
+              "einen",
+              "Ausflug",
+              "machen",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "vocabRefs": [
+              "unit11_vocab_020",
+              "unit11_vocab_029"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "production"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_07",
+          "lessonId": "unit12_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich spreche Deutsch und Englisch.",
+            "options": [
+              "I speak German and English.",
+              "I learn German.",
+              "I like German.",
+              "I am German."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_037"
+            ]
+          },
+          "tags": [
+            "listening",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_08",
+          "lessonId": "unit12_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich werde schwimmen.",
+            "correctAnswers": [
+              "Ich werde schwimmen",
+              "Ich werde schwimmen."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "mixed-review",
+            "dictation"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_09",
+          "lessonId": "unit12_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich spiele gern Fußball.",
+            "correctAnswers": [
+              "Ich spiele gern Fußball",
+              "Ich spiele gern Fußball."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "mixed-review",
+            "dictation"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_10",
+          "lessonId": "unit12_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ früh aufstehen, aber ich kann am Abend fernsehen.",
+            "promptEn": "I have to get up early, but I can watch TV in the evening.",
+            "correctAnswers": [
+              "muss"
+            ],
+            "vocabRefs": [
+              "unit10_vocab_015"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        },
+        {
+          "id": "unit12_lesson_05_ex_11",
+          "lessonId": "unit12_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___ glücklich.",
+            "promptEn": "I am very happy.",
+            "correctAnswers": [
+              "sehr"
+            ],
+            "vocabRefs": [
+              "unit11_vocab_019"
+            ]
+          },
+          "tags": [
+            "retrieval",
+            "mixed-review"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitQuiz": {
+    "id": "unit12_quiz",
+    "unitId": "unit_12",
+    "passThreshold": 0.7,
+    "items": [
+      {
+        "id": "unit12_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "sein_conjugation",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"sein\" goes with \"ihr\"?",
+          "options": [
+            "seid",
+            "sind",
+            "ist",
+            "bist"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_02",
+        "order": 2,
+        "type": "fill_in_blank",
+        "objectiveTag": "heissen_conjugation",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "sentenceDe": "Wie ___ Sie?",
+          "promptEn": "What's your name? (formal)",
+          "correctAnswers": [
+            "heißen"
+          ],
+          "vocabRefs": [
+            "unit01_vocab_026"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_03",
+        "order": 3,
+        "type": "multiple_choice",
+        "objectiveTag": "w_questions",
+        "remediationSourceLessonId": "unit02_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word asks \"when\"?",
+          "options": [
+            "wann",
+            "wo",
+            "wer",
+            "warum"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_026"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_04",
+        "order": 4,
+        "type": "fill_in_blank",
+        "objectiveTag": "gender_article",
+        "remediationSourceLessonId": "unit03_lesson_02",
+        "payload": {
+          "sentenceDe": "___ Auto ist neu.",
+          "promptEn": "The car is new.",
+          "correctAnswers": [
+            "Das"
+          ],
+          "vocabRefs": [
+            "unit03_vocab_022"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_05",
+        "order": 5,
+        "type": "multiple_choice",
+        "objectiveTag": "haben_conjugation",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"haben\" goes with \"du\"?",
+          "options": [
+            "hast",
+            "habe",
+            "hat",
+            "habt"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "possessive_agreement",
+        "remediationSourceLessonId": "unit04_lesson_03",
+        "payload": {
+          "sentenceDe": "___ Mutter ist nett.",
+          "promptEn": "My mother is nice.",
+          "correctAnswers": [
+            "Meine"
+          ],
+          "vocabRefs": [
+            "unit04_vocab_002"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_07",
+        "order": 7,
+        "type": "tap_to_build",
+        "objectiveTag": "accusative_case",
+        "remediationSourceLessonId": "unit05_lesson_02",
+        "payload": {
+          "promptEn": "Build: I need a table.",
+          "tokens": [
+            "brauche",
+            "Ich",
+            "einen",
+            "Tisch",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit03_vocab_001"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_08",
+        "order": 8,
+        "type": "multiple_choice",
+        "objectiveTag": "separable_verbs",
+        "remediationSourceLessonId": "unit06_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which is correct for \"I get up\"?",
+          "options": [
+            "Ich stehe auf.",
+            "Ich aufstehe.",
+            "Ich stehe.",
+            "Ich auf stehe."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit06_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_09",
+        "order": 9,
+        "type": "multiple_choice",
+        "objectiveTag": "moegen_plural",
+        "remediationSourceLessonId": "unit07_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"mögen\" goes with \"du\"?",
+          "options": [
+            "magst",
+            "mag",
+            "mögt",
+            "mögen"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_10",
+        "order": 10,
+        "type": "fill_in_blank",
+        "objectiveTag": "dative_location",
+        "remediationSourceLessonId": "unit08_lesson_02",
+        "payload": {
+          "sentenceDe": "Wir sind ___ Bahnhof.",
+          "promptEn": "We are at the train station.",
+          "correctAnswers": [
+            "am"
+          ],
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_11",
+        "order": 11,
+        "type": "multiple_choice",
+        "objectiveTag": "kein_keine",
+        "remediationSourceLessonId": "unit09_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which is correct for \"I have no bread\"?",
+          "options": [
+            "Ich habe kein Brot.",
+            "Ich habe nicht Brot.",
+            "Ich habe keine Brot.",
+            "Ich habe kein Brote."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit09_vocab_020"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_12",
+        "order": 12,
+        "type": "fill_in_blank",
+        "objectiveTag": "muessen_koennen",
+        "remediationSourceLessonId": "unit10_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich ___ arbeiten.",
+          "promptEn": "I have to work.",
+          "correctAnswers": [
+            "muss"
+          ],
+          "vocabRefs": [
+            "unit10_vocab_015"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_13",
+        "order": 13,
+        "type": "tap_to_build",
+        "objectiveTag": "werden_future",
+        "remediationSourceLessonId": "unit11_lesson_02",
+        "payload": {
+          "promptEn": "Build: I will swim.",
+          "tokens": [
+            "werde",
+            "Ich",
+            "schwimmen",
+            "."
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "vocabRefs": [
+            "unit11_vocab_020"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_14",
+        "order": 14,
+        "type": "multiple_choice",
+        "objectiveTag": "gern_vs_moegen",
+        "remediationSourceLessonId": "unit11_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which sentence says \"I like playing football\" (the activity)?",
+          "options": [
+            "Ich spiele gern Fußball.",
+            "Ich mag Fußball.",
+            "Ich spiele Fußball mag.",
+            "Ich gern spiele Fußball."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit11_vocab_024"
+          ]
+        }
+      },
+      {
+        "id": "unit12_quiz_ex_15",
+        "order": 15,
+        "type": "multiple_choice",
+        "objectiveTag": "sprechen_consolidation",
+        "remediationSourceLessonId": "unit12_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"sprechen\" goes with \"er\"?",
+          "options": [
+            "spricht",
+            "sprecht",
+            "sprechen",
+            "sprichst"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_037"
+          ]
+        }
+      }
+    ]
+  }
+}

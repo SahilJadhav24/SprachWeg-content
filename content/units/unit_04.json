@@ -32,69 +32,339 @@
       "xpReward": 20,
       "exercises": [
         {
-          "id": "unit04_lesson_01_ex_01", "lessonId": "unit04_lesson_01", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"der Tisch\" mean?", "options": ["table", "chair", "window", "door"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_001"] },
-          "tags": ["unit03-recall", "objects"]
+          "id": "unit04_lesson_01_ex_01",
+          "lessonId": "unit04_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Tisch\" mean?",
+            "options": [
+              "table",
+              "chair",
+              "window",
+              "door"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_001"
+            ]
+          },
+          "tags": [
+            "unit03-recall",
+            "objects"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_02", "lessonId": "unit04_lesson_01", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"der Hund\" mean?", "options": ["dog", "cat", "bird", "animal"], "correctIndex": 0, "vocabRefs": ["unit03_vocab_018"] },
-          "tags": ["unit03-recall", "animals"]
+          "id": "unit04_lesson_01_ex_02",
+          "lessonId": "unit04_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Hund\" mean?",
+            "options": [
+              "dog",
+              "cat",
+              "bird",
+              "animal"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit03_vocab_018"
+            ]
+          },
+          "tags": [
+            "unit03-recall",
+            "animals"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_03", "lessonId": "unit04_lesson_01", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "die Familie", "right": "family", "vocabRef": "unit04_vocab_001" },
-            { "left": "die Mutter", "right": "mother", "vocabRef": "unit04_vocab_002" },
-            { "left": "der Vater", "right": "father", "vocabRef": "unit04_vocab_003" },
-            { "left": "die Eltern", "right": "parents", "vocabRef": "unit04_vocab_004" },
-            { "left": "der Bruder", "right": "brother", "vocabRef": "unit04_vocab_005" }
-          ] },
-          "tags": ["family"]
+          "id": "unit04_lesson_01_ex_03",
+          "lessonId": "unit04_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Familie",
+                "right": "family",
+                "vocabRef": "unit04_vocab_001"
+              },
+              {
+                "left": "die Mutter",
+                "right": "mother",
+                "vocabRef": "unit04_vocab_002"
+              },
+              {
+                "left": "der Vater",
+                "right": "father",
+                "vocabRef": "unit04_vocab_003"
+              },
+              {
+                "left": "die Eltern",
+                "right": "parents",
+                "vocabRef": "unit04_vocab_004"
+              },
+              {
+                "left": "der Bruder",
+                "right": "brother",
+                "vocabRef": "unit04_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "family"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_04", "lessonId": "unit04_lesson_01", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "die Schwester", "right": "sister", "vocabRef": "unit04_vocab_006" },
-            { "left": "die Geschwister", "right": "siblings", "vocabRef": "unit04_vocab_007" },
-            { "left": "das Kind", "right": "child", "vocabRef": "unit04_vocab_008" },
-            { "left": "der Sohn", "right": "son", "vocabRef": "unit04_vocab_009" },
-            { "left": "die Tochter", "right": "daughter", "vocabRef": "unit04_vocab_010" }
-          ] },
-          "tags": ["family"]
+          "id": "unit04_lesson_01_ex_04",
+          "lessonId": "unit04_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Schwester",
+                "right": "sister",
+                "vocabRef": "unit04_vocab_006"
+              },
+              {
+                "left": "die Geschwister",
+                "right": "siblings",
+                "vocabRef": "unit04_vocab_007"
+              },
+              {
+                "left": "das Kind",
+                "right": "child",
+                "vocabRef": "unit04_vocab_008"
+              },
+              {
+                "left": "der Sohn",
+                "right": "son",
+                "vocabRef": "unit04_vocab_009"
+              },
+              {
+                "left": "die Tochter",
+                "right": "daughter",
+                "vocabRef": "unit04_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "family"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_05", "lessonId": "unit04_lesson_01", "order": 5, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "der Mann", "right": "man / husband", "vocabRef": "unit04_vocab_011" },
-            { "left": "der Mensch", "right": "person", "vocabRef": "unit04_vocab_012" }
-          ] },
-          "tags": ["people"]
+          "id": "unit04_lesson_01_ex_05",
+          "lessonId": "unit04_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Mann",
+                "right": "man / husband",
+                "vocabRef": "unit04_vocab_011"
+              },
+              {
+                "left": "der Mensch",
+                "right": "person",
+                "vocabRef": "unit04_vocab_012"
+              }
+            ]
+          },
+          "tags": [
+            "people"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_06", "lessonId": "unit04_lesson_01", "order": 6, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"son\"?", "options": ["der Sohn", "die Tochter", "der Bruder", "die Schwester"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_009"] },
-          "tags": ["family", "discrimination"]
+          "id": "unit04_lesson_01_ex_06",
+          "lessonId": "unit04_lesson_01",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Party",
+                "right": "party",
+                "vocabRef": "unit04_vocab_056"
+              },
+              {
+                "left": "die Hochzeit",
+                "right": "wedding",
+                "vocabRef": "unit04_vocab_057"
+              },
+              {
+                "left": "die Einladung",
+                "right": "invitation",
+                "vocabRef": "unit04_vocab_058"
+              },
+              {
+                "left": "einladen",
+                "right": "to invite",
+                "vocabRef": "unit04_vocab_059"
+              },
+              {
+                "left": "feiern",
+                "right": "to celebrate",
+                "vocabRef": "unit04_vocab_061"
+              }
+            ]
+          },
+          "tags": [
+            "celebrations",
+            "social"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_07", "lessonId": "unit04_lesson_01", "order": 7, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"sister\"?", "options": ["die Schwester", "der Bruder", "die Tochter", "der Sohn"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_006"] },
-          "tags": ["family", "discrimination"]
+          "id": "unit04_lesson_01_ex_07",
+          "lessonId": "unit04_lesson_01",
+          "order": 7,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Glückwunsch\" mean?",
+            "options": [
+              "congratulations",
+              "wedding",
+              "invitation",
+              "party"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_060"
+            ]
+          },
+          "tags": [
+            "celebrations"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_08", "lessonId": "unit04_lesson_01", "order": 8, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "der Bruder", "options": ["brother", "sister", "son", "daughter"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_005"] },
-          "tags": ["family", "listening", "discrimination"]
+          "id": "unit04_lesson_01_ex_08",
+          "lessonId": "unit04_lesson_01",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"son\"?",
+            "options": [
+              "der Sohn",
+              "die Tochter",
+              "der Bruder",
+              "die Schwester"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_009"
+            ]
+          },
+          "tags": [
+            "family",
+            "discrimination"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_09", "lessonId": "unit04_lesson_01", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Der ___ ist klein.", "promptEn": "The brother is small.", "correctAnswers": ["Bruder"], "vocabRefs": ["unit04_vocab_005", "unit03_vocab_048"] },
-          "tags": ["family", "retrieval"]
+          "id": "unit04_lesson_01_ex_09",
+          "lessonId": "unit04_lesson_01",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"sister\"?",
+            "options": [
+              "die Schwester",
+              "der Bruder",
+              "die Tochter",
+              "der Sohn"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_006"
+            ]
+          },
+          "tags": [
+            "family",
+            "discrimination"
+          ]
         },
         {
-          "id": "unit04_lesson_01_ex_10", "lessonId": "unit04_lesson_01", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Die ___ ist nett.", "promptEn": "The daughter is nice.", "correctAnswers": ["Tochter"], "vocabRefs": ["unit04_vocab_010", "unit01_vocab_034"] },
-          "tags": ["family", "retrieval"]
+          "id": "unit04_lesson_01_ex_10",
+          "lessonId": "unit04_lesson_01",
+          "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Bruder",
+            "options": [
+              "brother",
+              "sister",
+              "son",
+              "daughter"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "family",
+            "listening",
+            "discrimination"
+          ]
+        },
+        {
+          "id": "unit04_lesson_01_ex_11",
+          "lessonId": "unit04_lesson_01",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Der ___ ist klein.",
+            "promptEn": "The brother is small.",
+            "correctAnswers": [
+              "Bruder"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_005",
+              "unit03_vocab_048"
+            ]
+          },
+          "tags": [
+            "family",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit04_lesson_01_ex_12",
+          "lessonId": "unit04_lesson_01",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die ___ ist nett.",
+            "promptEn": "The daughter is nice.",
+            "correctAnswers": [
+              "Tochter"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_010",
+              "unit01_vocab_034"
+            ]
+          },
+          "tags": [
+            "family",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -106,83 +376,337 @@
       "type": "Grammar A",
       "learningObjective": "Conjugate haben across all persons and use it to say what family members you have.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit04_grammar_001"],
+      "grammarRuleRefs": [
+        "unit04_grammar_001"
+      ],
       "exercises": [
         {
-          "id": "unit04_lesson_02_ex_01", "lessonId": "unit04_lesson_02", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"der Bruder\" mean?", "options": ["brother", "sister", "son", "daughter"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_005"] },
-          "tags": ["family", "recall"]
+          "id": "unit04_lesson_02_ex_01",
+          "lessonId": "unit04_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Bruder\" mean?",
+            "options": [
+              "brother",
+              "sister",
+              "son",
+              "daughter"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "family",
+            "recall"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_02", "lessonId": "unit04_lesson_02", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"die Mutter\" mean?", "options": ["mother", "father", "sister", "daughter"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_002"] },
-          "tags": ["family", "recall"]
+          "id": "unit04_lesson_02_ex_02",
+          "lessonId": "unit04_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Mutter\" mean?",
+            "options": [
+              "mother",
+              "father",
+              "sister",
+              "daughter"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_002"
+            ]
+          },
+          "tags": [
+            "family",
+            "recall"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_03", "lessonId": "unit04_lesson_02", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "ich", "right": "habe", "vocabRef": "unit04_vocab_013" },
-            { "left": "du", "right": "hast", "vocabRef": "unit04_vocab_013" },
-            { "left": "er/sie/es", "right": "hat", "vocabRef": "unit04_vocab_013" },
-            { "left": "wir", "right": "haben", "vocabRef": "unit04_vocab_013" },
-            { "left": "ihr", "right": "habt", "vocabRef": "unit04_vocab_013" }
-          ] },
-          "tags": ["haben", "conjugation"]
+          "id": "unit04_lesson_02_ex_03",
+          "lessonId": "unit04_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "ich",
+                "right": "habe",
+                "vocabRef": "unit04_vocab_013"
+              },
+              {
+                "left": "du",
+                "right": "hast",
+                "vocabRef": "unit04_vocab_013"
+              },
+              {
+                "left": "er/sie/es",
+                "right": "hat",
+                "vocabRef": "unit04_vocab_013"
+              },
+              {
+                "left": "wir",
+                "right": "haben",
+                "vocabRef": "unit04_vocab_013"
+              },
+              {
+                "left": "ihr",
+                "right": "habt",
+                "vocabRef": "unit04_vocab_013"
+              }
+            ]
+          },
+          "tags": [
+            "haben",
+            "conjugation"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_04", "lessonId": "unit04_lesson_02", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "die Mama", "right": "mom", "vocabRef": "unit04_vocab_014" },
-            { "left": "der Papa", "right": "dad", "vocabRef": "unit04_vocab_015" },
-            { "left": "die Großmutter", "right": "grandmother", "vocabRef": "unit04_vocab_016" },
-            { "left": "die Oma", "right": "grandma", "vocabRef": "unit04_vocab_017" },
-            { "left": "der Großvater", "right": "grandfather", "vocabRef": "unit04_vocab_018" }
-          ] },
-          "tags": ["family", "extended"]
+          "id": "unit04_lesson_02_ex_04",
+          "lessonId": "unit04_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Mama",
+                "right": "mom",
+                "vocabRef": "unit04_vocab_014"
+              },
+              {
+                "left": "der Papa",
+                "right": "dad",
+                "vocabRef": "unit04_vocab_015"
+              },
+              {
+                "left": "die Großmutter",
+                "right": "grandmother",
+                "vocabRef": "unit04_vocab_016"
+              },
+              {
+                "left": "die Oma",
+                "right": "grandma",
+                "vocabRef": "unit04_vocab_017"
+              },
+              {
+                "left": "der Großvater",
+                "right": "grandfather",
+                "vocabRef": "unit04_vocab_018"
+              }
+            ]
+          },
+          "tags": [
+            "family",
+            "extended"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_05", "lessonId": "unit04_lesson_02", "order": 5, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "der Opa", "right": "grandpa", "vocabRef": "unit04_vocab_019" },
-            { "left": "die Großeltern", "right": "grandparents", "vocabRef": "unit04_vocab_020" },
-            { "left": "der Onkel", "right": "uncle", "vocabRef": "unit04_vocab_021" },
-            { "left": "die Tante", "right": "aunt", "vocabRef": "unit04_vocab_022" }
-          ] },
-          "tags": ["family", "extended"]
+          "id": "unit04_lesson_02_ex_05",
+          "lessonId": "unit04_lesson_02",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Opa",
+                "right": "grandpa",
+                "vocabRef": "unit04_vocab_019"
+              },
+              {
+                "left": "die Großeltern",
+                "right": "grandparents",
+                "vocabRef": "unit04_vocab_020"
+              },
+              {
+                "left": "der Onkel",
+                "right": "uncle",
+                "vocabRef": "unit04_vocab_021"
+              },
+              {
+                "left": "die Tante",
+                "right": "aunt",
+                "vocabRef": "unit04_vocab_022"
+              }
+            ]
+          },
+          "tags": [
+            "family",
+            "extended"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_06", "lessonId": "unit04_lesson_02", "order": 6, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "der Cousin", "right": "cousin (male)", "vocabRef": "unit04_vocab_023" },
-            { "left": "die Cousine", "right": "cousin (female)", "vocabRef": "unit04_vocab_024" },
-            { "left": "das Baby", "right": "baby", "vocabRef": "unit04_vocab_025" }
-          ] },
-          "tags": ["family", "extended"]
+          "id": "unit04_lesson_02_ex_06",
+          "lessonId": "unit04_lesson_02",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Cousin",
+                "right": "cousin (male)",
+                "vocabRef": "unit04_vocab_023"
+              },
+              {
+                "left": "die Cousine",
+                "right": "cousin (female)",
+                "vocabRef": "unit04_vocab_024"
+              },
+              {
+                "left": "das Baby",
+                "right": "baby",
+                "vocabRef": "unit04_vocab_025"
+              }
+            ]
+          },
+          "tags": [
+            "family",
+            "extended"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_07", "lessonId": "unit04_lesson_02", "order": 7, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I have a brother.", "tokens": ["habe", "Ich", "einen", "Bruder", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_005"] },
-          "tags": ["haben", "word-order"]
+          "id": "unit04_lesson_02_ex_07",
+          "lessonId": "unit04_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I have a brother.",
+            "tokens": [
+              "habe",
+              "Ich",
+              "einen",
+              "Bruder",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "haben",
+            "word-order"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_08", "lessonId": "unit04_lesson_02", "order": 8, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: You have a sister.", "tokens": ["hast", "Du", "eine", "Schwester", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_006"] },
-          "tags": ["haben", "word-order"]
+          "id": "unit04_lesson_02_ex_08",
+          "lessonId": "unit04_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You have a sister.",
+            "tokens": [
+              "hast",
+              "Du",
+              "eine",
+              "Schwester",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit04_vocab_006"
+            ]
+          },
+          "tags": [
+            "haben",
+            "word-order"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_09", "lessonId": "unit04_lesson_02", "order": 9, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"haben\" goes with \"wir\"?", "options": ["haben", "habe", "hast", "hat"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_013"] },
-          "tags": ["haben", "conjugation"]
+          "id": "unit04_lesson_02_ex_09",
+          "lessonId": "unit04_lesson_02",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"haben\" goes with \"wir\"?",
+            "options": [
+              "haben",
+              "habe",
+              "hast",
+              "hat"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_013"
+            ]
+          },
+          "tags": [
+            "haben",
+            "conjugation"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_10", "lessonId": "unit04_lesson_02", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ einen Onkel.", "promptEn": "I have an uncle.", "correctAnswers": ["habe"], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_021"] },
-          "tags": ["haben", "retrieval"]
+          "id": "unit04_lesson_02_ex_10",
+          "lessonId": "unit04_lesson_02",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ einen Onkel.",
+            "promptEn": "I have an uncle.",
+            "correctAnswers": [
+              "habe"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit04_vocab_021"
+            ]
+          },
+          "tags": [
+            "haben",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit04_lesson_02_ex_11", "lessonId": "unit04_lesson_02", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Sie ___ eine Oma.", "promptEn": "She has a grandma.", "correctAnswers": ["hat"], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_017"] },
-          "tags": ["haben", "retrieval"]
+          "id": "unit04_lesson_02_ex_11",
+          "lessonId": "unit04_lesson_02",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Sie ___ eine Oma.",
+            "promptEn": "She has a grandma.",
+            "correctAnswers": [
+              "hat"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit04_vocab_017"
+            ]
+          },
+          "tags": [
+            "haben",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -194,68 +718,284 @@
       "type": "Grammar B",
       "learningObjective": "Use mein/meine and dein/deine with the correct gender agreement to say \"my X\" / \"your X,\" and recognize (not yet produce) sein (his) and ihr (her).",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit04_grammar_002"],
+      "grammarRuleRefs": [
+        "unit04_grammar_002"
+      ],
       "exercises": [
         {
-          "id": "unit04_lesson_03_ex_01", "lessonId": "unit04_lesson_03", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"die Tante\" mean?", "options": ["aunt", "uncle", "grandma", "grandpa"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_022"] },
-          "tags": ["family", "recall"]
+          "id": "unit04_lesson_03_ex_01",
+          "lessonId": "unit04_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Tante\" mean?",
+            "options": [
+              "aunt",
+              "uncle",
+              "grandma",
+              "grandpa"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_022"
+            ]
+          },
+          "tags": [
+            "family",
+            "recall"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_02", "lessonId": "unit04_lesson_03", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"der Onkel\" mean?", "options": ["uncle", "aunt", "cousin", "baby"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_021"] },
-          "tags": ["family", "recall"]
+          "id": "unit04_lesson_03_ex_02",
+          "lessonId": "unit04_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Onkel\" mean?",
+            "options": [
+              "uncle",
+              "aunt",
+              "cousin",
+              "baby"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_021"
+            ]
+          },
+          "tags": [
+            "family",
+            "recall"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_03", "lessonId": "unit04_lesson_03", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "mein Vater", "right": "my father", "vocabRef": "unit04_vocab_003" },
-            { "left": "meine Mutter", "right": "my mother", "vocabRef": "unit04_vocab_002" },
-            { "left": "dein Bruder", "right": "your brother", "vocabRef": "unit04_vocab_005" },
-            { "left": "deine Schwester", "right": "your sister", "vocabRef": "unit04_vocab_006" }
-          ] },
-          "tags": ["possessives"]
+          "id": "unit04_lesson_03_ex_03",
+          "lessonId": "unit04_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "mein Vater",
+                "right": "my father",
+                "vocabRef": "unit04_vocab_003"
+              },
+              {
+                "left": "meine Mutter",
+                "right": "my mother",
+                "vocabRef": "unit04_vocab_002"
+              },
+              {
+                "left": "dein Bruder",
+                "right": "your brother",
+                "vocabRef": "unit04_vocab_005"
+              },
+              {
+                "left": "deine Schwester",
+                "right": "your sister",
+                "vocabRef": "unit04_vocab_006"
+              },
+              {
+                "left": "unsere Familie",
+                "right": "our family",
+                "vocabRef": "unit04_vocab_049"
+              }
+            ]
+          },
+          "tags": [
+            "possessives"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_04", "lessonId": "unit04_lesson_03", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "der Junge", "right": "boy", "vocabRef": "unit04_vocab_026" },
-            { "left": "das Mädchen", "right": "girl", "vocabRef": "unit04_vocab_027" },
-            { "left": "die Verwandten", "right": "relatives", "vocabRef": "unit04_vocab_028" },
-            { "left": "wie viele", "right": "how many", "vocabRef": "unit04_vocab_029" }
-          ] },
-          "tags": ["people"]
+          "id": "unit04_lesson_03_ex_04",
+          "lessonId": "unit04_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Junge",
+                "right": "boy",
+                "vocabRef": "unit04_vocab_026"
+              },
+              {
+                "left": "das Mädchen",
+                "right": "girl",
+                "vocabRef": "unit04_vocab_027"
+              },
+              {
+                "left": "die Verwandten",
+                "right": "relatives",
+                "vocabRef": "unit04_vocab_028"
+              },
+              {
+                "left": "wie viele",
+                "right": "how many",
+                "vocabRef": "unit04_vocab_029"
+              }
+            ]
+          },
+          "tags": [
+            "people"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_05", "lessonId": "unit04_lesson_03", "order": 5, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Das ist Toms Schwester. ___ Schwester ist nett.", "options": ["Seine", "Meine", "Deine", "Unsere"], "correctIndex": 0 },
-          "tags": ["possessives", "sein-ihr-recognition"],
+          "id": "unit04_lesson_03_ex_05",
+          "lessonId": "unit04_lesson_03",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Das ist Toms Schwester. ___ Schwester ist nett.",
+            "options": [
+              "Seine",
+              "Meine",
+              "Deine",
+              "Unsere"
+            ],
+            "correctIndex": 0
+          },
+          "tags": [
+            "possessives",
+            "sein-ihr-recognition"
+          ],
           "notes": "Recognition-only introduction of 'sein' (his) as a possessive — homograph of Unit 1's verb 'sein'. Not drilled to production this unit."
         },
         {
-          "id": "unit04_lesson_03_ex_06", "lessonId": "unit04_lesson_03", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: That's my mother.", "tokens": ["ist", "Das", "meine", "Mutter", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_002"] },
-          "tags": ["possessives", "word-order"]
+          "id": "unit04_lesson_03_ex_06",
+          "lessonId": "unit04_lesson_03",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: That's my mother.",
+            "tokens": [
+              "ist",
+              "Das",
+              "meine",
+              "Mutter",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_002"
+            ]
+          },
+          "tags": [
+            "possessives",
+            "word-order"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_07", "lessonId": "unit04_lesson_03", "order": 7, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: Is that your brother?", "tokens": ["das", "Ist", "dein", "Bruder", "?"], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_005"] },
-          "tags": ["possessives", "word-order"]
+          "id": "unit04_lesson_03_ex_07",
+          "lessonId": "unit04_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Is that your brother?",
+            "tokens": [
+              "das",
+              "Ist",
+              "dein",
+              "Bruder",
+              "?"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "possessives",
+            "word-order"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_08", "lessonId": "unit04_lesson_03", "order": 8, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which possessive form goes with \"Mutter\" (feminine)?", "options": ["meine", "mein", "meinen", "meins"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_002"] },
-          "tags": ["possessives", "gender-agreement"]
+          "id": "unit04_lesson_03_ex_08",
+          "lessonId": "unit04_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which possessive form goes with \"Mutter\" (feminine)?",
+            "options": [
+              "meine",
+              "mein",
+              "meinen",
+              "meins"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_002"
+            ]
+          },
+          "tags": [
+            "possessives",
+            "gender-agreement"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_09", "lessonId": "unit04_lesson_03", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "___ Mutter ist nett.", "promptEn": "My mother is nice.", "correctAnswers": ["Meine"], "vocabRefs": ["unit04_vocab_002"] },
-          "tags": ["possessives", "retrieval"]
+          "id": "unit04_lesson_03_ex_09",
+          "lessonId": "unit04_lesson_03",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ Mutter ist nett.",
+            "promptEn": "My mother is nice.",
+            "correctAnswers": [
+              "Meine"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_002"
+            ]
+          },
+          "tags": [
+            "possessives",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit04_lesson_03_ex_10", "lessonId": "unit04_lesson_03", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ist das ___ Bruder?", "promptEn": "Is that your brother?", "correctAnswers": ["dein"], "vocabRefs": ["unit04_vocab_005"] },
-          "tags": ["possessives", "retrieval"]
+          "id": "unit04_lesson_03_ex_10",
+          "lessonId": "unit04_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ist das ___ Bruder?",
+            "promptEn": "Is that your brother?",
+            "correctAnswers": [
+              "dein"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "possessives",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -269,90 +1009,413 @@
       "xpReward": 20,
       "exercises": [
         {
-          "id": "unit04_lesson_04_ex_01", "lessonId": "unit04_lesson_04", "order": 1, "phase": "Activate", "type": "listen_and_select",
-          "payload": { "ttsText": "die Oma", "options": ["grandma", "grandpa", "mom", "dad"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_017"] },
-          "tags": ["family", "listening"]
+          "id": "unit04_lesson_04_ex_01",
+          "lessonId": "unit04_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "die Oma",
+            "options": [
+              "grandma",
+              "grandpa",
+              "mom",
+              "dad"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_017"
+            ]
+          },
+          "tags": [
+            "family",
+            "listening"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_02", "lessonId": "unit04_lesson_04", "order": 2, "phase": "Activate", "type": "listen_and_select",
-          "payload": { "ttsText": "der Onkel", "options": ["uncle", "aunt", "cousin", "boy"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_021"] },
-          "tags": ["family", "listening"]
+          "id": "unit04_lesson_04_ex_02",
+          "lessonId": "unit04_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "der Onkel",
+            "options": [
+              "uncle",
+              "aunt",
+              "cousin",
+              "boy"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_021"
+            ]
+          },
+          "tags": [
+            "family",
+            "listening"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_03", "lessonId": "unit04_lesson_04", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "freundlich", "right": "friendly", "vocabRef": "unit04_vocab_031" },
-            { "left": "lustig", "right": "funny", "vocabRef": "unit04_vocab_032" },
-            { "left": "ernst", "right": "serious", "vocabRef": "unit04_vocab_033" },
-            { "left": "klug", "right": "smart", "vocabRef": "unit04_vocab_034" },
-            { "left": "glücklich", "right": "happy", "vocabRef": "unit04_vocab_035" }
-          ] },
-          "tags": ["personality"]
+          "id": "unit04_lesson_04_ex_03",
+          "lessonId": "unit04_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "freundlich",
+                "right": "friendly",
+                "vocabRef": "unit04_vocab_031"
+              },
+              {
+                "left": "lustig",
+                "right": "funny",
+                "vocabRef": "unit04_vocab_032"
+              },
+              {
+                "left": "ernst",
+                "right": "serious",
+                "vocabRef": "unit04_vocab_033"
+              },
+              {
+                "left": "klug",
+                "right": "smart",
+                "vocabRef": "unit04_vocab_034"
+              },
+              {
+                "left": "glücklich",
+                "right": "happy",
+                "vocabRef": "unit04_vocab_035"
+              }
+            ]
+          },
+          "tags": [
+            "personality"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_04", "lessonId": "unit04_lesson_04", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "traurig", "right": "sad", "vocabRef": "unit04_vocab_036" },
-            { "left": "nervös", "right": "nervous", "vocabRef": "unit04_vocab_037" },
-            { "left": "stark", "right": "strong", "vocabRef": "unit04_vocab_038" },
-            { "left": "schwach", "right": "weak", "vocabRef": "unit04_vocab_039" },
-            { "left": "ledig", "right": "single", "vocabRef": "unit04_vocab_040" }
-          ] },
-          "tags": ["personality"]
+          "id": "unit04_lesson_04_ex_04",
+          "lessonId": "unit04_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "traurig",
+                "right": "sad",
+                "vocabRef": "unit04_vocab_036"
+              },
+              {
+                "left": "nervös",
+                "right": "nervous",
+                "vocabRef": "unit04_vocab_037"
+              },
+              {
+                "left": "stark",
+                "right": "strong",
+                "vocabRef": "unit04_vocab_038"
+              },
+              {
+                "left": "schwach",
+                "right": "weak",
+                "vocabRef": "unit04_vocab_039"
+              },
+              {
+                "left": "ledig",
+                "right": "single",
+                "vocabRef": "unit04_vocab_040"
+              }
+            ]
+          },
+          "tags": [
+            "personality"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_05", "lessonId": "unit04_lesson_04", "order": 5, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "verheiratet", "right": "married", "vocabRef": "unit04_vocab_041" },
-            { "left": "die Haare", "right": "hair", "vocabRef": "unit04_vocab_042" },
-            { "left": "blond", "right": "blonde", "vocabRef": "unit04_vocab_043" },
-            { "left": "lang", "right": "long", "vocabRef": "unit04_vocab_044" },
-            { "left": "kurz", "right": "short", "vocabRef": "unit04_vocab_045" }
-          ] },
-          "tags": ["personality", "appearance"]
+          "id": "unit04_lesson_04_ex_05",
+          "lessonId": "unit04_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "verheiratet",
+                "right": "married",
+                "vocabRef": "unit04_vocab_041"
+              },
+              {
+                "left": "die Haare",
+                "right": "hair",
+                "vocabRef": "unit04_vocab_042"
+              },
+              {
+                "left": "blond",
+                "right": "blonde",
+                "vocabRef": "unit04_vocab_043"
+              },
+              {
+                "left": "lang",
+                "right": "long",
+                "vocabRef": "unit04_vocab_044"
+              },
+              {
+                "left": "kurz",
+                "right": "short",
+                "vocabRef": "unit04_vocab_045"
+              }
+            ]
+          },
+          "tags": [
+            "personality",
+            "appearance"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_06", "lessonId": "unit04_lesson_04", "order": 6, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "die Augen", "right": "eyes", "vocabRef": "unit04_vocab_046" },
-            { "left": "kennen", "right": "to know", "vocabRef": "unit04_vocab_047" },
-            { "left": "besuchen", "right": "to visit", "vocabRef": "unit04_vocab_048" }
-          ] },
-          "tags": ["appearance", "verbs"]
+          "id": "unit04_lesson_04_ex_06",
+          "lessonId": "unit04_lesson_04",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Augen",
+                "right": "eyes",
+                "vocabRef": "unit04_vocab_046"
+              },
+              {
+                "left": "kennen",
+                "right": "to know",
+                "vocabRef": "unit04_vocab_047"
+              },
+              {
+                "left": "besuchen",
+                "right": "to visit",
+                "vocabRef": "unit04_vocab_048"
+              }
+            ]
+          },
+          "tags": [
+            "appearance",
+            "verbs"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_07", "lessonId": "unit04_lesson_04", "order": 7, "phase": "Practice", "type": "reading_comprehension",
+          "id": "unit04_lesson_04_ex_07",
+          "lessonId": "unit04_lesson_04",
+          "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Arm",
+                "right": "arm",
+                "vocabRef": "unit04_vocab_050"
+              },
+              {
+                "left": "das Bein",
+                "right": "leg",
+                "vocabRef": "unit04_vocab_051"
+              },
+              {
+                "left": "der Bauch",
+                "right": "belly",
+                "vocabRef": "unit04_vocab_052"
+              },
+              {
+                "left": "der Kopf",
+                "right": "head",
+                "vocabRef": "unit04_vocab_053"
+              },
+              {
+                "left": "der Mund",
+                "right": "mouth",
+                "vocabRef": "unit04_vocab_054"
+              }
+            ]
+          },
+          "tags": [
+            "body-parts",
+            "description"
+          ]
+        },
+        {
+          "id": "unit04_lesson_04_ex_08",
+          "lessonId": "unit04_lesson_04",
+          "order": 8,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"der Fuß\" mean?",
+            "options": [
+              "foot",
+              "hand",
+              "arm",
+              "leg"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_055"
+            ]
+          },
+          "tags": [
+            "body-parts"
+          ]
+        },
+        {
+          "id": "unit04_lesson_04_ex_09",
+          "lessonId": "unit04_lesson_04",
+          "order": 9,
+          "phase": "Practice",
+          "type": "reading_comprehension",
           "payload": {
             "passageDe": "Hallo! Ich heiße Maria. Das ist meine Familie. Ich habe einen Bruder und eine Schwester. Mein Bruder heißt Paul. Er ist lustig und freundlich. Meine Schwester heißt Lisa. Sie ist klug. Meine Mutter ist nett, und mein Vater ist stark. Ich habe auch eine Oma. Meine Oma ist alt und glücklich. Wir besuchen die Oma. Meine Familie ist klein, aber schön!",
             "wordCount": 61,
             "questions": [
-              { "promptEn": "Who is funny and friendly?", "options": ["Paul", "Lisa", "Maria", "Oma"], "correctIndex": 0 },
-              { "promptEn": "What is Lisa like?", "options": ["Smart", "Funny", "Serious", "Sad"], "correctIndex": 0 },
-              { "promptEn": "Is Maria's family big or small?", "options": ["Small", "Big", "Medium", "Not stated"], "correctIndex": 0 },
-              { "promptEn": "Does Maria have a grandmother?", "options": ["Yes", "No", "Not stated", "Two grandmothers"], "correctIndex": 0 }
+              {
+                "promptEn": "Who is funny and friendly?",
+                "options": [
+                  "Paul",
+                  "Lisa",
+                  "Maria",
+                  "Oma"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "What is Lisa like?",
+                "options": [
+                  "Smart",
+                  "Funny",
+                  "Serious",
+                  "Sad"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Is Maria's family big or small?",
+                "options": [
+                  "Small",
+                  "Big",
+                  "Medium",
+                  "Not stated"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Does Maria have a grandmother?",
+                "options": [
+                  "Yes",
+                  "No",
+                  "Not stated",
+                  "Two grandmothers"
+                ],
+                "correctIndex": 0
+              }
             ]
           },
-          "tags": ["reading", "unit-once"]
+          "tags": [
+            "reading",
+            "unit-once"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_08", "lessonId": "unit04_lesson_04", "order": 8, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Paul ist lustig.", "options": ["Paul is funny.", "Paul is serious.", "Paul is sad.", "Paul is strong."], "correctIndex": 0, "vocabRefs": ["unit04_vocab_032"] },
-          "tags": ["personality", "listening"]
+          "id": "unit04_lesson_04_ex_10",
+          "lessonId": "unit04_lesson_04",
+          "order": 10,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Paul ist lustig.",
+            "options": [
+              "Paul is funny.",
+              "Paul is serious.",
+              "Paul is sad.",
+              "Paul is strong."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_032"
+            ]
+          },
+          "tags": [
+            "personality",
+            "listening"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_09", "lessonId": "unit04_lesson_04", "order": 9, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Is Maria's grandmother happy or sad, according to the passage?", "options": ["Happy", "Sad", "Serious", "Nervous"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_035"] },
-          "tags": ["reading", "comprehension"]
+          "id": "unit04_lesson_04_ex_11",
+          "lessonId": "unit04_lesson_04",
+          "order": 11,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Is Maria's grandmother happy or sad, according to the passage?",
+            "options": [
+              "Happy",
+              "Sad",
+              "Serious",
+              "Nervous"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_035"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_10", "lessonId": "unit04_lesson_04", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Paul ist ___.", "promptEn": "Paul is funny.", "correctAnswers": ["lustig"], "vocabRefs": ["unit04_vocab_032"] },
-          "tags": ["personality", "retrieval"]
+          "id": "unit04_lesson_04_ex_12",
+          "lessonId": "unit04_lesson_04",
+          "order": 12,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Paul ist ___.",
+            "promptEn": "Paul is funny.",
+            "correctAnswers": [
+              "lustig"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_032"
+            ]
+          },
+          "tags": [
+            "personality",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit04_lesson_04_ex_11", "lessonId": "unit04_lesson_04", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Die Haare sind ___.", "promptEn": "The hair is long.", "correctAnswers": ["lang"], "vocabRefs": ["unit04_vocab_042", "unit04_vocab_044"] },
-          "tags": ["appearance", "retrieval"]
+          "id": "unit04_lesson_04_ex_13",
+          "lessonId": "unit04_lesson_04",
+          "order": 13,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Die Haare sind ___.",
+            "promptEn": "The hair is long.",
+            "correctAnswers": [
+              "lang"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_042",
+              "unit04_vocab_044"
+            ]
+          },
+          "tags": [
+            "appearance",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -365,68 +1428,301 @@
       "learningObjective": "Produce several connected sentences introducing family members and describing their personalities, and demonstrate mastery of all Unit 4 vocab and grammar to pass the unit gate.",
       "xpReward": 20,
       "unitQuizXp": 50,
-      "grammarRuleRefs": ["unit04_grammar_001", "unit04_grammar_002"],
+      "grammarRuleRefs": [
+        "unit04_grammar_001",
+        "unit04_grammar_002"
+      ],
       "exercises": [
         {
-          "id": "unit04_lesson_05_ex_01", "lessonId": "unit04_lesson_05", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"family\"?", "options": ["die Familie", "die Schwester", "der Bruder", "die Mutter"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_001"] },
-          "tags": ["mixed-review", "family"]
+          "id": "unit04_lesson_05_ex_01",
+          "lessonId": "unit04_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"family\"?",
+            "options": [
+              "die Familie",
+              "die Schwester",
+              "der Bruder",
+              "die Mutter"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_001"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "family"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_02", "lessonId": "unit04_lesson_05", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which adjective means \"happy\"?", "options": ["glücklich", "traurig", "nervös", "ernst"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_035"] },
-          "tags": ["mixed-review", "personality"]
+          "id": "unit04_lesson_05_ex_02",
+          "lessonId": "unit04_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which adjective means \"happy\"?",
+            "options": [
+              "glücklich",
+              "traurig",
+              "nervös",
+              "ernst"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_035"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "personality"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_03", "lessonId": "unit04_lesson_05", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "die Familie", "right": "family", "vocabRef": "unit04_vocab_001" },
-            { "left": "der Bruder", "right": "brother", "vocabRef": "unit04_vocab_005" },
-            { "left": "die Oma", "right": "grandma", "vocabRef": "unit04_vocab_017" },
-            { "left": "lustig", "right": "funny", "vocabRef": "unit04_vocab_032" },
-            { "left": "die Haare", "right": "hair", "vocabRef": "unit04_vocab_042" }
-          ] },
-          "tags": ["mixed-review", "consolidation"]
+          "id": "unit04_lesson_05_ex_03",
+          "lessonId": "unit04_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "die Familie",
+                "right": "family",
+                "vocabRef": "unit04_vocab_001"
+              },
+              {
+                "left": "der Bruder",
+                "right": "brother",
+                "vocabRef": "unit04_vocab_005"
+              },
+              {
+                "left": "die Oma",
+                "right": "grandma",
+                "vocabRef": "unit04_vocab_017"
+              },
+              {
+                "left": "lustig",
+                "right": "funny",
+                "vocabRef": "unit04_vocab_032"
+              },
+              {
+                "left": "die Haare",
+                "right": "hair",
+                "vocabRef": "unit04_vocab_042"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_04", "lessonId": "unit04_lesson_05", "order": 4, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: This is my family.", "tokens": ["ist", "Das", "meine", "Familie", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_001"] },
-          "tags": ["production", "possessives"]
+          "id": "unit04_lesson_05_ex_04",
+          "lessonId": "unit04_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: This is my family.",
+            "tokens": [
+              "ist",
+              "Das",
+              "meine",
+              "Familie",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_001"
+            ]
+          },
+          "tags": [
+            "production",
+            "possessives"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_05", "lessonId": "unit04_lesson_05", "order": 5, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I have a brother.", "tokens": ["habe", "Ich", "einen", "Bruder", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_005"] },
-          "tags": ["production", "haben"]
+          "id": "unit04_lesson_05_ex_05",
+          "lessonId": "unit04_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I have a brother.",
+            "tokens": [
+              "habe",
+              "Ich",
+              "einen",
+              "Bruder",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_013",
+              "unit04_vocab_005"
+            ]
+          },
+          "tags": [
+            "production",
+            "haben"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_06", "lessonId": "unit04_lesson_05", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: My brother is funny.", "tokens": ["ist", "Mein", "Bruder", "lustig", "."], "correctOrder": [1, 2, 0, 3, 4], "vocabRefs": ["unit04_vocab_005", "unit04_vocab_032"] },
-          "tags": ["production", "description"]
+          "id": "unit04_lesson_05_ex_06",
+          "lessonId": "unit04_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: My brother is funny.",
+            "tokens": [
+              "ist",
+              "Mein",
+              "Bruder",
+              "lustig",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              2,
+              0,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit04_vocab_005",
+              "unit04_vocab_032"
+            ]
+          },
+          "tags": [
+            "production",
+            "description"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_07", "lessonId": "unit04_lesson_05", "order": 7, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Meine Schwester ist klug.", "options": ["My sister is smart.", "My brother is serious.", "My mother is nice.", "My father is strong."], "correctIndex": 0, "vocabRefs": ["unit04_vocab_006", "unit04_vocab_034"] },
-          "tags": ["mixed-review", "listening"]
+          "id": "unit04_lesson_05_ex_07",
+          "lessonId": "unit04_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Meine Schwester ist klug.",
+            "options": [
+              "My sister is smart.",
+              "My brother is serious.",
+              "My mother is nice.",
+              "My father is strong."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit04_vocab_006",
+              "unit04_vocab_034"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_08", "lessonId": "unit04_lesson_05", "order": 8, "phase": "Produce", "type": "listen_and_type",
-          "payload": { "ttsText": "Ich habe eine Schwester.", "correctAnswers": ["Ich habe eine Schwester", "Ich habe eine Schwester."], "allowSlowReplay": true },
-          "tags": ["dictation", "production"]
+          "id": "unit04_lesson_05_ex_08",
+          "lessonId": "unit04_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich habe eine Schwester.",
+            "correctAnswers": [
+              "Ich habe eine Schwester",
+              "Ich habe eine Schwester."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_09", "lessonId": "unit04_lesson_05", "order": 9, "phase": "Produce", "type": "listen_and_type",
-          "payload": { "ttsText": "Meine Mutter ist nett.", "correctAnswers": ["Meine Mutter ist nett", "Meine Mutter ist nett."], "allowSlowReplay": true },
-          "tags": ["dictation", "production"]
+          "id": "unit04_lesson_05_ex_09",
+          "lessonId": "unit04_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Meine Mutter ist nett.",
+            "correctAnswers": [
+              "Meine Mutter ist nett",
+              "Meine Mutter ist nett."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_10", "lessonId": "unit04_lesson_05", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Mein Vater ist ___.", "promptEn": "My father is strong.", "correctAnswers": ["stark"], "vocabRefs": ["unit04_vocab_003", "unit04_vocab_038"] },
-          "tags": ["production", "retrieval"]
+          "id": "unit04_lesson_05_ex_10",
+          "lessonId": "unit04_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Mein Vater ist ___.",
+            "promptEn": "My father is strong.",
+            "correctAnswers": [
+              "stark"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_003",
+              "unit04_vocab_038"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit04_lesson_05_ex_11", "lessonId": "unit04_lesson_05", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "___ Schwester ist klug.", "promptEn": "My sister is smart.", "correctAnswers": ["Meine"], "vocabRefs": ["unit04_vocab_006"] },
-          "tags": ["production", "retrieval"]
+          "id": "unit04_lesson_05_ex_11",
+          "lessonId": "unit04_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "___ Schwester ist klug.",
+            "promptEn": "My sister is smart.",
+            "correctAnswers": [
+              "Meine"
+            ],
+            "vocabRefs": [
+              "unit04_vocab_006"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         }
       ]
     }
@@ -436,32 +1732,279 @@
     "unitId": "unit_04",
     "passThreshold": 0.7,
     "items": [
-      { "id": "unit04_quiz_ex_01", "order": 1, "type": "multiple_choice", "objectiveTag": "family_vocab",
-        "payload": { "promptDe": null, "promptEn": "What does \"die Schwester\" mean?", "options": ["sister", "brother", "mother", "daughter"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_006"] } },
-      { "id": "unit04_quiz_ex_02", "order": 2, "type": "multiple_choice", "objectiveTag": "family_vocab",
-        "payload": { "promptDe": null, "promptEn": "What does \"der Onkel\" mean?", "options": ["uncle", "aunt", "cousin", "grandpa"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_021"] } },
-      { "id": "unit04_quiz_ex_03", "order": 3, "type": "fill_in_blank", "objectiveTag": "haben_conjugation",
-        "payload": { "sentenceDe": "Ich ___ einen Bruder.", "promptEn": "I have a brother.", "correctAnswers": ["habe"], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_005"] } },
-      { "id": "unit04_quiz_ex_04", "order": 4, "type": "multiple_choice", "objectiveTag": "haben_conjugation",
-        "payload": { "promptDe": null, "promptEn": "Which form of \"haben\" goes with \"sie\" (she)?", "options": ["hat", "habe", "hast", "haben"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_013"] } },
-      { "id": "unit04_quiz_ex_05", "order": 5, "type": "fill_in_blank", "objectiveTag": "einen_companion_form",
-        "payload": { "sentenceDe": "Ich habe ___ Bruder.", "promptEn": "I have a brother.", "correctAnswers": ["einen"], "vocabRefs": ["unit04_vocab_005"] } },
-      { "id": "unit04_quiz_ex_06", "order": 6, "type": "tap_to_build", "objectiveTag": "haben_conjugation",
-        "payload": { "promptEn": "Build: Do you have a sister?", "tokens": ["du", "Hast", "eine", "Schwester", "?"], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_013", "unit04_vocab_006"] } },
-      { "id": "unit04_quiz_ex_07", "order": 7, "type": "fill_in_blank", "objectiveTag": "possessive_agreement",
-        "payload": { "sentenceDe": "___ Mutter ist nett.", "promptEn": "My mother is nice.", "correctAnswers": ["Meine"], "vocabRefs": ["unit04_vocab_002"] } },
-      { "id": "unit04_quiz_ex_08", "order": 8, "type": "multiple_choice", "objectiveTag": "possessive_agreement",
-        "payload": { "promptDe": null, "promptEn": "Which form goes with \"Bruder\" (masculine)?", "options": ["mein", "meine", "meinen", "meins"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_005"] } },
-      { "id": "unit04_quiz_ex_09", "order": 9, "type": "tap_to_build", "objectiveTag": "possessive_agreement",
-        "payload": { "promptEn": "Build: Is that your brother?", "tokens": ["das", "Ist", "dein", "Bruder", "?"], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit04_vocab_005"] } },
-      { "id": "unit04_quiz_ex_10", "order": 10, "type": "multiple_choice", "objectiveTag": "personality_vocab",
-        "payload": { "promptDe": null, "promptEn": "What does \"lustig\" mean?", "options": ["funny", "sad", "serious", "smart"], "correctIndex": 0, "vocabRefs": ["unit04_vocab_032"] } },
-      { "id": "unit04_quiz_ex_11", "order": 11, "type": "listen_and_select", "objectiveTag": "personality_vocab",
-        "payload": { "ttsText": "Das Kind ist traurig.", "options": ["The child is sad.", "The child is happy.", "The child is funny.", "The child is strong."], "correctIndex": 0, "vocabRefs": ["unit04_vocab_008", "unit04_vocab_036"] } },
-      { "id": "unit04_quiz_ex_12", "order": 12, "type": "multiple_choice", "objectiveTag": "unit1_3_interleave",
-        "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"wir\"?", "options": ["sind", "bin", "bist", "ist"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_025"] } },
-      { "id": "unit04_quiz_ex_13", "order": 13, "type": "listen_and_select", "objectiveTag": "unit1_3_interleave",
-        "payload": { "ttsText": "Der Hund ist klein.", "options": ["The dog is small.", "The cat is big.", "The bird is small.", "The dog is big."], "correctIndex": 0, "vocabRefs": ["unit03_vocab_018", "unit03_vocab_048"] } }
+      {
+        "id": "unit04_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "family_vocab",
+        "remediationSourceLessonId": "unit04_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"die Schwester\" mean?",
+          "options": [
+            "sister",
+            "brother",
+            "mother",
+            "daughter"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_006"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "family_vocab",
+        "remediationSourceLessonId": "unit04_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"der Onkel\" mean?",
+          "options": [
+            "uncle",
+            "aunt",
+            "cousin",
+            "grandpa"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_021"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "haben_conjugation",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich ___ einen Bruder.",
+          "promptEn": "I have a brother.",
+          "correctAnswers": [
+            "habe"
+          ],
+          "vocabRefs": [
+            "unit04_vocab_013",
+            "unit04_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "haben_conjugation",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"haben\" goes with \"sie\" (she)?",
+          "options": [
+            "hat",
+            "habe",
+            "hast",
+            "haben"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_05",
+        "order": 5,
+        "type": "fill_in_blank",
+        "objectiveTag": "einen_companion_form",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "sentenceDe": "Ich habe ___ Bruder.",
+          "promptEn": "I have a brother.",
+          "correctAnswers": [
+            "einen"
+          ],
+          "vocabRefs": [
+            "unit04_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_06",
+        "order": 6,
+        "type": "tap_to_build",
+        "objectiveTag": "haben_conjugation",
+        "remediationSourceLessonId": "unit04_lesson_02",
+        "payload": {
+          "promptEn": "Build: Do you have a sister?",
+          "tokens": [
+            "du",
+            "Hast",
+            "eine",
+            "Schwester",
+            "?"
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit04_vocab_013",
+            "unit04_vocab_006"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_07",
+        "order": 7,
+        "type": "fill_in_blank",
+        "objectiveTag": "possessive_agreement",
+        "remediationSourceLessonId": "unit04_lesson_03",
+        "payload": {
+          "sentenceDe": "___ Mutter ist nett.",
+          "promptEn": "My mother is nice.",
+          "correctAnswers": [
+            "Meine"
+          ],
+          "vocabRefs": [
+            "unit04_vocab_002"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_08",
+        "order": 8,
+        "type": "multiple_choice",
+        "objectiveTag": "possessive_agreement",
+        "remediationSourceLessonId": "unit04_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form goes with \"Bruder\" (masculine)?",
+          "options": [
+            "mein",
+            "meine",
+            "meinen",
+            "meins"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_09",
+        "order": 9,
+        "type": "tap_to_build",
+        "objectiveTag": "possessive_agreement",
+        "remediationSourceLessonId": "unit04_lesson_03",
+        "payload": {
+          "promptEn": "Build: Is that your brother?",
+          "tokens": [
+            "das",
+            "Ist",
+            "dein",
+            "Bruder",
+            "?"
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit04_vocab_005"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_10",
+        "order": 10,
+        "type": "multiple_choice",
+        "objectiveTag": "personality_vocab",
+        "remediationSourceLessonId": "unit04_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"lustig\" mean?",
+          "options": [
+            "funny",
+            "sad",
+            "serious",
+            "smart"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_032"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_11",
+        "order": 11,
+        "type": "listen_and_select",
+        "objectiveTag": "personality_vocab",
+        "remediationSourceLessonId": "unit04_lesson_04",
+        "payload": {
+          "ttsText": "Das Kind ist traurig.",
+          "options": [
+            "The child is sad.",
+            "The child is happy.",
+            "The child is funny.",
+            "The child is strong."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit04_vocab_008",
+            "unit04_vocab_036"
+          ]
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "objectiveTag": "unit1_3_interleave",
+        "remediationSourceLessonId": "unit01_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"sein\" goes with \"wir\"?",
+          "options": [
+            "sind",
+            "bin",
+            "bist",
+            "ist"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": []
+        }
+      },
+      {
+        "id": "unit04_quiz_ex_13",
+        "order": 13,
+        "type": "listen_and_select",
+        "objectiveTag": "unit1_3_interleave",
+        "remediationSourceLessonId": "unit03_lesson_04",
+        "payload": {
+          "ttsText": "Der Hund ist klein.",
+          "options": [
+            "The dog is small.",
+            "The cat is big.",
+            "The bird is small.",
+            "The dog is big."
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit03_vocab_018",
+            "unit03_vocab_048"
+          ]
+        }
+      }
     ]
   }
 }

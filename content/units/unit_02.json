@@ -33,66 +33,271 @@
       "xpReward": 20,
       "exercises": [
         {
-          "id": "unit02_lesson_01_ex_01", "lessonId": "unit02_lesson_01", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Guten Tag\" mean?", "options": ["good day / hello (formal)", "goodbye", "please", "thank you"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_003"] },
-          "tags": ["unit01-recall", "greetings"]
+          "id": "unit02_lesson_01_ex_01",
+          "lessonId": "unit02_lesson_01",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Guten Tag\" mean?",
+            "options": [
+              "good day / hello (formal)",
+              "goodbye",
+              "please",
+              "thank you"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_003"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "greetings"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_02", "lessonId": "unit02_lesson_01", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"zehn\" mean?", "options": ["ten", "two", "seven", "twelve"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_053"] },
-          "tags": ["unit01-recall", "numbers"]
+          "id": "unit02_lesson_01_ex_02",
+          "lessonId": "unit02_lesson_01",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"zehn\" mean?",
+            "options": [
+              "ten",
+              "two",
+              "seven",
+              "twelve"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_053"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "numbers"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_03", "lessonId": "unit02_lesson_01", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "das Hobby", "right": "hobby", "vocabRef": "unit02_vocab_001" },
-            { "left": "die Musik", "right": "music", "vocabRef": "unit02_vocab_002" },
-            { "left": "der Sport", "right": "sport", "vocabRef": "unit02_vocab_003" },
-            { "left": "der Fußball", "right": "football / soccer", "vocabRef": "unit02_vocab_004" },
-            { "left": "das Buch", "right": "book", "vocabRef": "unit02_vocab_005" }
-          ] },
-          "tags": ["hobbies"]
+          "id": "unit02_lesson_01_ex_03",
+          "lessonId": "unit02_lesson_01",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Hobby",
+                "right": "hobby",
+                "vocabRef": "unit02_vocab_001"
+              },
+              {
+                "left": "die Musik",
+                "right": "music",
+                "vocabRef": "unit02_vocab_002"
+              },
+              {
+                "left": "der Sport",
+                "right": "sport",
+                "vocabRef": "unit02_vocab_003"
+              },
+              {
+                "left": "der Fußball",
+                "right": "football / soccer",
+                "vocabRef": "unit02_vocab_004"
+              },
+              {
+                "left": "das Buch",
+                "right": "book",
+                "vocabRef": "unit02_vocab_005"
+              }
+            ]
+          },
+          "tags": [
+            "hobbies"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_04", "lessonId": "unit02_lesson_01", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "der Film", "right": "film / movie", "vocabRef": "unit02_vocab_006" },
-            { "left": "der Freund", "right": "friend (m)", "vocabRef": "unit02_vocab_007" },
-            { "left": "die Freundin", "right": "friend (f)", "vocabRef": "unit02_vocab_008" },
-            { "left": "die Schule", "right": "school", "vocabRef": "unit02_vocab_009" },
-            { "left": "die Person", "right": "person", "vocabRef": "unit02_vocab_010" }
-          ] },
-          "tags": ["people"]
+          "id": "unit02_lesson_01_ex_04",
+          "lessonId": "unit02_lesson_01",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "der Film",
+                "right": "film / movie",
+                "vocabRef": "unit02_vocab_006"
+              },
+              {
+                "left": "der Freund",
+                "right": "friend (m)",
+                "vocabRef": "unit02_vocab_007"
+              },
+              {
+                "left": "die Freundin",
+                "right": "friend (f)",
+                "vocabRef": "unit02_vocab_008"
+              },
+              {
+                "left": "die Schule",
+                "right": "school",
+                "vocabRef": "unit02_vocab_009"
+              },
+              {
+                "left": "die Person",
+                "right": "person",
+                "vocabRef": "unit02_vocab_010"
+              }
+            ]
+          },
+          "tags": [
+            "people"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_05", "lessonId": "unit02_lesson_01", "order": 5, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"toll\" mean?", "options": ["great / cool", "boring", "interesting", "sad"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_011"] },
-          "tags": ["hobbies"]
+          "id": "unit02_lesson_01_ex_05",
+          "lessonId": "unit02_lesson_01",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"toll\" mean?",
+            "options": [
+              "great / cool",
+              "boring",
+              "interesting",
+              "sad"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_011"
+            ]
+          },
+          "tags": [
+            "hobbies"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_06", "lessonId": "unit02_lesson_01", "order": 6, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"book\"?", "options": ["das Buch", "der Film", "die Musik", "der Sport"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_005"] },
-          "tags": ["hobbies"]
+          "id": "unit02_lesson_01_ex_06",
+          "lessonId": "unit02_lesson_01",
+          "order": 6,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"book\"?",
+            "options": [
+              "das Buch",
+              "der Film",
+              "die Musik",
+              "der Sport"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_005"
+            ]
+          },
+          "tags": [
+            "hobbies"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_07", "lessonId": "unit02_lesson_01", "order": 7, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which word means \"friend (f)\"?", "options": ["die Freundin", "der Freund", "die Schule", "die Person"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_008"] },
-          "tags": ["people"]
+          "id": "unit02_lesson_01_ex_07",
+          "lessonId": "unit02_lesson_01",
+          "order": 7,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which word means \"friend (f)\"?",
+            "options": [
+              "die Freundin",
+              "der Freund",
+              "die Schule",
+              "die Person"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_008"
+            ]
+          },
+          "tags": [
+            "people"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_08", "lessonId": "unit02_lesson_01", "order": 8, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Film", "options": ["film / movie", "friend", "book", "music"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_006"] },
-          "tags": ["hobbies", "listening", "discrimination"]
+          "id": "unit02_lesson_01_ex_08",
+          "lessonId": "unit02_lesson_01",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Film",
+            "options": [
+              "film / movie",
+              "friend",
+              "book",
+              "music"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_006"
+            ]
+          },
+          "tags": [
+            "hobbies",
+            "listening",
+            "discrimination"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_09", "lessonId": "unit02_lesson_01", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Mein ___ ist Musik.", "promptEn": "My hobby is music.", "correctAnswers": ["Hobby"], "vocabRefs": ["unit02_vocab_001"] },
-          "tags": ["hobbies", "retrieval"]
+          "id": "unit02_lesson_01_ex_09",
+          "lessonId": "unit02_lesson_01",
+          "order": 9,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Mein ___ ist Musik.",
+            "promptEn": "My hobby is music.",
+            "correctAnswers": [
+              "Hobby"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_001"
+            ]
+          },
+          "tags": [
+            "hobbies",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit02_lesson_01_ex_10", "lessonId": "unit02_lesson_01", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich spiele ___.", "promptEn": "I play football.", "correctAnswers": ["Fußball"], "vocabRefs": ["unit02_vocab_004"] },
-          "tags": ["hobbies", "retrieval"]
+          "id": "unit02_lesson_01_ex_10",
+          "lessonId": "unit02_lesson_01",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich spiele ___.",
+            "promptEn": "I play football.",
+            "correctAnswers": [
+              "Fußball"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "hobbies",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -104,69 +309,311 @@
       "type": "Grammar A",
       "learningObjective": "Apply the regular present-tense verb endings (-e, -st, -t, -en, -t, -en) across six new verbs, and use auch/nicht/aber to connect simple statements.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit02_grammar_001"],
+      "grammarRuleRefs": [
+        "unit02_grammar_001"
+      ],
       "exercises": [
         {
-          "id": "unit02_lesson_02_ex_01", "lessonId": "unit02_lesson_02", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"sein\" goes with \"ihr\"?", "options": ["seid", "sind", "ist", "bist"], "correctIndex": 0, "vocabRefs": [] },
-          "tags": ["unit01-recall", "sein"]
+          "id": "unit02_lesson_02_ex_01",
+          "lessonId": "unit02_lesson_02",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"sein\" goes with \"ihr\"?",
+            "options": [
+              "seid",
+              "sind",
+              "ist",
+              "bist"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": []
+          },
+          "tags": [
+            "unit01-recall",
+            "sein"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_02", "lessonId": "unit02_lesson_02", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Fußball\" mean?", "options": ["football / soccer", "book", "music", "sport"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_004"] },
-          "tags": ["hobbies", "recall"]
+          "id": "unit02_lesson_02_ex_02",
+          "lessonId": "unit02_lesson_02",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Fußball\" mean?",
+            "options": [
+              "football / soccer",
+              "book",
+              "music",
+              "sport"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "hobbies",
+            "recall"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_03", "lessonId": "unit02_lesson_02", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "wohnen", "right": "to live / reside", "vocabRef": "unit02_vocab_012" },
-            { "left": "lernen", "right": "to learn", "vocabRef": "unit02_vocab_013" },
-            { "left": "arbeiten", "right": "to work", "vocabRef": "unit02_vocab_014" },
-            { "left": "spielen", "right": "to play", "vocabRef": "unit02_vocab_015" },
-            { "left": "machen", "right": "to do / make", "vocabRef": "unit02_vocab_016" }
-          ] },
-          "tags": ["regular-verbs"]
+          "id": "unit02_lesson_02_ex_03",
+          "lessonId": "unit02_lesson_02",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "wohnen",
+                "right": "to live / reside",
+                "vocabRef": "unit02_vocab_012"
+              },
+              {
+                "left": "lernen",
+                "right": "to learn",
+                "vocabRef": "unit02_vocab_013"
+              },
+              {
+                "left": "arbeiten",
+                "right": "to work",
+                "vocabRef": "unit02_vocab_014"
+              },
+              {
+                "left": "spielen",
+                "right": "to play",
+                "vocabRef": "unit02_vocab_015"
+              },
+              {
+                "left": "machen",
+                "right": "to do / make",
+                "vocabRef": "unit02_vocab_016"
+              }
+            ]
+          },
+          "tags": [
+            "regular-verbs"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_04", "lessonId": "unit02_lesson_02", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "brauchen", "right": "to need", "vocabRef": "unit02_vocab_017" },
-            { "left": "auch", "right": "also / too", "vocabRef": "unit02_vocab_018" },
-            { "left": "nicht", "right": "not", "vocabRef": "unit02_vocab_019" },
-            { "left": "aber", "right": "but", "vocabRef": "unit02_vocab_020" },
-            { "left": "die Stadt", "right": "city / town", "vocabRef": "unit02_vocab_021" }
-          ] },
-          "tags": ["regular-verbs", "connectors"]
+          "id": "unit02_lesson_02_ex_04",
+          "lessonId": "unit02_lesson_02",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "brauchen",
+                "right": "to need",
+                "vocabRef": "unit02_vocab_017"
+              },
+              {
+                "left": "auch",
+                "right": "also / too",
+                "vocabRef": "unit02_vocab_018"
+              },
+              {
+                "left": "nicht",
+                "right": "not",
+                "vocabRef": "unit02_vocab_019"
+              },
+              {
+                "left": "aber",
+                "right": "but",
+                "vocabRef": "unit02_vocab_020"
+              },
+              {
+                "left": "die Stadt",
+                "right": "city / town",
+                "vocabRef": "unit02_vocab_021"
+              }
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "connectors"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_05", "lessonId": "unit02_lesson_02", "order": 5, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"die Arbeit\" mean?", "options": ["work / job (noun)", "city", "school", "hobby"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_022"] },
-          "tags": ["regular-verbs"]
+          "id": "unit02_lesson_02_ex_05",
+          "lessonId": "unit02_lesson_02",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Arbeit\" mean?",
+            "options": [
+              "work / job (noun)",
+              "city",
+              "school",
+              "hobby"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_022"
+            ]
+          },
+          "tags": [
+            "regular-verbs"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_06", "lessonId": "unit02_lesson_02", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I live in Berlin.", "tokens": ["wohne", "Ich", "in", "Berlin"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit02_vocab_012", "unit02_vocab_023"] },
-          "tags": ["regular-verbs", "word-order", "fixed-phrase"]
+          "id": "unit02_lesson_02_ex_06",
+          "lessonId": "unit02_lesson_02",
+          "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "lernen",
+                "right": "to learn",
+                "vocabRef": "unit02_vocab_013"
+              },
+              {
+                "left": "Deutsch",
+                "right": "German (language)",
+                "vocabRef": "unit02_vocab_036"
+              }
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "vocabulary"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_07", "lessonId": "unit02_lesson_02", "order": 7, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: You play football.", "tokens": ["spielst", "Du", "Fußball"], "correctOrder": [1, 0, 2], "vocabRefs": ["unit02_vocab_015", "unit02_vocab_004"] },
-          "tags": ["regular-verbs", "word-order"]
+          "id": "unit02_lesson_02_ex_07",
+          "lessonId": "unit02_lesson_02",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I live in Berlin.",
+            "tokens": [
+              "wohne",
+              "Ich",
+              "in",
+              "Berlin"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit02_vocab_012",
+              "unit02_vocab_023"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "word-order",
+            "fixed-phrase"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_08", "lessonId": "unit02_lesson_02", "order": 8, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"lernen\" goes with \"er\"?", "options": ["lernt", "lerne", "lernst", "lernen"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_013"] },
-          "tags": ["regular-verbs"]
+          "id": "unit02_lesson_02_ex_08",
+          "lessonId": "unit02_lesson_02",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: You play football.",
+            "tokens": [
+              "spielst",
+              "Du",
+              "Fußball"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2
+            ],
+            "vocabRefs": [
+              "unit02_vocab_015",
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "word-order"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_09", "lessonId": "unit02_lesson_02", "order": 9, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Er ___ Deutsch.", "promptEn": "He learns German.", "correctAnswers": ["lernt"], "vocabRefs": ["unit02_vocab_013", "unit02_vocab_036"] },
-          "tags": ["regular-verbs", "retrieval"]
+          "id": "unit02_lesson_02_ex_09",
+          "lessonId": "unit02_lesson_02",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"lernen\" goes with \"er\"?",
+            "options": [
+              "lernt",
+              "lerne",
+              "lernst",
+              "lernen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_013"
+            ]
+          },
+          "tags": [
+            "regular-verbs"
+          ]
         },
         {
-          "id": "unit02_lesson_02_ex_10", "lessonId": "unit02_lesson_02", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Wir ___ in München.", "promptEn": "We live in Munich.", "correctAnswers": ["wohnen"], "vocabRefs": ["unit02_vocab_012"] },
-          "tags": ["regular-verbs", "retrieval"]
+          "id": "unit02_lesson_02_ex_10",
+          "lessonId": "unit02_lesson_02",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Er ___ Deutsch.",
+            "promptEn": "He learns German.",
+            "correctAnswers": [
+              "lernt"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_013",
+              "unit02_vocab_036"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "retrieval"
+          ]
+        },
+        {
+          "id": "unit02_lesson_02_ex_11",
+          "lessonId": "unit02_lesson_02",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Wir ___ in München.",
+            "promptEn": "We live in Munich.",
+            "correctAnswers": [
+              "wohnen"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_012"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -178,74 +625,315 @@
       "type": "Grammar B",
       "learningObjective": "Ask and answer full w-questions with verb-second inversion, and state which languages you speak.",
       "xpReward": 20,
-      "grammarRuleRefs": ["unit02_grammar_002"],
+      "grammarRuleRefs": [
+        "unit02_grammar_002"
+      ],
       "exercises": [
         {
-          "id": "unit02_lesson_03_ex_01", "lessonId": "unit02_lesson_03", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Wie heißt du?\" mean?", "options": ["What's your name?", "Where are you from?", "How are you?", "Goodbye"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_029"] },
-          "tags": ["unit01-recall", "question-words"]
+          "id": "unit02_lesson_03_ex_01",
+          "lessonId": "unit02_lesson_03",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Wie heißt du?\" mean?",
+            "options": [
+              "What's your name?",
+              "Where are you from?",
+              "How are you?",
+              "Goodbye"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_029"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "question-words"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_02", "lessonId": "unit02_lesson_03", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"Woher kommst du?\" mean?", "options": ["Where are you from?", "What's your name?", "How old are you?", "What do you do?"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_030"] },
-          "tags": ["unit01-recall", "question-words"]
+          "id": "unit02_lesson_03_ex_02",
+          "lessonId": "unit02_lesson_03",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"Woher kommst du?\" mean?",
+            "options": [
+              "Where are you from?",
+              "What's your name?",
+              "How old are you?",
+              "What do you do?"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_030"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "question-words"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_03", "lessonId": "unit02_lesson_03", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "was", "right": "what", "vocabRef": "unit02_vocab_024" },
-            { "left": "wo", "right": "where", "vocabRef": "unit02_vocab_025" },
-            { "left": "wann", "right": "when", "vocabRef": "unit02_vocab_026" },
-            { "left": "warum", "right": "why", "vocabRef": "unit02_vocab_027" },
-            { "left": "lieben", "right": "to love", "vocabRef": "unit02_vocab_028" }
-          ] },
-          "tags": ["question-words"]
+          "id": "unit02_lesson_03_ex_03",
+          "lessonId": "unit02_lesson_03",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "was",
+                "right": "what",
+                "vocabRef": "unit02_vocab_024"
+              },
+              {
+                "left": "wo",
+                "right": "where",
+                "vocabRef": "unit02_vocab_025"
+              },
+              {
+                "left": "wann",
+                "right": "when",
+                "vocabRef": "unit02_vocab_026"
+              },
+              {
+                "left": "warum",
+                "right": "why",
+                "vocabRef": "unit02_vocab_027"
+              },
+              {
+                "left": "lieben",
+                "right": "to love",
+                "vocabRef": "unit02_vocab_028"
+              }
+            ]
+          },
+          "tags": [
+            "question-words"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_04", "lessonId": "unit02_lesson_03", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "hören", "right": "to hear / listen", "vocabRef": "unit02_vocab_029" },
-            { "left": "kochen", "right": "to cook", "vocabRef": "unit02_vocab_030" },
-            { "left": "studieren", "right": "to study (university)", "vocabRef": "unit02_vocab_031" },
-            { "left": "singen", "right": "to sing", "vocabRef": "unit02_vocab_032" },
-            { "left": "tanzen", "right": "to dance", "vocabRef": "unit02_vocab_033" }
-          ] },
-          "tags": ["regular-verbs"]
+          "id": "unit02_lesson_03_ex_04",
+          "lessonId": "unit02_lesson_03",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "hören",
+                "right": "to hear / listen",
+                "vocabRef": "unit02_vocab_029"
+              },
+              {
+                "left": "kochen",
+                "right": "to cook",
+                "vocabRef": "unit02_vocab_030"
+              },
+              {
+                "left": "studieren",
+                "right": "to study (university)",
+                "vocabRef": "unit02_vocab_031"
+              },
+              {
+                "left": "singen",
+                "right": "to sing",
+                "vocabRef": "unit02_vocab_032"
+              },
+              {
+                "left": "tanzen",
+                "right": "to dance",
+                "vocabRef": "unit02_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "regular-verbs"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_05", "lessonId": "unit02_lesson_03", "order": 5, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"die Sprache\" mean?", "options": ["language", "school", "music", "book"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_034"] },
-          "tags": ["languages"]
+          "id": "unit02_lesson_03_ex_05",
+          "lessonId": "unit02_lesson_03",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Sprache\" mean?",
+            "options": [
+              "language",
+              "school",
+              "music",
+              "book"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_034"
+            ]
+          },
+          "tags": [
+            "languages"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_06", "lessonId": "unit02_lesson_03", "order": 6, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"sprechen\" mean?", "options": ["to speak", "to sing", "to dance", "to cook"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_037"] },
-          "tags": ["languages"]
+          "id": "unit02_lesson_03_ex_06",
+          "lessonId": "unit02_lesson_03",
+          "order": 6,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"sprechen\" mean?",
+            "options": [
+              "to speak",
+              "to sing",
+              "to dance",
+              "to cook"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_037"
+            ]
+          },
+          "tags": [
+            "languages"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_07", "lessonId": "unit02_lesson_03", "order": 7, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: What do you do?", "tokens": ["machst", "Was", "du", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit02_vocab_024", "unit02_vocab_016"] },
-          "tags": ["question-words", "word-order", "inversion"]
+          "id": "unit02_lesson_03_ex_07",
+          "lessonId": "unit02_lesson_03",
+          "order": 7,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: What do you do?",
+            "tokens": [
+              "machst",
+              "Was",
+              "du",
+              "?"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit02_vocab_024",
+              "unit02_vocab_016"
+            ]
+          },
+          "tags": [
+            "question-words",
+            "word-order",
+            "inversion"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_08", "lessonId": "unit02_lesson_03", "order": 8, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: Where do you live?", "tokens": ["wohnst", "Wo", "du", "?"], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit02_vocab_025", "unit02_vocab_012"] },
-          "tags": ["question-words", "word-order", "inversion"]
+          "id": "unit02_lesson_03_ex_08",
+          "lessonId": "unit02_lesson_03",
+          "order": 8,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: Where do you live?",
+            "tokens": [
+              "wohnst",
+              "Wo",
+              "du",
+              "?"
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit02_vocab_025",
+              "unit02_vocab_012"
+            ]
+          },
+          "tags": [
+            "question-words",
+            "word-order",
+            "inversion"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_09", "lessonId": "unit02_lesson_03", "order": 9, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Wann arbeitest du?", "options": ["When do you work?", "Why are you learning German?", "What do you do?", "Where do you live?"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_026"] },
-          "tags": ["question-words", "listening"]
+          "id": "unit02_lesson_03_ex_09",
+          "lessonId": "unit02_lesson_03",
+          "order": 9,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Wann arbeitest du?",
+            "options": [
+              "When do you work?",
+              "Why are you learning German?",
+              "What do you do?",
+              "Where do you live?"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_026"
+            ]
+          },
+          "tags": [
+            "question-words",
+            "listening"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_10", "lessonId": "unit02_lesson_03", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ Deutsch.", "promptEn": "I speak German.", "correctAnswers": ["spreche"], "vocabRefs": ["unit02_vocab_037", "unit02_vocab_036"] },
-          "tags": ["languages", "retrieval"]
+          "id": "unit02_lesson_03_ex_10",
+          "lessonId": "unit02_lesson_03",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Deutsch.",
+            "promptEn": "I speak German.",
+            "correctAnswers": [
+              "spreche"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_037",
+              "unit02_vocab_036"
+            ]
+          },
+          "tags": [
+            "languages",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit02_lesson_03_ex_11", "lessonId": "unit02_lesson_03", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ Musik.", "promptEn": "I listen to music.", "correctAnswers": ["höre"], "vocabRefs": ["unit02_vocab_029", "unit02_vocab_002"] },
-          "tags": ["regular-verbs", "retrieval"]
+          "id": "unit02_lesson_03_ex_11",
+          "lessonId": "unit02_lesson_03",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Musik.",
+            "promptEn": "I listen to music.",
+            "correctAnswers": [
+              "höre"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_029",
+              "unit02_vocab_002"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -259,80 +947,331 @@
       "xpReward": 20,
       "exercises": [
         {
-          "id": "unit02_lesson_04_ex_01", "lessonId": "unit02_lesson_04", "order": 1, "phase": "Activate", "type": "listen_and_select",
-          "payload": { "ttsText": "zwanzig", "options": ["twenty", "two", "seven", "twelve"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_056"] },
-          "tags": ["unit01-recall", "numbers", "listening"]
+          "id": "unit02_lesson_04_ex_01",
+          "lessonId": "unit02_lesson_04",
+          "order": 1,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "zwanzig",
+            "options": [
+              "twenty",
+              "two",
+              "seven",
+              "twelve"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit01_vocab_056"
+            ]
+          },
+          "tags": [
+            "unit01-recall",
+            "numbers",
+            "listening"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_02", "lessonId": "unit02_lesson_04", "order": 2, "phase": "Activate", "type": "listen_and_select",
-          "payload": { "ttsText": "Du lernst.", "options": ["You learn.", "You play.", "You work.", "You live."], "correctIndex": 0, "vocabRefs": ["unit02_vocab_013"] },
-          "tags": ["regular-verbs", "listening"]
+          "id": "unit02_lesson_04_ex_02",
+          "lessonId": "unit02_lesson_04",
+          "order": 2,
+          "phase": "Activate",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Du lernst.",
+            "options": [
+              "You learn.",
+              "You play.",
+              "You work.",
+              "You live."
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_013"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "listening"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_03", "lessonId": "unit02_lesson_04", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "30", "right": "dreißig", "vocabRef": "unit02_vocab_038" },
-            { "left": "40", "right": "vierzig", "vocabRef": "unit02_vocab_039" },
-            { "left": "50", "right": "fünfzig", "vocabRef": "unit02_vocab_040" },
-            { "left": "60", "right": "sechzig", "vocabRef": "unit02_vocab_041" },
-            { "left": "70", "right": "siebzig", "vocabRef": "unit02_vocab_042" }
-          ] },
-          "tags": ["numbers"]
+          "id": "unit02_lesson_04_ex_03",
+          "lessonId": "unit02_lesson_04",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "30",
+                "right": "dreißig",
+                "vocabRef": "unit02_vocab_038"
+              },
+              {
+                "left": "40",
+                "right": "vierzig",
+                "vocabRef": "unit02_vocab_039"
+              },
+              {
+                "left": "50",
+                "right": "fünfzig",
+                "vocabRef": "unit02_vocab_040"
+              },
+              {
+                "left": "60",
+                "right": "sechzig",
+                "vocabRef": "unit02_vocab_041"
+              },
+              {
+                "left": "70",
+                "right": "siebzig",
+                "vocabRef": "unit02_vocab_042"
+              }
+            ]
+          },
+          "tags": [
+            "numbers"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_04", "lessonId": "unit02_lesson_04", "order": 4, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "80", "right": "achtzig", "vocabRef": "unit02_vocab_043" },
-            { "left": "90", "right": "neunzig", "vocabRef": "unit02_vocab_044" },
-            { "left": "100", "right": "hundert", "vocabRef": "unit02_vocab_045" },
-            { "left": "das Jahr", "right": "year", "vocabRef": "unit02_vocab_046" },
-            { "left": "alt", "right": "old", "vocabRef": "unit02_vocab_047" }
-          ] },
-          "tags": ["numbers", "age"]
+          "id": "unit02_lesson_04_ex_04",
+          "lessonId": "unit02_lesson_04",
+          "order": 4,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "80",
+                "right": "achtzig",
+                "vocabRef": "unit02_vocab_043"
+              },
+              {
+                "left": "90",
+                "right": "neunzig",
+                "vocabRef": "unit02_vocab_044"
+              },
+              {
+                "left": "100",
+                "right": "hundert",
+                "vocabRef": "unit02_vocab_045"
+              },
+              {
+                "left": "das Jahr",
+                "right": "year",
+                "vocabRef": "unit02_vocab_046"
+              },
+              {
+                "left": "alt",
+                "right": "old",
+                "vocabRef": "unit02_vocab_047"
+              }
+            ]
+          },
+          "tags": [
+            "numbers",
+            "age"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_05", "lessonId": "unit02_lesson_04", "order": 5, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"die Universität\" mean?", "options": ["university", "school", "city", "work"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_048"] },
-          "tags": ["academic", "fixed-phrase"]
+          "id": "unit02_lesson_04_ex_05",
+          "lessonId": "unit02_lesson_04",
+          "order": 5,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"die Universität\" mean?",
+            "options": [
+              "university",
+              "school",
+              "city",
+              "work"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_048"
+            ]
+          },
+          "tags": [
+            "academic",
+            "fixed-phrase"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_06", "lessonId": "unit02_lesson_04", "order": 6, "phase": "Present", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"langweilig\" mean?", "options": ["boring", "interesting", "great", "old"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_052"] },
-          "tags": ["adjectives"]
+          "id": "unit02_lesson_04_ex_06",
+          "lessonId": "unit02_lesson_04",
+          "order": 6,
+          "phase": "Present",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"langweilig\" mean?",
+            "options": [
+              "boring",
+              "interesting",
+              "great",
+              "old"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_052"
+            ]
+          },
+          "tags": [
+            "adjectives"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_07", "lessonId": "unit02_lesson_04", "order": 7, "phase": "Practice", "type": "reading_comprehension",
+          "id": "unit02_lesson_04_ex_07",
+          "lessonId": "unit02_lesson_04",
+          "order": 7,
+          "phase": "Practice",
+          "type": "reading_comprehension",
           "payload": {
             "passageDe": "Hallo! Wie heißt du? — Ich heiße Maya. Ich komme aus Indien, aber ich wohne in Berlin. — Wie alt bist du? — Ich bin zwanzig Jahre alt. Was machst du? — Ich studiere an der Universität. Ich spiele auch Fußball. Fußball ist interessant. Sprichst du Deutsch? — Ja, ich spreche Deutsch und Englisch. — Toll! Tschüss, Maya! — Auf Wiedersehen!",
             "wordCount": 54,
             "questions": [
-              { "promptEn": "Where does Maya live?", "options": ["Berlin", "Munich", "India", "Vienna"], "correctIndex": 0 },
-              { "promptEn": "How old is Maya?", "options": ["Twenty", "Thirty", "Forty", "Fifteen"], "correctIndex": 0 },
-              { "promptEn": "Where does Maya study?", "options": ["At the university", "At school", "Nowhere", "At home"], "correctIndex": 0 },
-              { "promptEn": "Which languages does Maya speak?", "options": ["German and English", "Only German", "Only English", "French"], "correctIndex": 0 }
+              {
+                "promptEn": "Where does Maya live?",
+                "options": [
+                  "Berlin",
+                  "Munich",
+                  "India",
+                  "Vienna"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "How old is Maya?",
+                "options": [
+                  "Twenty",
+                  "Thirty",
+                  "Forty",
+                  "Fifteen"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Where does Maya study?",
+                "options": [
+                  "At the university",
+                  "At school",
+                  "Nowhere",
+                  "At home"
+                ],
+                "correctIndex": 0
+              },
+              {
+                "promptEn": "Which languages does Maya speak?",
+                "options": [
+                  "German and English",
+                  "Only German",
+                  "Only English",
+                  "French"
+                ],
+                "correctIndex": 0
+              }
             ]
           },
-          "tags": ["reading", "unit-once", "fixed-phrase"]
+          "tags": [
+            "reading",
+            "unit-once",
+            "fixed-phrase"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_08", "lessonId": "unit02_lesson_04", "order": 8, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "siebzig", "options": ["seventy", "sixty", "eighty", "seventeen"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_042"] },
-          "tags": ["numbers", "listening"]
+          "id": "unit02_lesson_04_ex_08",
+          "lessonId": "unit02_lesson_04",
+          "order": 8,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "siebzig",
+            "options": [
+              "seventy",
+              "sixty",
+              "eighty",
+              "seventeen"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_042"
+            ]
+          },
+          "tags": [
+            "numbers",
+            "listening"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_09", "lessonId": "unit02_lesson_04", "order": 9, "phase": "Practice", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Is football boring or interesting to Maya?", "options": ["Interesting", "Boring", "She doesn't say", "Both"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_051"] },
-          "tags": ["reading", "comprehension"]
+          "id": "unit02_lesson_04_ex_09",
+          "lessonId": "unit02_lesson_04",
+          "order": 9,
+          "phase": "Practice",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Is football boring or interesting to Maya?",
+            "options": [
+              "Interesting",
+              "Boring",
+              "She doesn't say",
+              "Both"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_051"
+            ]
+          },
+          "tags": [
+            "reading",
+            "comprehension"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_10", "lessonId": "unit02_lesson_04", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich bin ___ Jahre alt.", "promptEn": "I am twenty years old.", "correctAnswers": ["zwanzig"], "vocabRefs": ["unit01_vocab_056", "unit02_vocab_046"] },
-          "tags": ["age", "retrieval"]
+          "id": "unit02_lesson_04_ex_10",
+          "lessonId": "unit02_lesson_04",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin ___ Jahre alt.",
+            "promptEn": "I am twenty years old.",
+            "correctAnswers": [
+              "zwanzig"
+            ],
+            "vocabRefs": [
+              "unit01_vocab_056",
+              "unit02_vocab_046"
+            ]
+          },
+          "tags": [
+            "age",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit02_lesson_04_ex_11", "lessonId": "unit02_lesson_04", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Vierzig, fünfzig, ___.", "promptEn": "Forty, fifty, sixty.", "correctAnswers": ["sechzig"], "vocabRefs": ["unit02_vocab_041"] },
-          "tags": ["numbers", "retrieval"]
+          "id": "unit02_lesson_04_ex_11",
+          "lessonId": "unit02_lesson_04",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Vierzig, fünfzig, ___.",
+            "promptEn": "Forty, fifty, sixty.",
+            "correctAnswers": [
+              "sechzig"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_041"
+            ]
+          },
+          "tags": [
+            "numbers",
+            "retrieval"
+          ]
         }
       ]
     },
@@ -345,68 +1284,304 @@
       "learningObjective": "Produce a multi-sentence self-introduction (name, origin, residence, age, study/activity, hobby) and demonstrate mastery of all Unit 2 vocab and grammar to pass the unit gate.",
       "xpReward": 20,
       "unitQuizXp": 50,
-      "grammarRuleRefs": ["unit02_grammar_001", "unit02_grammar_002"],
+      "grammarRuleRefs": [
+        "unit02_grammar_001",
+        "unit02_grammar_002"
+      ],
       "exercises": [
         {
-          "id": "unit02_lesson_05_ex_01", "lessonId": "unit02_lesson_05", "order": 1, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "Which form of \"wohnen\" goes with \"wir\"?", "options": ["wohnen", "wohnt", "wohnst", "wohne"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_012"] },
-          "tags": ["regular-verbs", "mixed-review"]
+          "id": "unit02_lesson_05_ex_01",
+          "lessonId": "unit02_lesson_05",
+          "order": 1,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "Which form of \"wohnen\" goes with \"wir\"?",
+            "options": [
+              "wohnen",
+              "wohnt",
+              "wohnst",
+              "wohne"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_012"
+            ]
+          },
+          "tags": [
+            "regular-verbs",
+            "mixed-review"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_02", "lessonId": "unit02_lesson_05", "order": 2, "phase": "Activate", "type": "multiple_choice",
-          "payload": { "promptDe": null, "promptEn": "What does \"hundert\" mean?", "options": ["hundred", "thousand", "ten", "fifty"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_045"] },
-          "tags": ["numbers", "mixed-review"]
+          "id": "unit02_lesson_05_ex_02",
+          "lessonId": "unit02_lesson_05",
+          "order": 2,
+          "phase": "Activate",
+          "type": "multiple_choice",
+          "payload": {
+            "promptDe": null,
+            "promptEn": "What does \"hundert\" mean?",
+            "options": [
+              "hundred",
+              "thousand",
+              "ten",
+              "fifty"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_045"
+            ]
+          },
+          "tags": [
+            "numbers",
+            "mixed-review"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_03", "lessonId": "unit02_lesson_05", "order": 3, "phase": "Present", "type": "match_pairs",
-          "payload": { "pairs": [
-            { "left": "das Hobby", "right": "hobby", "vocabRef": "unit02_vocab_001" },
-            { "left": "wohnen", "right": "to live", "vocabRef": "unit02_vocab_012" },
-            { "left": "was", "right": "what", "vocabRef": "unit02_vocab_024" },
-            { "left": "das Jahr", "right": "year", "vocabRef": "unit02_vocab_046" },
-            { "left": "die Sprache", "right": "language", "vocabRef": "unit02_vocab_034" }
-          ] },
-          "tags": ["mixed-review", "consolidation"]
+          "id": "unit02_lesson_05_ex_03",
+          "lessonId": "unit02_lesson_05",
+          "order": 3,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "das Hobby",
+                "right": "hobby",
+                "vocabRef": "unit02_vocab_001"
+              },
+              {
+                "left": "wohnen",
+                "right": "to live",
+                "vocabRef": "unit02_vocab_012"
+              },
+              {
+                "left": "was",
+                "right": "what",
+                "vocabRef": "unit02_vocab_024"
+              },
+              {
+                "left": "das Jahr",
+                "right": "year",
+                "vocabRef": "unit02_vocab_046"
+              },
+              {
+                "left": "die Sprache",
+                "right": "language",
+                "vocabRef": "unit02_vocab_034"
+              }
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "consolidation"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_04", "lessonId": "unit02_lesson_05", "order": 4, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I live in Berlin.", "tokens": ["wohne", "Ich", "in", "Berlin", "."], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit02_vocab_012", "unit02_vocab_023"] },
-          "tags": ["production", "self-intro", "fixed-phrase"]
+          "id": "unit02_lesson_05_ex_04",
+          "lessonId": "unit02_lesson_05",
+          "order": 4,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I live in Berlin.",
+            "tokens": [
+              "wohne",
+              "Ich",
+              "in",
+              "Berlin",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "vocabRefs": [
+              "unit02_vocab_012",
+              "unit02_vocab_023"
+            ]
+          },
+          "tags": [
+            "production",
+            "self-intro",
+            "fixed-phrase"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_05", "lessonId": "unit02_lesson_05", "order": 5, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I am twenty years old.", "tokens": ["bin", "Ich", "zwanzig", "Jahre", "alt", "."], "correctOrder": [1, 0, 2, 3, 4, 5], "vocabRefs": ["unit01_vocab_056", "unit02_vocab_046", "unit02_vocab_047"] },
-          "tags": ["production", "self-intro", "age"]
+          "id": "unit02_lesson_05_ex_05",
+          "lessonId": "unit02_lesson_05",
+          "order": 5,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I am twenty years old.",
+            "tokens": [
+              "bin",
+              "Ich",
+              "zwanzig",
+              "Jahre",
+              "alt",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "vocabRefs": [
+              "unit01_vocab_056",
+              "unit02_vocab_046",
+              "unit02_vocab_047"
+            ]
+          },
+          "tags": [
+            "production",
+            "self-intro",
+            "age"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_06", "lessonId": "unit02_lesson_05", "order": 6, "phase": "Practice", "type": "tap_to_build",
-          "payload": { "promptEn": "Build: I play football.", "tokens": ["spiele", "Ich", "Fußball", "."], "correctOrder": [1, 0, 2, 3], "vocabRefs": ["unit02_vocab_015", "unit02_vocab_004"] },
-          "tags": ["production", "self-intro"]
+          "id": "unit02_lesson_05_ex_06",
+          "lessonId": "unit02_lesson_05",
+          "order": 6,
+          "phase": "Practice",
+          "type": "tap_to_build",
+          "payload": {
+            "promptEn": "Build: I play football.",
+            "tokens": [
+              "spiele",
+              "Ich",
+              "Fußball",
+              "."
+            ],
+            "correctOrder": [
+              1,
+              0,
+              2,
+              3
+            ],
+            "vocabRefs": [
+              "unit02_vocab_015",
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "production",
+            "self-intro"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_07", "lessonId": "unit02_lesson_05", "order": 7, "phase": "Practice", "type": "listen_and_select",
-          "payload": { "ttsText": "Ich heiße Maya. Ich wohne in Berlin.", "options": ["Introducing name and residence", "Asking for directions", "Counting numbers", "Saying goodbye"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_012"] },
-          "tags": ["mixed-review", "listening"]
+          "id": "unit02_lesson_05_ex_07",
+          "lessonId": "unit02_lesson_05",
+          "order": 7,
+          "phase": "Practice",
+          "type": "listen_and_select",
+          "payload": {
+            "ttsText": "Ich heiße Maya. Ich wohne in Berlin.",
+            "options": [
+              "Introducing name and residence",
+              "Asking for directions",
+              "Counting numbers",
+              "Saying goodbye"
+            ],
+            "correctIndex": 0,
+            "vocabRefs": [
+              "unit02_vocab_012"
+            ]
+          },
+          "tags": [
+            "mixed-review",
+            "listening"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_08", "lessonId": "unit02_lesson_05", "order": 8, "phase": "Produce", "type": "listen_and_type",
-          "payload": { "ttsText": "Ich wohne in Berlin.", "correctAnswers": ["Ich wohne in Berlin", "Ich wohne in Berlin."], "allowSlowReplay": true },
-          "tags": ["dictation", "production"]
+          "id": "unit02_lesson_05_ex_08",
+          "lessonId": "unit02_lesson_05",
+          "order": 8,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Ich wohne in Berlin.",
+            "correctAnswers": [
+              "Ich wohne in Berlin",
+              "Ich wohne in Berlin."
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_09", "lessonId": "unit02_lesson_05", "order": 9, "phase": "Produce", "type": "listen_and_type",
-          "payload": { "ttsText": "Was machst du?", "correctAnswers": ["Was machst du", "Was machst du?"], "allowSlowReplay": true },
-          "tags": ["dictation", "production"]
+          "id": "unit02_lesson_05_ex_09",
+          "lessonId": "unit02_lesson_05",
+          "order": 9,
+          "phase": "Produce",
+          "type": "listen_and_type",
+          "payload": {
+            "ttsText": "Was machst du?",
+            "correctAnswers": [
+              "Was machst du",
+              "Was machst du?"
+            ],
+            "allowSlowReplay": true
+          },
+          "tags": [
+            "dictation",
+            "production"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_10", "lessonId": "unit02_lesson_05", "order": 10, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich bin zwanzig Jahre ___.", "promptEn": "I am twenty years old.", "correctAnswers": ["alt"], "vocabRefs": ["unit02_vocab_047"] },
-          "tags": ["production", "retrieval"]
+          "id": "unit02_lesson_05_ex_10",
+          "lessonId": "unit02_lesson_05",
+          "order": 10,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich bin zwanzig Jahre ___.",
+            "promptEn": "I am twenty years old.",
+            "correctAnswers": [
+              "alt"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_047"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         },
         {
-          "id": "unit02_lesson_05_ex_11", "lessonId": "unit02_lesson_05", "order": 11, "phase": "Produce", "type": "fill_in_blank",
-          "payload": { "sentenceDe": "Ich ___ Fußball.", "promptEn": "I play football.", "correctAnswers": ["spiele"], "vocabRefs": ["unit02_vocab_015", "unit02_vocab_004"] },
-          "tags": ["production", "retrieval"]
+          "id": "unit02_lesson_05_ex_11",
+          "lessonId": "unit02_lesson_05",
+          "order": 11,
+          "phase": "Produce",
+          "type": "fill_in_blank",
+          "payload": {
+            "sentenceDe": "Ich ___ Fußball.",
+            "promptEn": "I play football.",
+            "correctAnswers": [
+              "spiele"
+            ],
+            "vocabRefs": [
+              "unit02_vocab_015",
+              "unit02_vocab_004"
+            ]
+          },
+          "tags": [
+            "production",
+            "retrieval"
+          ]
         }
       ]
     }
@@ -416,32 +1591,269 @@
     "unitId": "unit_02",
     "passThreshold": 0.7,
     "items": [
-      { "id": "unit02_quiz_ex_01", "order": 1, "type": "multiple_choice", "objectiveTag": "hobby_people_vocab",
-        "payload": { "promptDe": null, "promptEn": "What does \"der Freund\" mean?", "options": ["friend (m)", "friend (f)", "person", "book"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_007"] } },
-      { "id": "unit02_quiz_ex_02", "order": 2, "type": "multiple_choice", "objectiveTag": "hobby_people_vocab",
-        "payload": { "promptDe": null, "promptEn": "What does \"die Schule\" mean?", "options": ["school", "city", "university", "work"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_009"] } },
-      { "id": "unit02_quiz_ex_03", "order": 3, "type": "fill_in_blank", "objectiveTag": "regular_verb_conjugation",
-        "payload": { "sentenceDe": "Du ___ Deutsch.", "promptEn": "You learn German.", "correctAnswers": ["lernst"], "vocabRefs": ["unit02_vocab_013"] } },
-      { "id": "unit02_quiz_ex_04", "order": 4, "type": "multiple_choice", "objectiveTag": "regular_verb_conjugation",
-        "payload": { "promptDe": null, "promptEn": "Which form of \"machen\" goes with \"wir\"?", "options": ["machen", "macht", "machst", "mache"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_016"] } },
-      { "id": "unit02_quiz_ex_05", "order": 5, "type": "tap_to_build", "objectiveTag": "w_questions",
-        "payload": { "promptEn": "Build: Why are you learning German?", "tokens": ["lernst", "Warum", "du", "Deutsch", "?"], "correctOrder": [1, 0, 2, 3, 4], "vocabRefs": ["unit02_vocab_027", "unit02_vocab_036"] } },
-      { "id": "unit02_quiz_ex_06", "order": 6, "type": "fill_in_blank", "objectiveTag": "w_questions",
-        "payload": { "sentenceDe": "___ wohnst du?", "promptEn": "Where do you live?", "correctAnswers": ["Wo"], "vocabRefs": ["unit02_vocab_025"] } },
-      { "id": "unit02_quiz_ex_07", "order": 7, "type": "multiple_choice", "objectiveTag": "numbers_30_100_age",
-        "payload": { "promptDe": null, "promptEn": "What does \"neunzig\" mean?", "options": ["ninety", "nineteen", "nine", "ninety-one"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_044"] } },
-      { "id": "unit02_quiz_ex_08", "order": 8, "type": "fill_in_blank", "objectiveTag": "numbers_30_100_age",
-        "payload": { "sentenceDe": "Wie ___ bist du?", "promptEn": "How old are you?", "correctAnswers": ["alt"], "vocabRefs": ["unit02_vocab_047"] } },
-      { "id": "unit02_quiz_ex_09", "order": 9, "type": "multiple_choice", "objectiveTag": "sprechen_language",
-        "payload": { "promptDe": null, "promptEn": "What does \"Sprichst du Deutsch?\" mean?", "options": ["Do you speak German?", "Do you learn German?", "Do you live in Germany?", "Are you German?"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_037"] } },
-      { "id": "unit02_quiz_ex_10", "order": 10, "type": "fill_in_blank", "objectiveTag": "sprechen_language",
-        "payload": { "sentenceDe": "Ich spreche Deutsch ___ Englisch.", "promptEn": "I speak German and English.", "correctAnswers": ["und"], "vocabRefs": ["unit01_vocab_033"] } },
-      { "id": "unit02_quiz_ex_11", "order": 11, "type": "listen_and_select", "objectiveTag": "unit01_interleave",
-        "payload": { "ttsText": "Wie heißt du?", "options": ["What's your name?", "Where are you from?", "How old are you?", "What do you do?"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_029"] } },
-      { "id": "unit02_quiz_ex_12", "order": 12, "type": "multiple_choice", "objectiveTag": "unit01_interleave",
-        "payload": { "promptDe": null, "promptEn": "What does \"zwölf\" mean?", "options": ["twelve", "two", "twenty", "seven"], "correctIndex": 0, "vocabRefs": ["unit01_vocab_055"] } },
-      { "id": "unit02_quiz_ex_13", "order": 13, "type": "multiple_choice", "objectiveTag": "hobby_people_vocab",
-        "payload": { "promptDe": null, "promptEn": "Which word means \"great / cool\"?", "options": ["toll", "Buch", "Film", "Person"], "correctIndex": 0, "vocabRefs": ["unit02_vocab_011"] } }
+      {
+        "id": "unit02_quiz_ex_01",
+        "order": 1,
+        "type": "multiple_choice",
+        "objectiveTag": "hobby_people_vocab",
+        "remediationSourceLessonId": "unit02_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"der Freund\" mean?",
+          "options": [
+            "friend (m)",
+            "friend (f)",
+            "person",
+            "book"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_007"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_02",
+        "order": 2,
+        "type": "multiple_choice",
+        "objectiveTag": "hobby_people_vocab",
+        "remediationSourceLessonId": "unit02_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"die Schule\" mean?",
+          "options": [
+            "school",
+            "city",
+            "university",
+            "work"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_009"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_03",
+        "order": 3,
+        "type": "fill_in_blank",
+        "objectiveTag": "regular_verb_conjugation",
+        "remediationSourceLessonId": "unit02_lesson_02",
+        "payload": {
+          "sentenceDe": "Du ___ Deutsch.",
+          "promptEn": "You learn German.",
+          "correctAnswers": [
+            "lernst"
+          ],
+          "vocabRefs": [
+            "unit02_vocab_013"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_04",
+        "order": 4,
+        "type": "multiple_choice",
+        "objectiveTag": "regular_verb_conjugation",
+        "remediationSourceLessonId": "unit02_lesson_02",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which form of \"machen\" goes with \"wir\"?",
+          "options": [
+            "machen",
+            "macht",
+            "machst",
+            "mache"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_016"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_05",
+        "order": 5,
+        "type": "tap_to_build",
+        "objectiveTag": "w_questions",
+        "remediationSourceLessonId": "unit02_lesson_03",
+        "payload": {
+          "promptEn": "Build: Why are you learning German?",
+          "tokens": [
+            "lernst",
+            "Warum",
+            "du",
+            "Deutsch",
+            "?"
+          ],
+          "correctOrder": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vocabRefs": [
+            "unit02_vocab_027",
+            "unit02_vocab_036"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_06",
+        "order": 6,
+        "type": "fill_in_blank",
+        "objectiveTag": "w_questions",
+        "remediationSourceLessonId": "unit02_lesson_03",
+        "payload": {
+          "sentenceDe": "___ wohnst du?",
+          "promptEn": "Where do you live?",
+          "correctAnswers": [
+            "Wo"
+          ],
+          "vocabRefs": [
+            "unit02_vocab_025"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_07",
+        "order": 7,
+        "type": "multiple_choice",
+        "objectiveTag": "numbers_30_100_age",
+        "remediationSourceLessonId": "unit02_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"neunzig\" mean?",
+          "options": [
+            "ninety",
+            "nineteen",
+            "nine",
+            "ninety-one"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_044"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_08",
+        "order": 8,
+        "type": "fill_in_blank",
+        "objectiveTag": "numbers_30_100_age",
+        "remediationSourceLessonId": "unit02_lesson_04",
+        "payload": {
+          "sentenceDe": "Wie ___ bist du?",
+          "promptEn": "How old are you?",
+          "correctAnswers": [
+            "alt"
+          ],
+          "vocabRefs": [
+            "unit02_vocab_047"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_09",
+        "order": 9,
+        "type": "multiple_choice",
+        "objectiveTag": "sprechen_language",
+        "remediationSourceLessonId": "unit02_lesson_03",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"Sprichst du Deutsch?\" mean?",
+          "options": [
+            "Do you speak German?",
+            "Do you learn German?",
+            "Do you live in Germany?",
+            "Are you German?"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_037"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_10",
+        "order": 10,
+        "type": "fill_in_blank",
+        "objectiveTag": "sprechen_language",
+        "remediationSourceLessonId": "unit02_lesson_03",
+        "payload": {
+          "sentenceDe": "Ich spreche Deutsch ___ Englisch.",
+          "promptEn": "I speak German and English.",
+          "correctAnswers": [
+            "und"
+          ],
+          "vocabRefs": [
+            "unit01_vocab_033"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_11",
+        "order": 11,
+        "type": "listen_and_select",
+        "objectiveTag": "unit01_interleave",
+        "remediationSourceLessonId": "unit01_lesson_03",
+        "payload": {
+          "ttsText": "Wie heißt du?",
+          "options": [
+            "What's your name?",
+            "Where are you from?",
+            "How old are you?",
+            "What do you do?"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_029"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_12",
+        "order": 12,
+        "type": "multiple_choice",
+        "objectiveTag": "unit01_interleave",
+        "remediationSourceLessonId": "unit01_lesson_04",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "What does \"zwölf\" mean?",
+          "options": [
+            "twelve",
+            "two",
+            "twenty",
+            "seven"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit01_vocab_055"
+          ]
+        }
+      },
+      {
+        "id": "unit02_quiz_ex_13",
+        "order": 13,
+        "type": "multiple_choice",
+        "objectiveTag": "hobby_people_vocab",
+        "remediationSourceLessonId": "unit02_lesson_01",
+        "payload": {
+          "promptDe": null,
+          "promptEn": "Which word means \"great / cool\"?",
+          "options": [
+            "toll",
+            "Buch",
+            "Film",
+            "Person"
+          ],
+          "correctIndex": 0,
+          "vocabRefs": [
+            "unit02_vocab_011"
+          ]
+        }
+      }
     ]
   }
 }
