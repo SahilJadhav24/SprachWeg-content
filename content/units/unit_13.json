@@ -655,6 +655,36 @@
           "id": "unit13_lesson_02_ex_06",
           "lessonId": "unit13_lesson_02",
           "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "Sie dürfen",
+                "right": "you (formal) may",
+                "vocabRef": "unit13_vocab_031"
+              },
+              {
+                "left": "Sie sollen",
+                "right": "you (formal) should",
+                "vocabRef": "unit13_vocab_032"
+              },
+              {
+                "left": "Sie wollen",
+                "right": "you (formal) want to",
+                "vocabRef": "unit13_vocab_033"
+              }
+            ]
+          },
+          "tags": [
+            "modals",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit13_lesson_02_ex_07",
+          "lessonId": "unit13_lesson_02",
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -684,9 +714,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_07",
+          "id": "unit13_lesson_02_ex_08",
           "lessonId": "unit13_lesson_02",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -714,9 +744,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_08",
+          "id": "unit13_lesson_02_ex_09",
           "lessonId": "unit13_lesson_02",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -746,9 +776,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_09",
+          "id": "unit13_lesson_02_ex_10",
           "lessonId": "unit13_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -770,9 +800,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_10",
+          "id": "unit13_lesson_02_ex_11",
           "lessonId": "unit13_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -793,9 +823,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_11",
+          "id": "unit13_lesson_02_ex_12",
           "lessonId": "unit13_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -813,9 +843,9 @@
           ]
         },
         {
-          "id": "unit13_lesson_02_ex_12",
+          "id": "unit13_lesson_02_ex_13",
           "lessonId": "unit13_lesson_02",
-          "order": 12,
+          "order": 13,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

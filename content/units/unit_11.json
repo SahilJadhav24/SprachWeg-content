@@ -492,6 +492,32 @@
           "id": "unit11_lesson_02_ex_05",
           "lessonId": "unit11_lesson_02",
           "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "sie (they)",
+                "right": "werden",
+                "vocabRef": "unit11_vocab_020"
+              },
+              {
+                "left": "Sie (formal)",
+                "right": "werden",
+                "vocabRef": "unit11_vocab_020"
+              }
+            ]
+          },
+          "tags": [
+            "werden",
+            "conjugation",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit11_lesson_02_ex_06",
+          "lessonId": "unit11_lesson_02",
+          "order": 6,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -519,9 +545,9 @@
           ]
         },
         {
-          "id": "unit11_lesson_02_ex_06",
+          "id": "unit11_lesson_02_ex_07",
           "lessonId": "unit11_lesson_02",
-          "order": 6,
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -554,9 +580,9 @@
           "notes": "Drills adverb-first subject-verb inversion (since Unit 1) combined with the new infinitive-at-the-end placement."
         },
         {
-          "id": "unit11_lesson_02_ex_07",
+          "id": "unit11_lesson_02_ex_08",
           "lessonId": "unit11_lesson_02",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -579,9 +605,9 @@
           ]
         },
         {
-          "id": "unit11_lesson_02_ex_08",
+          "id": "unit11_lesson_02_ex_09",
           "lessonId": "unit11_lesson_02",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -602,9 +628,9 @@
           ]
         },
         {
-          "id": "unit11_lesson_02_ex_09",
+          "id": "unit11_lesson_02_ex_10",
           "lessonId": "unit11_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -624,9 +650,9 @@
           ]
         },
         {
-          "id": "unit11_lesson_02_ex_10",
+          "id": "unit11_lesson_02_ex_11",
           "lessonId": "unit11_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

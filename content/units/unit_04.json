@@ -579,6 +579,37 @@
           "id": "unit04_lesson_02_ex_07",
           "lessonId": "unit04_lesson_02",
           "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "wir",
+                "right": "haben",
+                "vocabRef": "unit04_vocab_013"
+              },
+              {
+                "left": "sie (they)",
+                "right": "haben",
+                "vocabRef": "unit01_vocab_023"
+              },
+              {
+                "left": "Sie (formal)",
+                "right": "haben",
+                "vocabRef": "unit01_vocab_024"
+              }
+            ]
+          },
+          "tags": [
+            "haben",
+            "conjugation",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit04_lesson_02_ex_08",
+          "lessonId": "unit04_lesson_02",
+          "order": 8,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -608,9 +639,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_02_ex_08",
+          "id": "unit04_lesson_02_ex_09",
           "lessonId": "unit04_lesson_02",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -640,9 +671,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_02_ex_09",
+          "id": "unit04_lesson_02_ex_10",
           "lessonId": "unit04_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -665,9 +696,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_02_ex_10",
+          "id": "unit04_lesson_02_ex_11",
           "lessonId": "unit04_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -689,9 +720,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_02_ex_11",
+          "id": "unit04_lesson_02_ex_12",
           "lessonId": "unit04_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -711,9 +742,9 @@
           ]
         },
         {
-          "id": "unit04_lesson_02_ex_12",
+          "id": "unit04_lesson_02_ex_13",
           "lessonId": "unit04_lesson_02",
-          "order": 12,
+          "order": 13,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

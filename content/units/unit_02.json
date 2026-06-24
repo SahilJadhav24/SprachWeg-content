@@ -481,6 +481,11 @@
                 "left": "Deutsch",
                 "right": "German (language)",
                 "vocabRef": "unit02_vocab_036"
+              },
+              {
+                "left": "in",
+                "right": "in (fixed phrase with place names)",
+                "vocabRef": "unit02_vocab_023"
               }
             ]
           },

@@ -613,6 +613,32 @@
           "id": "unit07_lesson_02_ex_07",
           "lessonId": "unit07_lesson_02",
           "order": 7,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "sie möchten",
+                "right": "they would like",
+                "vocabRef": "unit07_vocab_015"
+              },
+              {
+                "left": "Sie möchten",
+                "right": "you (formal) would like",
+                "vocabRef": "unit07_vocab_015"
+              }
+            ]
+          },
+          "tags": [
+            "moechten",
+            "conjugation",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_02_ex_08",
+          "lessonId": "unit07_lesson_02",
+          "order": 8,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -644,9 +670,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_02_ex_08",
+          "id": "unit07_lesson_02_ex_09",
           "lessonId": "unit07_lesson_02",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -676,9 +702,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_02_ex_09",
+          "id": "unit07_lesson_02_ex_10",
           "lessonId": "unit07_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -701,9 +727,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_02_ex_10",
+          "id": "unit07_lesson_02_ex_11",
           "lessonId": "unit07_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -724,9 +750,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_02_ex_11",
+          "id": "unit07_lesson_02_ex_12",
           "lessonId": "unit07_lesson_02",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -746,9 +772,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_02_ex_12",
+          "id": "unit07_lesson_02_ex_13",
           "lessonId": "unit07_lesson_02",
-          "order": 12,
+          "order": 13,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -914,6 +940,32 @@
           "id": "unit07_lesson_03_ex_05",
           "lessonId": "unit07_lesson_03",
           "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "sie mögen",
+                "right": "they like",
+                "vocabRef": "unit07_vocab_027"
+              },
+              {
+                "left": "Sie mögen",
+                "right": "you (formal) like",
+                "vocabRef": "unit07_vocab_027"
+              }
+            ]
+          },
+          "tags": [
+            "mogen",
+            "conjugation",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit07_lesson_03_ex_06",
+          "lessonId": "unit07_lesson_03",
+          "order": 6,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -941,9 +993,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_03_ex_06",
+          "id": "unit07_lesson_03_ex_07",
           "lessonId": "unit07_lesson_03",
-          "order": 6,
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -974,9 +1026,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_03_ex_07",
+          "id": "unit07_lesson_03_ex_08",
           "lessonId": "unit07_lesson_03",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -999,9 +1051,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_03_ex_08",
+          "id": "unit07_lesson_03_ex_09",
           "lessonId": "unit07_lesson_03",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -1027,9 +1079,9 @@
           "notes": "schmecken (unit07_vocab_033) is introduced inline via this prompt's example sentence, per spec — the question itself tests plural-pattern recognition, not schmecken directly."
         },
         {
-          "id": "unit07_lesson_03_ex_09",
+          "id": "unit07_lesson_03_ex_10",
           "lessonId": "unit07_lesson_03",
-          "order": 9,
+          "order": 10,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -1050,9 +1102,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_03_ex_10",
+          "id": "unit07_lesson_03_ex_11",
           "lessonId": "unit07_lesson_03",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -1072,9 +1124,9 @@
           ]
         },
         {
-          "id": "unit07_lesson_03_ex_11",
+          "id": "unit07_lesson_03_ex_12",
           "lessonId": "unit07_lesson_03",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

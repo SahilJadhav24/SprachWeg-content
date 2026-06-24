@@ -713,6 +713,31 @@
           "id": "unit12_lesson_03_ex_05",
           "lessonId": "unit12_lesson_03",
           "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "sie sprechen",
+                "right": "they speak",
+                "vocabRef": "unit02_vocab_037"
+              },
+              {
+                "left": "Sie sprechen",
+                "right": "you (formal) speak",
+                "vocabRef": "unit02_vocab_037"
+              }
+            ]
+          },
+          "tags": [
+            "sprechen",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit12_lesson_03_ex_06",
+          "lessonId": "unit12_lesson_03",
+          "order": 6,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -743,9 +768,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_03_ex_06",
+          "id": "unit12_lesson_03_ex_07",
           "lessonId": "unit12_lesson_03",
-          "order": 6,
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -775,9 +800,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_03_ex_07",
+          "id": "unit12_lesson_03_ex_08",
           "lessonId": "unit12_lesson_03",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -800,9 +825,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_03_ex_08",
+          "id": "unit12_lesson_03_ex_09",
           "lessonId": "unit12_lesson_03",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -823,9 +848,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_03_ex_09",
+          "id": "unit12_lesson_03_ex_10",
           "lessonId": "unit12_lesson_03",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -844,9 +869,9 @@
           ]
         },
         {
-          "id": "unit12_lesson_03_ex_10",
+          "id": "unit12_lesson_03_ex_11",
           "lessonId": "unit12_lesson_03",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
