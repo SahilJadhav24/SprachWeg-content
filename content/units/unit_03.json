@@ -434,6 +434,35 @@
           "id": "unit03_lesson_02_ex_05",
           "lessonId": "unit03_lesson_02",
           "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "groß",
+                "right": "big",
+                "vocabRef": "unit03_vocab_047"
+              },
+              {
+                "left": "klein",
+                "right": "small",
+                "vocabRef": "unit03_vocab_048"
+              },
+              {
+                "left": "neu",
+                "right": "new",
+                "vocabRef": "unit03_vocab_049"
+              }
+            ]
+          },
+          "tags": [
+            "adjectives"
+          ]
+        },
+        {
+          "id": "unit03_lesson_02_ex_06",
+          "lessonId": "unit03_lesson_02",
+          "order": 6,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -463,9 +492,9 @@
           ]
         },
         {
-          "id": "unit03_lesson_02_ex_06",
+          "id": "unit03_lesson_02_ex_07",
           "lessonId": "unit03_lesson_02",
-          "order": 6,
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -495,9 +524,9 @@
           ]
         },
         {
-          "id": "unit03_lesson_02_ex_07",
+          "id": "unit03_lesson_02_ex_08",
           "lessonId": "unit03_lesson_02",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -520,9 +549,9 @@
           ]
         },
         {
-          "id": "unit03_lesson_02_ex_08",
+          "id": "unit03_lesson_02_ex_09",
           "lessonId": "unit03_lesson_02",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -543,9 +572,9 @@
           ]
         },
         {
-          "id": "unit03_lesson_02_ex_09",
+          "id": "unit03_lesson_02_ex_10",
           "lessonId": "unit03_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -564,9 +593,9 @@
           ]
         },
         {
-          "id": "unit03_lesson_02_ex_10",
+          "id": "unit03_lesson_02_ex_11",
           "lessonId": "unit03_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {

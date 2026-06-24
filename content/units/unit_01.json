@@ -431,6 +431,16 @@
                 "left": "gut",
                 "right": "good / well",
                 "vocabRef": "unit01_vocab_035"
+              },
+              {
+                "left": "müde",
+                "right": "tired",
+                "vocabRef": "unit01_vocab_036"
+              },
+              {
+                "left": "nett",
+                "right": "nice / kind",
+                "vocabRef": "unit01_vocab_034"
               }
             ]
           },
@@ -444,6 +454,37 @@
           "id": "unit01_lesson_02_ex_05",
           "lessonId": "unit01_lesson_02",
           "order": 5,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "wir",
+                "right": "sind",
+                "vocabRef": "unit01_vocab_021"
+              },
+              {
+                "left": "sie (they)",
+                "right": "sind",
+                "vocabRef": "unit01_vocab_023"
+              },
+              {
+                "left": "Sie (formal)",
+                "right": "sind",
+                "vocabRef": "unit01_vocab_024"
+              }
+            ]
+          },
+          "tags": [
+            "sein",
+            "pronouns",
+            "consolidation"
+          ]
+        },
+        {
+          "id": "unit01_lesson_02_ex_06",
+          "lessonId": "unit01_lesson_02",
+          "order": 6,
           "phase": "Practice",
           "type": "multiple_choice",
           "payload": {
@@ -463,9 +504,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_02_ex_06",
+          "id": "unit01_lesson_02_ex_07",
           "lessonId": "unit01_lesson_02",
-          "order": 6,
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -491,9 +532,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_02_ex_07",
+          "id": "unit01_lesson_02_ex_08",
           "lessonId": "unit01_lesson_02",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -519,9 +560,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_02_ex_08",
+          "id": "unit01_lesson_02_ex_09",
           "lessonId": "unit01_lesson_02",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -542,9 +583,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_02_ex_09",
+          "id": "unit01_lesson_02_ex_10",
           "lessonId": "unit01_lesson_02",
-          "order": 9,
+          "order": 10,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -561,9 +602,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_02_ex_10",
+          "id": "unit01_lesson_02_ex_11",
           "lessonId": "unit01_lesson_02",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -736,6 +777,41 @@
           "id": "unit01_lesson_03_ex_06",
           "lessonId": "unit01_lesson_03",
           "order": 6,
+          "phase": "Present",
+          "type": "match_pairs",
+          "payload": {
+            "pairs": [
+              {
+                "left": "wie",
+                "right": "how / what (in \"wie heißt\")",
+                "vocabRef": "unit01_vocab_029"
+              },
+              {
+                "left": "kommen",
+                "right": "to come",
+                "vocabRef": "unit01_vocab_027"
+              },
+              {
+                "left": "aus",
+                "right": "from (origin)",
+                "vocabRef": "unit01_vocab_028"
+              },
+              {
+                "left": "Indien",
+                "right": "India",
+                "vocabRef": "unit01_vocab_040"
+              }
+            ]
+          },
+          "tags": [
+            "kommen-aus",
+            "question-words"
+          ]
+        },
+        {
+          "id": "unit01_lesson_03_ex_07",
+          "lessonId": "unit01_lesson_03",
+          "order": 7,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -764,9 +840,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_03_ex_07",
+          "id": "unit01_lesson_03_ex_08",
           "lessonId": "unit01_lesson_03",
-          "order": 7,
+          "order": 8,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -797,9 +873,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_03_ex_08",
+          "id": "unit01_lesson_03_ex_09",
           "lessonId": "unit01_lesson_03",
-          "order": 8,
+          "order": 9,
           "phase": "Practice",
           "type": "tap_to_build",
           "payload": {
@@ -828,9 +904,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_03_ex_09",
+          "id": "unit01_lesson_03_ex_10",
           "lessonId": "unit01_lesson_03",
-          "order": 9,
+          "order": 10,
           "phase": "Practice",
           "type": "listen_and_select",
           "payload": {
@@ -852,9 +928,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_03_ex_10",
+          "id": "unit01_lesson_03_ex_11",
           "lessonId": "unit01_lesson_03",
-          "order": 10,
+          "order": 11,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
@@ -873,9 +949,9 @@
           ]
         },
         {
-          "id": "unit01_lesson_03_ex_11",
+          "id": "unit01_lesson_03_ex_12",
           "lessonId": "unit01_lesson_03",
-          "order": 11,
+          "order": 12,
           "phase": "Produce",
           "type": "fill_in_blank",
           "payload": {
